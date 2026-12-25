@@ -1,0 +1,356 @@
+## moon | 달빛 빌라 | Moonlight Apartments | A2 | 낡은 5층 빌라에서 이웃들이 서로를 알아 가는 여섯 편의 일상 이야기입니다. 짧은 문장과 과거시제로 시작합니다.
+
+@@ T01 | A2 | The Key Under the Plant | 화분 밑의 열쇠 | 일상 이야기 · 1화 | 과거시제, there was / there were
+X: 이사 첫날, 미나는 현관문 앞에서 열쇠가 없다는 것을 알게 됩니다.
+E: Mina moved | into Moonlight Apartments | on a rainy Sunday.
+K: 미나는 이사했다 | 달빛 빌라로 | 비 오는 일요일에
+N: 미나는 비 오는 일요일에 달빛 빌라로 이사했다.
+E: She had | two bags, | one lamp, | and a very tired cat.
+K: 그녀는 가지고 있었다 | 가방 두 개를 | 램프 하나를 | 그리고 아주 지친 고양이 한 마리를
+N: 그녀가 가진 것은 가방 두 개, 램프 하나, 그리고 아주 지친 고양이 한 마리였다.
+E: She climbed the stairs | to the fifth floor | and stopped | at her new door.
+K: 그녀는 계단을 올라갔다 | 5층까지 | 그리고 멈췄다 | 자기 새 집 문 앞에서
+N: 그녀는 5층까지 계단을 올라가 새 집 문 앞에 멈춰 섰다.
+E: There was | only one problem.
+K: 있었다 | 단 한 가지 문제가
+N: 문제가 딱 하나 있었다.
+E: She did not have | the key.
+K: 그녀는 가지고 있지 않았다 | 열쇠를
+N: 열쇠가 없었다.
+~
+E: She called the owner, | but nobody answered.
+K: 그녀는 집주인에게 전화했다 | 하지만 아무도 받지 않았다
+N: 집주인에게 전화를 걸었지만 아무도 받지 않았다.
+E: She sat down | on the cold stairs | and gave the cat | a piece of bread.
+K: 그녀는 앉았다 | 차가운 계단에 | 그리고 고양이에게 주었다 | 빵 한 조각을
+N: 그녀는 차가운 계단에 앉아 고양이에게 빵 한 조각을 주었다.
+E: Then | an old man | came out | of the next room.
+K: 그때 | 한 노인이 | 나왔다 | 옆집에서
+N: 그때 옆집에서 한 노인이 나왔다.
+E: "Are you | the new neighbor?" | he asked.
+K: "당신이 ~인가요 | 새 이웃" | 그가 물었다
+N: "새로 온 이웃인가요?" 그가 물었다.
+E: "Look | under the plant. | It is always there."
+K: "보세요 | 화분 밑을 | 그것은 늘 거기 있어요"
+N: "화분 밑을 봐요. 늘 거기 있으니까."
+~
+E: Mina lifted | the small green plant | by the door.
+K: 미나는 들어 올렸다 | 작은 초록 화분을 | 문 옆의
+N: 미나는 문 옆의 작은 초록 화분을 들어 올렸다.
+E: There were | two keys | and a short note.
+K: 있었다 | 열쇠 두 개가 | 그리고 짧은 쪽지가
+N: 열쇠 두 개와 짧은 쪽지가 있었다.
+E: The note said, | "One key is for you. | Give the other one | to a friend."
+K: 쪽지에는 적혀 있었다 | "열쇠 하나는 당신 것입니다 | 다른 하나는 주세요 | 친구에게"
+N: 쪽지에는 이렇게 적혀 있었다. "하나는 당신 것, 다른 하나는 친구에게 주세요."
+E: Mina did not have | a friend | in this city yet.
+K: 미나는 없었다 | 친구가 | 아직 이 도시에
+N: 미나는 아직 이 도시에 친구가 없었다.
+E: She looked at | the old man, | and she smiled | for the first time | that day.
+K: 그녀는 바라보았다 | 그 노인을 | 그리고 미소 지었다 | 처음으로 | 그날
+N: 그녀는 노인을 바라보고, 그날 처음으로 미소 지었다.
+V: move into=~로 이사하다; tired=지친; climb=오르다; owner=주인; answer=응답하다, 전화를 받다; neighbor=이웃; lift=들어 올리다; note=쪽지; the other=(둘 중) 나머지 하나; for the first time=처음으로
+Q: What was Mina's problem on the first day? | *She did not have the key to her new home. | She could not find the right building. | She had lost her cat on the stairs. | 5층 문 앞에서 열쇠가 없다는 것을 알았습니다(She did not have the key).
+Q: Where were the keys? | *Under a small plant by the door | In the old man's pocket | Inside one of her bags | 노인이 "Look under the plant"라고 알려 주었습니다.
+Q: Why did Mina smile at the end? | *She thought the old man could be her first friend. | She finally got a call from the owner. | Her cat went to sleep on the stairs. | 쪽지는 열쇠 하나를 친구에게 주라고 했고, 미나는 노인을 바라보며 웃었습니다. 첫 친구가 될 수 있다는 암시입니다.
+R: rainy Sunday / fifth floor / no key / old man / two keys and a note
+G: There was + 단수, There were + 복수 :: 뒤에 오는 명사가 동사의 수를 정합니다. **There was only one problem.** / **There were two keys.** 소리 내어 읽을 때는 there를 약하게, 뒤의 명사를 강하게 읽습니다.
+G: one … the other … :: 둘 중 하나는 one, 나머지 하나는 the other입니다. **One key is for you. Give the other one to a friend.** 셋 이상이면 another를 씁니다.
+
+@@ T02 | A2 | Soup on the Third Floor | 3층의 수프 | 일상 이야기 · 2화 | too / enough, 감각동사 (smell, look)
+X: 매일 저녁 여섯 시, 3층에서 똑같은 냄새가 올라옵니다.
+E: Every evening | at six, | a good smell | came up | from the third floor.
+K: 매일 저녁 | 여섯 시에 | 좋은 냄새가 | 올라왔다 | 3층에서
+N: 매일 저녁 여섯 시가 되면 3층에서 좋은 냄새가 올라왔다.
+E: It smelled like | garlic, onions, | and something sweet.
+K: 그것은 ~ 같은 냄새가 났다 | 마늘, 양파 | 그리고 무언가 달콤한 것
+N: 마늘과 양파, 그리고 무언가 달콤한 냄새였다.
+E: Mina was usually | too tired | to cook, | so she ate noodles | from a cup.
+K: 미나는 보통 ~였다 | 너무 지친 | 요리하기에는 | 그래서 국수를 먹었다 | 컵에 든
+N: 미나는 대개 너무 지쳐서 요리를 하지 못하고 컵라면을 먹었다.
+~
+E: One evening, | the light | on the stairs | went out.
+K: 어느 저녁 | 전등이 | 계단의 | 꺼졌다
+N: 어느 날 저녁, 계단의 전등이 꺼졌다.
+E: Mina walked down slowly | with her phone | in her hand.
+K: 미나는 천천히 걸어 내려갔다 | 휴대전화를 들고 | 손에
+N: 미나는 휴대전화를 손에 들고 천천히 걸어 내려갔다.
+E: On the third floor, | a door was open.
+K: 3층에서 | 문 하나가 열려 있었다
+N: 3층에 문 하나가 열려 있었다.
+E: A woman | with short gray hair | stood there | with a big spoon.
+K: 한 여자가 | 짧은 회색 머리의 | 거기 서 있었다 | 커다란 숟가락을 들고
+N: 짧은 회색 머리의 여자가 커다란 숟가락을 들고 서 있었다.
+E: "You look hungry," | she said.
+K: "배고파 보이네요" | 그녀가 말했다
+N: "배고파 보이네요." 그녀가 말했다.
+E: "I always make | too much soup."
+K: "저는 항상 만들어요 | 너무 많은 수프를"
+N: "나는 늘 수프를 너무 많이 끓여요."
+~
+E: Her name | was Mrs. Oh.
+K: 그녀의 이름은 | 오 여사였다
+N: 그녀의 이름은 오 여사였다.
+E: She used to cook | for five people, | but now | she lived alone.
+K: 그녀는 요리하곤 했다 | 다섯 식구를 위해 | 하지만 이제는 | 혼자 살았다
+N: 예전에는 다섯 식구의 밥을 했지만, 지금은 혼자 살고 있었다.
+E: "My hands remember | the old number," | she said.
+K: "내 손이 기억해요 | 옛날 식구 수를" | 그녀가 말했다
+N: "손이 옛날 식구 수를 기억하거든요." 그녀가 말했다.
+E: Mina ate two bowls. | It was hot enough | to warm | her whole body.
+K: 미나는 두 그릇을 먹었다 | 그것은 충분히 뜨거웠다 | 따뜻하게 할 만큼 | 온몸을
+N: 미나는 두 그릇을 먹었다. 온몸이 따뜻해질 만큼 뜨끈했다.
+E: The next day | at six, | Mina knocked | on the door | with fresh bread.
+K: 다음 날 | 여섯 시에 | 미나는 두드렸다 | 그 문을 | 갓 구운 빵을 들고
+N: 다음 날 여섯 시, 미나는 갓 구운 빵을 들고 그 문을 두드렸다.
+E: Mrs. Oh | put two bowls | on the table | without a word.
+K: 오 여사는 | 그릇 두 개를 놓았다 | 식탁 위에 | 아무 말 없이
+N: 오 여사는 아무 말 없이 식탁에 그릇 두 개를 놓았다.
+V: smell like=~ 같은 냄새가 나다; garlic=마늘; go out=(불이) 꺼지다; spoon=숟가락; hungry=배고픈; used to=(예전에) ~하곤 했다; alone=혼자; bowl=그릇; whole=전체의; knock=(문을) 두드리다; without a word=아무 말 없이
+Q: Why did Mrs. Oh always make too much soup? | *She used to cook for a family of five. | She sold soup to her neighbors. | She did not know how to cook. | "My hands remember the old number" — 예전에 다섯 식구를 위해 요리하던 습관입니다.
+Q: Why did Mina first go down to the third floor? | *The light on the stairs went out and she walked down. | Mrs. Oh invited her on the phone. | She wanted to borrow some garlic. | 계단 불이 꺼진 날 내려가다가 열린 문을 보았습니다.
+Q: What do the two bowls at the end mean? | *Mrs. Oh was happy to eat with Mina again. | Mrs. Oh was very hungry that day. | Mina had to wash the dishes. | 말없이 두 그릇을 놓는 행동은 함께 먹자는 환영의 표시입니다.
+R: a smell at six / the light went out / big spoon / used to cook for five / two bowls
+G: too … to, enough to :: **too tired to cook** 는 '너무 지쳐서 요리할 수 없는', **hot enough to warm her body** 는 '몸을 데울 만큼 충분히 뜨거운'입니다. enough는 형용사 **뒤**에 옵니다.
+G: used to + 동사원형 :: 지금은 그렇지 않은 과거의 습관입니다. **She used to cook for five people, but now she lives alone.** 발음은 [유스투]처럼 d가 거의 들리지 않습니다.
+
+@@ T03 | A2 | The Boy and the Elevator | 소년과 엘리베이터 | 일상 이야기 · 3화 | have to, 이유의 because
+X: 엘리베이터가 멈춘 날, 2층 소년이 이상한 가게를 엽니다.
+E: On Monday morning, | the elevator stopped.
+K: 월요일 아침에 | 엘리베이터가 멈췄다
+N: 월요일 아침, 엘리베이터가 멈췄다.
+E: A paper | on the door | said, | "Out of order. | Please use the stairs."
+K: 종이에는 | 문에 붙은 | 쓰여 있었다 | "고장 | 계단을 이용해 주세요"
+N: 문에 붙은 종이에는 "고장. 계단을 이용해 주세요."라고 쓰여 있었다.
+E: Everybody | was angry, | because everybody | was late.
+K: 모두가 | 화가 났다 | 모두가 ~ 때문에 | 늦었기
+N: 모두 늦었기 때문에 모두 화가 났다.
+~
+E: On Tuesday, | a boy named Juno | put a small table | on the second floor.
+K: 화요일에 | 준호라는 소년이 | 작은 탁자를 놓았다 | 2층에
+N: 화요일, 준호라는 소년이 2층에 작은 탁자를 놓았다.
+E: On the table, | there were | cups of water | and one chair.
+K: 탁자 위에는 | 있었다 | 물컵들이 | 그리고 의자 하나가
+N: 탁자에는 물컵들이 있었고 옆에는 의자가 하나 있었다.
+E: His sign said, | "Rest here. | Free."
+K: 그의 팻말에는 쓰여 있었다 | "여기서 쉬세요 | 무료"
+N: 팻말에는 "여기서 쉬세요. 무료."라고 쓰여 있었다.
+E: "Why are you | doing this?" | Mina asked.
+K: "너는 왜 | 이것을 하고 있니" | 미나가 물었다
+N: "왜 이걸 하고 있니?" 미나가 물었다.
+E: "Mr. Han lives | on the fifth floor," | the boy said. | "He is eighty. | He has to stop | many times."
+K: "한 할아버지는 사세요 | 5층에" | 소년이 말했다 | "여든 살이세요 | 멈추셔야 해요 | 여러 번"
+N: "5층에 한 할아버지가 사시는데요." 소년이 말했다. "여든이세요. 올라가다 여러 번 쉬셔야 해요."
+~
+E: Mr. Han was | the old man | next door | to Mina.
+K: 한 할아버지는 ~였다 | 그 노인 | 옆집의 | 미나의
+N: 한 할아버지는 바로 미나의 옆집 노인이었다.
+E: She did not know | that the stairs | were so hard | for him.
+K: 그녀는 몰랐다 | 계단이 ~라는 것을 | 그렇게 힘든 | 그에게
+N: 그녀는 할아버지에게 계단이 그렇게 힘든 줄 몰랐다.
+~
+E: On Wednesday, | there was a chair | on every floor.
+K: 수요일에는 | 의자가 있었다 | 모든 층에
+N: 수요일에는 층마다 의자가 놓였다.
+E: Someone put a book | on one chair, | and someone put flowers | on another.
+K: 누군가 책을 놓았다 | 한 의자 위에 | 그리고 누군가 꽃을 놓았다 | 또 다른 의자 위에
+N: 누군가는 한 의자에 책을, 또 누군가는 다른 의자에 꽃을 놓았다.
+E: People stopped, | sat down, | and talked | to each other.
+K: 사람들은 멈춰 섰다 | 앉았다 | 그리고 이야기했다 | 서로
+N: 사람들은 멈춰 서서 앉아 서로 이야기를 나누었다.
+E: On Friday, | the elevator | worked again.
+K: 금요일에 | 엘리베이터는 | 다시 작동했다
+N: 금요일에 엘리베이터는 다시 움직였다.
+E: But that week, | nobody moved | the chairs.
+K: 하지만 그 주에 | 아무도 치우지 않았다 | 의자들을
+N: 하지만 그 주에 의자를 치운 사람은 아무도 없었다.
+V: elevator=엘리베이터; out of order=고장 난; angry=화난; late=늦은; sign=팻말, 표지; rest=쉬다; free=무료의; have to=~해야 한다; next door=옆집의; each other=서로; work=작동하다
+Q: Why did Juno put a table and a chair on the second floor? | *To help an old man who had to rest on the stairs | To sell water to tired people | To do his homework near his home | "He is eighty. He has to stop many times." 할아버지를 위한 쉼터였습니다.
+Q: What happened on Wednesday? | *There were chairs on every floor. | The elevator started to work. | Mr. Han moved to the second floor. | 다른 이웃들도 의자, 책, 꽃을 놓기 시작했습니다.
+Q: What does the last sentence tell us? | *People liked the new way of meeting each other. | The chairs were too heavy to move. | Nobody noticed the chairs. | 엘리베이터가 고쳐졌는데도 의자를 치우지 않은 것은 그 변화가 좋았기 때문입니다.
+R: out of order / a small table / eighty years old / a chair on every floor / nobody moved
+G: have to / has to :: 상황 때문에 어쩔 수 없이 해야 할 때 씁니다. **He has to stop many times.** 부정형 don't have to는 '~할 필요가 없다'이므로 must not(하면 안 된다)과 뜻이 다릅니다.
+G: one … another … :: 여러 개 중 하나와 '또 다른 하나'를 말합니다. **Someone put a book on one chair, and someone put flowers on another.**
+
+@@ T04 | A2 | A Noise at Midnight | 한밤의 소리 | 일상 이야기 · 4화 | 과거진행형 was / were -ing
+X: 자정마다 위에서 들리는 쿵, 쿵, 쿵. 그런데 5층이 꼭대기입니다.
+E: Mina was sleeping | when she heard | the noise.
+K: 미나는 자고 있었다 | 그녀가 들었을 때 | 그 소리를
+N: 미나가 자고 있을 때 그 소리가 들렸다.
+E: Thump. | Thump. | Thump.
+K: 쿵 | 쿵 | 쿵
+N: 쿵. 쿵. 쿵.
+E: It was coming | from above her room.
+K: 그것은 오고 있었다 | 그녀의 방 위에서
+N: 소리는 그녀의 방 위에서 나고 있었다.
+E: But there was no room | above her. | She lived | on the top floor.
+K: 하지만 방이 없었다 | 그녀 위에는 | 그녀는 살았다 | 꼭대기 층에
+N: 하지만 위에는 방이 없었다. 그녀는 꼭대기 층에 살았다.
+~
+E: Her cat | was looking up | at the ceiling.
+K: 그녀의 고양이는 | 올려다보고 있었다 | 천장을
+N: 고양이도 천장을 올려다보고 있었다.
+E: Mina put on her coat, | took an umbrella | like a sword, | and opened the roof door.
+K: 미나는 코트를 입었다 | 우산을 들었다 | 칼처럼 | 그리고 옥상 문을 열었다
+N: 미나는 코트를 입고 우산을 칼처럼 들고서 옥상 문을 열었다.
+E: The wind was blowing, | and the city | was shining below.
+K: 바람이 불고 있었다 | 그리고 도시가 | 아래에서 빛나고 있었다
+N: 바람이 불고 있었고, 아래로는 도시가 빛나고 있었다.
+E: In the middle | of the roof, | someone was dancing.
+K: 한가운데에서 | 옥상의 | 누군가 춤을 추고 있었다
+N: 옥상 한가운데에서 누군가가 춤을 추고 있었다.
+~
+E: It was | the bus driver | from the fourth floor.
+K: 그것은 ~였다 | 버스 기사 | 4층에 사는
+N: 4층에 사는 버스 기사였다.
+E: He was wearing | his uniform | and big headphones.
+K: 그는 입고 있었다 | 제복을 | 그리고 큰 헤드폰을
+N: 그는 제복을 입고 큰 헤드폰을 쓰고 있었다.
+E: When he saw Mina, | his face turned red.
+K: 그가 미나를 보았을 때 | 그의 얼굴은 빨개졌다
+N: 미나를 본 그의 얼굴이 빨개졌다.
+E: "My daughter | is getting married | next month," | he said.
+K: "제 딸이 | 결혼을 해요 | 다음 달에" | 그가 말했다
+N: "다음 달에 딸이 결혼을 해요." 그가 말했다.
+E: "I have to dance | with her, | and I am terrible."
+K: "저는 춤을 춰야 해요 | 딸과 | 그런데 저는 형편없어요"
+N: "딸과 춤을 춰야 하는데 저는 정말 못 추거든요."
+~
+E: Mina put down | the umbrella.
+K: 미나는 내려놓았다 | 우산을
+N: 미나는 우산을 내려놓았다.
+E: "You are counting | too fast," | she said. | "Listen first. | Then move."
+K: "당신은 세고 있어요 | 너무 빨리" | 그녀가 말했다 | "먼저 들으세요 | 그다음에 움직이세요"
+N: "박자를 너무 빨리 세고 계세요." 그녀가 말했다. "먼저 들으세요. 그다음에 움직이고요."
+E: That night, | two people | were dancing | on the roof, | and the cat | was watching | from the door.
+K: 그날 밤 | 두 사람이 | 춤을 추고 있었다 | 옥상에서 | 그리고 고양이는 | 지켜보고 있었다 | 문가에서
+N: 그날 밤 옥상에서는 두 사람이 춤을 추고 있었고, 고양이는 문가에서 지켜보고 있었다.
+V: noise=소리, 소음; thump=쿵 하는 소리; above=~의 위에; ceiling=천장; sword=칼, 검; roof=지붕, 옥상; blow=(바람이) 불다; shine=빛나다; uniform=제복; turn red=빨개지다; get married=결혼하다; terrible=형편없는; count=(수를) 세다
+Q: Why was the noise strange? | *There was no room above Mina's room. | It only came on rainy nights. | The cat was making the noise. | 미나는 꼭대기 층에 살았기 때문에 위에서 소리가 날 수 없었습니다.
+Q: Why was the bus driver dancing at midnight? | *He wanted to practice for his daughter's wedding. | He was having a party with friends. | He could not sleep because of the wind. | 다음 달 딸의 결혼식에서 함께 춤을 춰야 했습니다.
+Q: What advice did Mina give him? | *Listen to the music before moving | Dance without shoes | Count much faster | "Listen first. Then move." 라고 했습니다. 낭독 연습에도 통하는 조언입니다.
+R: thump, thump / top floor / an umbrella like a sword / dancing on the roof / his daughter's wedding
+G: 과거진행형 + when + 과거형 :: 배경이 되는 긴 동작은 진행형, 갑자기 일어난 짧은 동작은 과거형입니다. **Mina was sleeping when she heard the noise.**
+G: 가까운 미래의 현재진행형 :: 이미 정해진 일정은 현재진행형으로 말합니다. **My daughter is getting married next month.**
+
+@@ T05 | A2 | The Letter for Nobody | 아무도 받지 않는 편지 | 일상 이야기 · 5화 | 간접목적어, 수여동사 (send, give, show)
+X: 우편함에 20년 전에 떠난 사람 앞으로 편지가 도착합니다.
+E: There was a letter | in Mina's mailbox, | but it was not | for her.
+K: 편지가 있었다 | 미나의 우편함에 | 하지만 그것은 아니었다 | 그녀에게 온 것이
+N: 미나의 우편함에 편지가 한 통 있었지만 그녀에게 온 것이 아니었다.
+E: The name | on the envelope | was Park Sunhee.
+K: 이름은 | 봉투에 적힌 | 박선희였다
+N: 봉투에 적힌 이름은 박선희였다.
+E: Mina asked | everybody | in the building.
+K: 미나는 물었다 | 모두에게 | 건물 안의
+N: 미나는 건물 사람 모두에게 물어보았다.
+E: Nobody knew | the name.
+K: 아무도 몰랐다 | 그 이름을
+N: 아무도 그 이름을 몰랐다.
+~
+E: At last, | she showed | the envelope | to Mr. Han.
+K: 마침내 | 그녀는 보여 주었다 | 봉투를 | 한 할아버지에게
+N: 마지막으로 그녀는 봉투를 한 할아버지에게 보여 드렸다.
+E: He held it | for a long time.
+K: 그는 그것을 들고 있었다 | 오랫동안
+N: 그는 봉투를 오래도록 들고 있었다.
+E: "Sunhee lived | in your room," | he said. | "She left | twenty years ago."
+K: "선희는 살았어요 | 당신 방에" | 그가 말했다 | "떠났지요 | 20년 전에"
+N: "선희는 아가씨 방에 살았어요." 그가 말했다. "20년 전에 떠났지."
+E: "She was | the person | who put the key | under the plant."
+K: "그녀가 ~였어요 | 그 사람 | 열쇠를 둔 | 화분 밑에"
+N: "화분 밑에 열쇠를 둔 사람이 바로 선희였어요."
+~
+E: Every new neighbor | found the key | and the note, | and every one of them | left it there | for the next person.
+K: 새 이웃마다 | 열쇠를 발견했다 | 그리고 쪽지를 | 그리고 그들 모두가 | 그것을 거기 남겨 두었다 | 다음 사람을 위해
+N: 새로 온 이웃은 누구나 열쇠와 쪽지를 발견했고, 모두 다음 사람을 위해 그것을 그 자리에 남겨 두었다.
+E: Mina wrote | a new letter | and sent it | to the address | on the back.
+K: 미나는 썼다 | 새 편지를 | 그리고 그것을 보냈다 | 주소로 | 뒷면의
+N: 미나는 새로 편지를 써서 봉투 뒷면의 주소로 보냈다.
+E: "Sunhee does not live | here now," | she wrote. | "But her plant | is still alive."
+K: "선희 씨는 살지 않아요 | 이제 여기에" | 그녀는 썼다 | "하지만 그녀의 화분은 | 아직 살아 있어요"
+N: "선희 씨는 이제 여기 살지 않아요." 그녀는 썼다. "하지만 그분의 화분은 아직 살아 있답니다."
+~
+E: Two weeks later, | a small box | arrived.
+K: 2주 뒤에 | 작은 상자가 | 도착했다
+N: 2주 뒤 작은 상자가 도착했다.
+E: Inside, | there was a photo | of a young woman | with the same green plant.
+K: 안에는 | 사진이 있었다 | 젊은 여자의 | 똑같은 초록 화분을 든
+N: 안에는 똑같은 초록 화분을 든 젊은 여자의 사진이 들어 있었다.
+E: On the back, | someone had written, | "Thank you | for giving her water."
+K: 뒷면에 | 누군가 써 놓았다 | "고마워요 | 그 아이에게 물을 주어서"
+N: 뒷면에는 "그 아이에게 물을 주어서 고마워요."라고 쓰여 있었다.
+V: mailbox=우편함; envelope=봉투; nobody=아무도 ~않다; at last=마침내; hold=들다, 쥐다; leave=떠나다, 남겨 두다; address=주소; still=여전히; alive=살아 있는; arrive=도착하다; the same=똑같은
+Q: Who was Park Sunhee? | *A woman who lived in Mina's room before | The owner of the building | Mr. Han's daughter | 20년 전 미나의 방에 살았고, 화분 밑에 열쇠를 둔 사람입니다.
+Q: Why was the key always under the plant? | *Each neighbor left it there for the next one. | Mr. Han put it back every night. | The owner kept forgetting it. | 새 이웃마다 열쇠와 쪽지를 다음 사람을 위해 남겨 두었습니다.
+Q: What arrived two weeks later? | *A photo of a young woman with the plant | A new key for the door | A letter from the owner | 상자 안에는 똑같은 화분을 든 젊은 여자의 사진이 있었습니다.
+R: a letter for a stranger / twenty years ago / the key and the note / her plant is alive / a photo
+G: show A to B, send A to B :: 물건을 먼저 말하면 받는 사람 앞에 to를 씁니다. **She showed the envelope to Mr. Han.** = **She showed Mr. Han the envelope.**
+G: 사람을 설명하는 who :: 앞의 사람을 뒤에서 설명합니다. **the person who put the key under the plant** — person에서 살짝 끊고 who부터 이어 읽습니다.
+
+@@ T06 | A2 | Dinner on the Roof | 옥상의 저녁 식사 | 일상 이야기 · 마지막 화 | 미래 표현 will / be going to, 제안 Let's
+X: 정전이 된 밤, 각자 한 가지씩 들고 옥상에 모입니다.
+E: It was | the last day | of summer.
+K: ~였다 | 마지막 날 | 여름의
+N: 여름의 마지막 날이었다.
+E: At seven o'clock, | all the lights | in the street | went out.
+K: 일곱 시에 | 모든 불이 | 거리의 | 꺼졌다
+N: 일곱 시에 거리의 모든 불이 꺼졌다.
+E: People came out | of their rooms | with candles.
+K: 사람들은 나왔다 | 자기 방에서 | 촛불을 들고
+N: 사람들은 촛불을 들고 방에서 나왔다.
+E: "The food | in my fridge | is going to go bad," | said Mrs. Oh.
+K: "음식이 | 내 냉장고 안의 | 상할 거예요" | 오 여사가 말했다
+N: "냉장고 음식이 다 상하겠네." 오 여사가 말했다.
+E: Juno raised | his hand. | "Let's eat it | on the roof!"
+K: 준호가 들었다 | 손을 | "그걸 먹어요 | 옥상에서"
+N: 준호가 손을 들었다. "옥상에서 먹어요!"
+~
+E: Everybody | brought one thing.
+K: 모두가 | 한 가지씩 가져왔다
+N: 모두 한 가지씩 가져왔다.
+E: Mrs. Oh | brought soup, | and this time | it was not too much.
+K: 오 여사는 | 수프를 가져왔다 | 그리고 이번에는 | 그것이 너무 많지 않았다
+N: 오 여사는 수프를 가져왔는데, 이번에는 너무 많지 않았다.
+E: The bus driver | brought his music.
+K: 버스 기사는 | 자기 음악을 가져왔다
+N: 버스 기사는 음악을 가져왔다.
+E: Juno carried | five chairs | from the stairs.
+K: 준호는 날랐다 | 의자 다섯 개를 | 계단에서
+N: 준호는 계단에서 의자 다섯 개를 날라 왔다.
+E: Mr. Han | walked up slowly, | and he did not stop | once.
+K: 한 할아버지는 | 천천히 걸어 올라왔다 | 그리고 멈추지 않았다 | 한 번도
+N: 한 할아버지는 천천히 걸어 올라왔는데, 한 번도 멈추지 않았다.
+~
+E: Mina brought | the green plant | and a small envelope.
+K: 미나는 가져왔다 | 초록 화분을 | 그리고 작은 봉투를
+N: 미나는 초록 화분과 작은 봉투를 가져왔다.
+E: She gave | the envelope | to Mr. Han.
+K: 그녀는 주었다 | 봉투를 | 한 할아버지에게
+N: 그녀는 봉투를 한 할아버지에게 건넸다.
+E: Inside | was the second key.
+K: 안에는 | 두 번째 열쇠가 있었다
+N: 안에는 두 번째 열쇠가 들어 있었다.
+E: "The note said, | 'Give it | to a friend,'" | she said.
+K: "쪽지에 쓰여 있었어요 | '그것을 주세요 | 친구에게'라고" | 그녀가 말했다
+N: "쪽지에 '친구에게 주세요'라고 쓰여 있었거든요." 그녀가 말했다.
+~
+E: Later, | the lights | came back on.
+K: 나중에 | 불이 | 다시 들어왔다
+N: 얼마 뒤 불이 다시 들어왔다.
+E: Everybody looked | at the bright windows, | and then | they looked | at each other.
+K: 모두가 바라보았다 | 환한 창문들을 | 그러고 나서 | 그들은 바라보았다 | 서로를
+N: 모두 환한 창문들을 바라보고, 그러고는 서로를 바라보았다.
+E: "Will you go down now?" | Mina asked.
+K: "이제 내려가실 거예요" | 미나가 물었다
+N: "이제 내려가실 건가요?" 미나가 물었다.
+E: "No," | said Mrs. Oh. | "The soup | is still hot."
+K: "아니" | 오 여사가 말했다 | "수프가 | 아직 뜨거워요"
+N: "아니." 오 여사가 말했다. "수프가 아직 뜨겁잖아."
+V: street=거리; candle=양초; fridge=냉장고; go bad=상하다; raise=들어 올리다; carry=나르다; once=한 번; inside=안에; second=두 번째의; come back on=(불이) 다시 들어오다; bright=밝은
+Q: Why did they eat together on the roof? | *The power went out and the food would go bad. | It was Mr. Han's birthday. | The restaurant in the street was closed. | 정전으로 냉장고 음식이 상할 것 같아 준호가 제안했습니다.
+Q: Who got the second key? | *Mr. Han | Mrs. Oh | Juno | 1화에서 쪽지가 말한 '친구'는 옆집의 한 할아버지였습니다.
+Q: Why did Mrs. Oh say "The soup is still hot"? | *She wanted to stay with everyone a little longer. | She was afraid of dark stairs. | She thought the soup was dangerous. | 수프가 뜨겁다는 말은 더 함께 있고 싶다는 마음의 표현입니다.
+R: the last day of summer / no lights / everybody brought one thing / the second key / still hot
+G: be going to와 will :: 눈앞의 근거로 예측할 때는 be going to, 그 자리에서의 의지나 질문에는 will이 자연스럽습니다. **The food is going to go bad.** / **Will you go down now?**
+G: 돌아오는 소재(callback) :: 1화의 열쇠, 2화의 수프, 3화의 의자, 4화의 음악이 마지막 화에 모두 다시 나옵니다. 낭독할 때 앞 이야기를 떠올리며 살짝 강조해 보세요.

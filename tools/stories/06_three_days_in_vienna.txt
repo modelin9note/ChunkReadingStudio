@@ -1,0 +1,332 @@
+## vienna | 빈에서의 사흘 | Three Days in Vienna | B2 | 첫 국제학회에 참가한 연구원 지원의 사흘입니다. 공항, 호텔, 발표, 질의응답, 만찬, 귀국까지 실제로 쓰는 대화가 이야기 속에 들어 있습니다.
+
+@@ T31 | B2 | A Bag in Frankfurt | 프랑크푸르트에 남은 가방 | 여행 드라마 · 1화 | 공손한 요청, 문제 설명하기
+X: 발표는 내일 아침. 그런데 포스터가 든 가방은 아직 프랑크푸르트에 있습니다.
+E: By the time | Jiwon reached Vienna, | the baggage belt | had stopped moving.
+K: ~할 무렵에는 | 지원이 빈에 도착했을 | 수하물 벨트가 | 이미 멈춰 있었다
+N: 지원이 빈에 도착했을 때 수하물 벨트는 이미 멈춰 있었다.
+E: She was the only passenger | left in the hall, | and her suitcase | was not there.
+K: 그녀는 유일한 승객이었다 | 홀에 남은 | 그리고 그녀의 여행 가방은 | 거기 없었다
+N: 홀에 남은 승객은 그녀뿐이었고, 그녀의 가방은 보이지 않았다.
+E: "Excuse me," | she said | at the service desk. | "I'm afraid | my luggage | hasn't arrived."
+K: "실례합니다" | 그녀가 말했다 | 안내 창구에서 | "유감스럽게도 | 제 짐이 | 도착하지 않았어요"
+N: "실례합니다." 그녀가 안내 창구에서 말했다. "제 짐이 아직 도착하지 않은 것 같아요."
+~
+E: The clerk | typed for a while. | "It is still | in Frankfurt. | Your connection | was too short."
+K: 직원은 | 한동안 자판을 두드렸다 | "그것은 아직 | 프랑크푸르트에 있네요 | 고객님의 환승 시간이 | 너무 짧았습니다"
+N: 직원이 한동안 자판을 두드렸다. "아직 프랑크푸르트에 있네요. 환승 시간이 너무 짧았습니다."
+E: "Could you tell me | when it will get here? | I'm giving a presentation | tomorrow morning, | and my notes | are in that bag."
+K: "알려 주시겠어요 | 언제 여기 도착할지 | 제가 발표를 하거든요 | 내일 아침에 | 그리고 제 원고가 | 그 가방에 있어요"
+N: "언제쯤 도착할지 알려 주시겠어요? 내일 아침에 발표가 있는데 원고가 그 가방에 있거든요."
+E: "It should be | on the first flight. | We will deliver it | to your hotel | by noon."
+K: "아마 있을 겁니다 | 첫 비행편에 | 저희가 배달해 드리겠습니다 | 호텔로 | 정오까지"
+N: "첫 비행편에 실릴 겁니다. 정오까지 호텔로 배달해 드리겠습니다."
+E: Her talk | was at nine.
+K: 그녀의 발표는 | 아홉 시였다
+N: 발표는 아홉 시였다.
+~
+E: Jiwon took a breath | and remembered | something | her supervisor | used to say: | first the facts, | then the feelings.
+K: 지원은 숨을 들이쉬었다 | 그리고 떠올렸다 | 무언가를 | 지도교수가 | 늘 하던 말을 | 먼저 사실을 | 그다음에 감정을
+N: 지원은 숨을 들이쉬고 지도교수가 늘 하던 말을 떠올렸다. 먼저 사실, 그다음에 감정.
+E: Fact: | the slides | were on her laptop. | Fact: | the laptop | was on her back.
+K: 사실 | 슬라이드는 | 노트북에 있었다 | 사실 | 노트북은 | 등에 메고 있었다
+N: 사실 하나, 슬라이드는 노트북에 있다. 사실 둘, 노트북은 등에 메고 있다.
+E: Feeling: | she wanted | to go home.
+K: 감정 | 그녀는 원했다 | 집에 가기를
+N: 감정, 집에 가고 싶다.
+E: "Is there anything else | I can do for you?" | the clerk asked, | more kindly now.
+K: "다른 것이 있을까요 | 제가 해 드릴 수 있는" | 직원이 물었다 | 이제는 더 친절하게
+N: "더 도와드릴 일이 있을까요?" 직원이 한결 친절한 목소리로 물었다.
+~
+E: "Yes," | said Jiwon. | "How do I say | 'I practiced this | on the plane' | in German?"
+K: "네" | 지원이 말했다 | "어떻게 말하나요 | '이건 연습했어요 | 비행기에서'를 | 독일어로"
+N: "네." 지원이 말했다. "'비행기에서 연습했어요'를 독일어로 어떻게 말하죠?"
+E: For the first time | that night, | somebody laughed, | and it was her.
+K: 처음으로 | 그날 밤 | 누군가 웃었다 | 그리고 그것은 그녀였다
+N: 그날 밤 처음으로 누군가 웃었다. 웃은 사람은 그녀 자신이었다.
+V: by the time=~할 무렵에는; baggage belt=수하물 벨트; I'm afraid=유감스럽지만; luggage=짐; clerk=직원; connection=환승, 연결편; presentation=발표; notes=원고, 메모; deliver=배달하다; by noon=정오까지; take a breath=숨을 들이쉬다; supervisor=지도교수; fact=사실; kindly=친절하게
+Q: Why was Jiwon's bag in Frankfurt? | *Her connection time was too short. | She had left it at the hotel. | It was too heavy for the plane. | "Your connection was too short." 환승 시간이 짧아 짐이 옮겨지지 못했습니다.
+Q: Why was "by noon" a problem? | *Her talk was at nine in the morning. | The hotel closed at noon. | Her flight home was at eleven. | 발표가 아홉 시라 정오에 도착하면 늦습니다.
+Q: How did she calm herself? | *She separated facts from feelings. | She called her supervisor. | She went straight to sleep. | "first the facts, then the feelings"라는 조언을 떠올렸습니다.
+R: the belt had stopped / my luggage hasn't arrived / by noon / first the facts, then the feelings / somebody laughed
+G: I'm afraid (that) … :: 나쁜 소식을 부드럽게 꺼내는 표현입니다. 무섭다는 뜻이 아닙니다. **I'm afraid my luggage hasn't arrived.** 학회에서는 **I'm afraid we don't have that data.** 로 씁니다.
+G: should be — 예상 :: 의무가 아니라 '(순조롭다면) ~일 것이다'입니다. **It should be on the first flight.** 100% 약속은 아니므로 **Could you tell me when …?** 으로 다시 확인합니다.
+
+@@ T32 | B2 | The Room Upstairs from the Kitchen | 주방 위의 방 | 여행 드라마 · 2화 | 불편 말하기, would you mind -ing
+X: 밤 열한 시, 겨우 찾아간 호텔 방 바닥이 울리기 시작합니다.
+E: The hotel | was small and old, | and the receptionist | had already turned off | half the lights.
+K: 호텔은 | 작고 오래되었다 | 그리고 접수 직원은 | 이미 꺼 놓았다 | 전등의 절반을
+N: 호텔은 작고 오래되었고, 접수 직원은 이미 전등을 절반쯤 꺼 놓은 뒤였다.
+E: "I have a reservation | under the name Park," | said Jiwon. | "Park Jiwon, | three nights."
+K: "예약했습니다 | 박이라는 이름으로" | 지원이 말했다 | "박지원 | 사흘 밤입니다"
+N: "박이라는 이름으로 예약했습니다." 지원이 말했다. "박지원, 3박입니다."
+E: "Of course. | Breakfast is | from half past six, | and the lift | is resting | this week."
+K: "그럼요 | 아침 식사는 ~입니다 | 여섯 시 반부터 | 그리고 승강기는 | 쉬고 있습니다 | 이번 주에"
+N: "네, 확인됐습니다. 아침 식사는 여섯 시 반부터이고, 승강기는 이번 주에 쉬는 중입니다."
+E: She climbed | four floors, | lay down | in her clothes, | and closed her eyes.
+K: 그녀는 올라갔다 | 네 층을 | 누웠다 | 옷을 입은 채 | 그리고 눈을 감았다
+N: 그녀는 네 층을 걸어 올라가 옷을 입은 채 누워 눈을 감았다.
+~
+E: At that moment | the floor | began to sing.
+K: 바로 그 순간 | 바닥이 | 노래하기 시작했다
+N: 바로 그때 바닥이 노래하기 시작했다.
+E: It was a deep, | steady hum, | like a refrigerator | with something | on its mind.
+K: 그것은 깊고 | 고른 웅웅거림이었다 | 냉장고 같은 | 무언가를 | 마음에 담아 둔
+N: 고민거리가 있는 냉장고처럼 낮고 고르게 웅웅거리는 소리였다.
+E: She rehearsed | her opening sentence | three times, | and each time | the floor | came in | on the second word.
+K: 그녀는 연습했다 | 첫 문장을 | 세 번 | 그리고 매번 | 바닥이 | 끼어들었다 | 두 번째 단어에서
+N: 그녀가 첫 문장을 세 번 연습하는 동안 바닥은 매번 두 번째 단어에서 끼어들었다.
+E: In Seoul, | she would have said | nothing.
+K: 서울이었다면 | 그녀는 말했을 것이다 | 아무것도 (말하지 않았을)
+N: 서울이었다면 그녀는 아무 말도 하지 않았을 것이다.
+~
+E: She went back downstairs. | "I'm sorry | to bother you, | but there is a noise | under my room, | and I have to speak | in public | tomorrow."
+K: 그녀는 다시 내려갔다 | "죄송합니다 | 귀찮게 해 드려서 | 그런데 소리가 나요 | 제 방 밑에서 | 그리고 저는 말해야 합니다 | 사람들 앞에서 | 내일"
+N: 그녀는 다시 내려갔다. "번거롭게 해서 죄송한데, 방 밑에서 소리가 나서요. 내일 사람들 앞에서 발표를 해야 하거든요."
+E: "Ah, | the kitchen fan," | he said sadly. | "It has been here | longer than I have."
+K: "아 | 주방 환풍기군요" | 그가 슬프게 말했다 | "그것은 여기 있었죠 | 저보다 오래"
+N: "아, 주방 환풍기군요." 그가 슬픈 얼굴로 말했다. "저보다 여기 오래 있었답니다."
+E: "Would you mind | turning it off, | or could I possibly | change rooms?"
+K: "~해 주실 수 있을까요 | 그것을 끄는 것을 | 아니면 혹시 제가 | 방을 바꿀 수 있을까요"
+N: "그걸 좀 꺼 주실 수 있을까요? 아니면 혹시 방을 바꿀 수 있을까요?"
+~
+E: He looked at her, | at the clock, | and at a row | of empty hooks | behind him.
+K: 그는 그녀를 바라보았다 | 시계를 | 그리고 한 줄을 | 빈 고리들의 | 자기 뒤의
+N: 그는 그녀를 보고, 시계를 보고, 뒤쪽에 줄지어 있는 빈 열쇠 고리들을 보았다.
+E: Then he took a key | from his own pocket. | "Room twelve. | It is mine. | I am on duty | all night anyway."
+K: 그러고는 열쇠를 꺼냈다 | 자기 주머니에서 | "12호실입니다 | 제 방이에요 | 저는 근무거든요 | 어차피 밤새"
+N: 그러고는 자기 주머니에서 열쇠를 꺼냈다. "12호실입니다. 제 방이에요. 저는 어차피 밤새 근무라서요."
+E: On the pillow | she found | a chocolate | and a note | in careful English: | "Speak slowly. | Everybody is tired."
+K: 베개 위에서 | 그녀는 발견했다 | 초콜릿 하나를 | 그리고 쪽지를 | 정성스러운 영어로 쓴 | "천천히 말하세요 | 모두 피곤하니까요"
+N: 베개 위에는 초콜릿 하나와 정성스러운 영어로 쓴 쪽지가 놓여 있었다. "천천히 말하세요. 모두 피곤하니까요."
+V: receptionist=접수 직원; reservation=예약; half past six=여섯 시 반; lift=승강기(영국식); lie down=눕다; steady=고른; have ~ on one's mind=~이 마음에 걸리다; rehearse=연습하다; bother=귀찮게 하다; in public=사람들 앞에서; fan=환풍기; Would you mind -ing=~해 주시겠어요; possibly=혹시; hook=고리; on duty=근무 중인; anyway=어차피; pillow=베개
+Q: What was the noise under her room? | *The kitchen fan | A broken refrigerator | A party downstairs | 접수 직원이 "the kitchen fan"이라고 했습니다.
+Q: How did Jiwon act differently from how she would in Seoul? | *She politely asked for a change. | She left the hotel at once. | She said nothing and tried to sleep. | "In Seoul, she would have said nothing." 이번에는 정중하게 요청했습니다.
+Q: What did the receptionist do? | *He gave her his own room. | He turned off the lights. | He called another hotel. | 밤새 근무하므로 자기 방 열쇠를 내주었습니다.
+R: under the name Park / the floor began to sing / sorry to bother you / would you mind…? / Speak slowly
+G: Would you mind + -ing? :: 직역하면 '~하는 것을 꺼리시나요?'이므로 승낙할 때는 **No, not at all.** 이라고 답합니다. **Would you mind turning it off?** 끝을 살짝 올리세요.
+G: 가정법으로 드러내는 성격 :: **In Seoul, she would have said nothing.** if절 없이 In Seoul만으로 가정을 나타냅니다. 인물의 변화를 한 줄로 보여 줍니다.
+
+@@ T33 | B2 | Twelve Minutes | 12분 | 여행 드라마 · 3화 | 발표 표지어, 시간 압박 묘사
+X: 레이저 포인터는 말을 듣지 않고, 앞줄에는 그 분야의 교과서를 쓴 사람이 앉아 있습니다.
+E: "Our next speaker | comes from Korea," | said the chair, | and three hundred people | turned a page.
+K: "다음 발표자는 | 한국에서 오셨습니다" | 좌장이 말했다 | 그리고 삼백 명이 | 책장을 넘겼다
+N: "다음 발표자는 한국에서 오셨습니다." 좌장이 말하자 삼백 명이 책장을 넘겼다.
+E: Jiwon walked | to the podium | in yesterday's clothes.
+K: 지원은 걸어갔다 | 연단으로 | 어제 입은 옷차림으로
+N: 지원은 어제 입은 옷차림 그대로 연단으로 걸어갔다.
+E: In the front row | sat Professor Lindqvist, | whose textbook | she had underlined | so heavily | that the pages | had torn.
+K: 앞줄에는 | 린드크비스트 교수가 앉아 있었다 | 그의 교과서를 | 그녀가 밑줄 그었던 | 너무나 많이 | 그래서 책장이 | 찢어진
+N: 앞줄에는 린드크비스트 교수가 앉아 있었다. 그녀가 책장이 찢어질 만큼 밑줄을 그어 댄 교과서의 저자였다.
+~
+E: "Good morning, everyone. | Thank you | for the introduction," | she began, | and her voice | came out | two sizes too small.
+K: "여러분 안녕하세요 | 감사합니다 | 소개해 주셔서" | 그녀가 시작했다 | 그리고 목소리가 | 나왔다 | 두 치수는 작게
+N: "여러분, 안녕하세요. 소개해 주셔서 감사합니다." 그녀가 말을 꺼냈지만 목소리는 두 치수쯤 작게 나왔다.
+E: She pressed the button. | Nothing happened. | She pressed it again, | and four slides | flew past.
+K: 그녀는 버튼을 눌렀다 | 아무 일도 없었다 | 다시 눌렀다 | 그러자 슬라이드 네 장이 | 휙 지나갔다
+N: 버튼을 눌렀다. 아무 일도 없었다. 다시 누르자 슬라이드 네 장이 한꺼번에 넘어가 버렸다.
+E: Somebody coughed. | Speak slowly, | she thought. | Everybody is tired.
+K: 누군가 기침했다 | 천천히 말하자 | 그녀는 생각했다 | 모두 피곤하다
+N: 누군가 기침을 했다. 천천히 말하자, 하고 그녀는 생각했다. 모두 피곤하니까.
+~
+E: "Let me go back | for a moment," | she said, | and this time | she smiled. | "The conclusion | was not supposed | to arrive | before my luggage."
+K: "뒤로 돌아가겠습니다 | 잠시" | 그녀가 말했다 | 그리고 이번에는 | 미소 지었다 | "결론이 | ~하면 안 되는데요 | 도착하면 | 제 짐보다 먼저"
+N: "잠시 앞 장으로 돌아가겠습니다." 이번에는 그녀가 미소를 지었다. "결론이 제 짐보다 먼저 도착하면 안 되는데 말이죠."
+E: The laugh | was short, | but it was warm, | and it opened a door.
+K: 웃음은 | 짧았다 | 하지만 따뜻했다 | 그리고 그것이 문을 열어 주었다
+N: 웃음은 짧았지만 따뜻했고, 그것이 문을 열어 주었다.
+E: "I'd like to start | with a simple question. | If you wear a dosimeter | on your chest, | what does it know | about your eyes?"
+K: "시작하고 싶습니다 | 간단한 질문으로 | 만약 선량계를 찬다면 | 가슴에 | 그것은 무엇을 알까요 | 여러분의 눈에 대해"
+N: "간단한 질문으로 시작하겠습니다. 선량계를 가슴에 차고 있다면, 그 선량계는 여러분의 눈에 대해 무엇을 알고 있을까요?"
+E: People | put down | their phones.
+K: 사람들이 | 내려놓았다 | 휴대전화를
+N: 사람들이 휴대전화를 내려놓았다.
+~
+E: After that | there was only the story: | what they had measured, | what they had expected, | and where the two | had come apart.
+K: 그 뒤로는 | 이야기만 있었다 | 그들이 무엇을 측정했는지 | 무엇을 예상했는지 | 그리고 그 둘이 어디서 | 갈라졌는지
+N: 그 뒤로는 이야기만 남았다. 무엇을 측정했고, 무엇을 예상했으며, 그 둘이 어디서 갈라졌는지.
+E: "To sum up," | she heard herself say, | "for most tasks | the chest | is a good witness. | Near the valves, | it is not."
+K: "요약하면" | 그녀는 자신이 말하는 것을 들었다 | "대부분의 작업에서 | 가슴은 | 좋은 증인입니다 | 밸브 근처에서는 | 그렇지 않습니다"
+N: "요약하면, 대부분의 작업에서 가슴은 좋은 증인입니다. 하지만 밸브 근처에서는 그렇지 않습니다." 그녀는 자기 입에서 나오는 말을 들었다.
+E: The yellow light | came on. | She had | forty seconds left, | and she gave them back.
+K: 노란불이 | 들어왔다 | 그녀에게는 | 40초가 남아 있었다 | 그리고 그것을 돌려주었다
+N: 노란불이 들어왔다. 40초가 남아 있었고, 그녀는 그 시간을 청중에게 돌려주었다.
+V: chair=좌장; podium=연단; row=줄; textbook=교과서; underline=밑줄을 긋다; tear=찢어지다; introduction=소개; fly past=휙 지나가다; cough=기침하다; conclusion=결론; be supposed to=~하기로 되어 있다; dosimeter=선량계; chest=가슴; come apart=갈라지다; to sum up=요약하면; witness=증인; valve=밸브
+Q: What went wrong at the start of the talk? | *The slides jumped forward. | The microphone stopped working. | She forgot the title. | 버튼을 다시 누르자 슬라이드 네 장이 한꺼번에 넘어갔습니다.
+Q: How did she win back the audience? | *With a small joke and a simple question | By speaking faster | By apologizing many times | 짐에 관한 농담으로 분위기를 풀고 질문으로 관심을 모았습니다.
+Q: What does "the chest is a good witness" mean? | *A chest dosimeter usually estimates the dose well. | People should cover their chests. | Doctors examined the workers' chests. | 대부분의 작업에서는 가슴 선량계가 잘 대표하지만 밸브 근처에서는 그렇지 않다는 비유입니다.
+R: yesterday's clothes / four slides flew past / before my luggage / what does it know about your eyes? / forty seconds left
+G: 발표 표지어 :: 시작 **I'd like to start with …** / 되돌아가기 **Let me go back for a moment.** / 마무리 **To sum up, …** 표지어 뒤에서 반 박자 쉬면 청중이 따라올 시간이 생깁니다.
+G: 질문으로 여는 도입 :: 통계보다 질문 하나가 빠릅니다. **If you wear a dosimeter on your chest, what does it know about your eyes?** chest와 eyes에 강세를 두어 대비시키세요.
+
+@@ T34 | B2 | The Question from the Back | 뒷줄에서 온 질문 | 여행 드라마 · 4화 | 질의응답 표현, 부분 동의
+X: 준비한 질문은 하나도 나오지 않았습니다. 그리고 뒷줄에서 손이 하나 올라갑니다.
+E: "Thank you | for a very clear talk," | said the chair. | "We have time | for two questions."
+K: "감사합니다 | 매우 명료한 발표를 해 주셔서" | 좌장이 말했다 | "시간이 있습니다 | 질문 두 개를 받을"
+N: "매우 명료한 발표 감사합니다." 좌장이 말했다. "질문을 두 개 받을 시간이 있습니다."
+E: Jiwon had prepared | eleven answers. | None of them | matched | the first question.
+K: 지원은 준비해 두었다 | 답변 열한 개를 | 그중 어느 것도 ~않았다 | 들어맞지 | 첫 번째 질문에
+N: 지원은 답변을 열한 개나 준비했지만, 그 어느 것도 첫 번째 질문에 들어맞지 않았다.
+E: It came | in a fast Scottish accent, | and she caught | only the last word: | "angle."
+K: 그것은 나왔다 | 빠른 스코틀랜드 억양으로 | 그리고 그녀는 알아들었다 | 마지막 단어만 | "각도"
+N: 질문은 빠른 스코틀랜드 억양이었고, 그녀가 알아들은 것은 마지막 단어 "각도"뿐이었다.
+~
+E: "I'm sorry, | could you say that again, | a little more slowly?" | she asked. | "I want to be sure | I answer | the right question."
+K: "죄송합니다만 | 다시 말씀해 주시겠어요 | 조금 더 천천히" | 그녀가 물었다 | "확실히 하고 싶어서요 | 제가 답하는 것을 | 맞는 질문에"
+N: "죄송합니다만, 조금만 더 천천히 다시 말씀해 주시겠어요? 질문을 정확히 이해하고 답하고 싶어서요." 그녀가 말했다.
+E: He repeated it, | and the room | seemed to breathe out | with her.
+K: 그는 그것을 되풀이했다 | 그러자 장내가 | 숨을 내쉬는 것 같았다 | 그녀와 함께
+N: 그가 질문을 되풀이하자, 장내가 그녀와 함께 안도의 숨을 내쉬는 듯했다.
+E: "If I understand correctly, | you're asking | whether the angle | of the radiation | could explain the difference. | That's a good point. | Partly, yes."
+K: "제가 바르게 이해했다면 | 질문하시는 것은 | 각도가 ~인지이군요 | 방사선의 | 그 차이를 설명할 수 있는지 | 좋은 지적입니다 | 부분적으로는 그렇습니다"
+N: "제가 바르게 이해했다면, 방사선의 입사 각도로 그 차이를 설명할 수 있느냐는 질문이시군요. 좋은 지적입니다. 부분적으로는 그렇습니다."
+~
+E: Then | a hand went up | in the last row.
+K: 그때 | 손 하나가 올라갔다 | 마지막 줄에서
+N: 그때 마지막 줄에서 손이 하나 올라갔다.
+E: "Your sample | is thirty-one workers," | said a woman | with a red scarf. | "Why should anyone | change a procedure | because of | thirty-one people?"
+K: "표본이 | 작업자 31명이군요" | 한 여성이 말했다 | 빨간 스카프를 두른 | "왜 누군가가 | 절차를 바꿔야 하죠 | ~ 때문에 | 서른한 명"
+N: "표본이 작업자 31명이군요." 빨간 스카프를 두른 여성이 말했다. "겨우 서른한 명 때문에 절차를 바꿔야 할 이유가 있나요?"
+E: The silence | had edges.
+K: 침묵에는 | 날이 서 있었다
+N: 침묵에 날이 서 있었다.
+~
+E: Jiwon wanted | to defend | every one of the thirty-one, | whose names she knew.
+K: 지원은 ~하고 싶었다 | 변호하고 | 그 서른한 명 하나하나를 | 이름을 다 아는
+N: 지원은 이름까지 다 아는 그 서른한 명을 한 사람 한 사람 변호하고 싶었다.
+E: Instead she said, | "You're right. | On its own, | our study | shouldn't change | anything."
+K: 대신 그녀는 말했다 | "맞습니다 | 그것만으로는 | 저희 연구가 | 바꾸어서는 안 됩니다 | 아무것도"
+N: 대신 그녀는 이렇게 말했다. "맞습니다. 저희 연구 하나만으로 무언가를 바꾸어서는 안 됩니다."
+E: The red scarf | tilted, | surprised.
+K: 빨간 스카프가 | 갸웃했다 | 놀란 듯이
+N: 빨간 스카프가 놀란 듯 갸웃했다.
+E: "What it can change | is the next question. | We used to ask | whether the difference exists. | Now we can ask | how large it is, | and for whom."
+K: "그것이 바꿀 수 있는 것은 | 다음 질문입니다 | 저희는 묻곤 했습니다 | 차이가 존재하는지를 | 이제 물을 수 있습니다 | 그것이 얼마나 큰지 | 그리고 누구에게 그런지를"
+N: "이 연구가 바꿀 수 있는 것은 다음 질문입니다. 예전에는 차이가 존재하느냐고 물었지만, 이제는 그 차이가 얼마나 크고 누구에게 나타나느냐고 물을 수 있습니다."
+~
+E: "I'm afraid | we are out of time," | said the chair, | but the woman | was already | writing something down.
+K: "유감이지만 | 시간이 다 됐습니다" | 좌장이 말했다 | 하지만 그 여성은 | 이미 | 무언가를 적고 있었다
+N: "아쉽지만 시간이 다 됐습니다." 좌장이 말했지만, 그 여성은 이미 무언가를 적고 있었다.
+V: match=들어맞다; accent=억양; angle=각도; repeat=되풀이하다; breathe out=숨을 내쉬다; correctly=바르게; partly=부분적으로; sample=표본; scarf=스카프; procedure=절차; edge=날, 가장자리; defend=변호하다; on its own=그것만으로; tilt=기울이다; out of time=시간이 다 된
+Q: What did Jiwon do when she did not catch the question? | *She asked the speaker to repeat it more slowly. | She guessed and gave an answer. | She asked the chair to answer. | "could you say that again, a little more slowly?" 이유까지 덧붙여 정중했습니다.
+Q: How did she answer the hard question? | *She agreed with the limit, then showed what the study could do. | She said the sample was large enough. | She refused to answer. | 한계를 먼저 인정하고, 연구가 바꿀 수 있는 것은 '다음 질문'이라고 답했습니다.
+Q: What does "The silence had edges" mean? | *The silence felt tense and sharp. | The room was too small. | People had left the room. | 날이 선 듯 긴장된 침묵이라는 비유입니다.
+R: eleven answers / could you say that again? / thirty-one workers / You're right / the next question
+G: 되묻기 → 바꾸어 말하기 → 답하기 :: **Could you say that again?** → **If I understand correctly, you're asking whether …** → **That's a good point. Partly, yes.** 이 3단계면 대부분의 질문에 시간을 벌 수 있습니다.
+G: 인정하고 방향 바꾸기 :: **You're right. On its own, our study shouldn't change anything. What it can change is …** 한계를 먼저 인정하면 뒤의 주장이 더 강해집니다. can에 강세를 두세요.
+
+@@ T35 | B2 | Dinner for Six | 여섯 사람의 저녁 | 여행 드라마 · 5화 | 스몰토크, 관심 표현과 되묻기
+X: 빨간 스카프의 여성이 지원의 옆자리에 앉습니다.
+E: The conference dinner | was held | in a wine cellar | with tables for six | and no seating plan, | which is how courage | is tested | in science.
+K: 학회 만찬은 | 열렸다 | 와인 저장고에서 | 여섯 명씩 앉는 탁자가 있고 | 좌석표는 없는 | 그것이 용기가 ~하는 방식이다 | 시험받는 | 과학계에서
+N: 학회 만찬은 여섯 명씩 앉는 탁자만 있고 좌석표는 없는 와인 저장고에서 열렸다. 과학계에서는 용기를 그런 식으로 시험한다.
+E: Jiwon chose | the table | nearest the exit.
+K: 지원은 골랐다 | 탁자를 | 출구에서 가장 가까운
+N: 지원은 출구에서 가장 가까운 탁자를 골랐다.
+E: "Is this seat taken?" | asked a voice. | It was | the red scarf.
+K: "이 자리 비었나요" | 한 목소리가 물었다 | 그것은 ~였다 | 빨간 스카프
+N: "이 자리 비었나요?" 누군가 물었다. 빨간 스카프였다.
+~
+E: "No, please," | said Jiwon, | and moved her glass | as if it were | a piece of evidence.
+K: "네, 앉으세요" | 지원이 말했다 | 그리고 잔을 옮겼다 | 마치 ~인 것처럼 | 증거물 하나
+N: "네, 앉으세요." 지원은 그렇게 말하며 잔을 증거물이라도 되는 듯 옮겨 놓았다.
+E: "I'm Margaret Osei, | from Accra | by way of Leeds. | You must hate me."
+K: "저는 마거릿 오세이예요 | 아크라 출신이고 | 리즈를 거쳐 왔죠 | 제가 미우시겠어요"
+N: "마거릿 오세이예요. 아크라 출신인데 리즈에서 일하죠. 제가 미우시겠어요."
+E: "Not at all. | I was hoping | you would explain | what you wrote down."
+K: "전혀요 | 바라고 있었어요 | 당신이 설명해 주시기를 | 무엇을 적으셨는지"
+N: "전혀요. 무엇을 적으셨는지 여쭤보고 싶었어요."
+E: Margaret laughed | so loudly | that the next table | turned around.
+K: 마거릿은 웃었다 | 너무나 크게 | 그래서 옆 탁자가 | 돌아보았다
+N: 마거릿은 옆 탁자 사람들이 돌아볼 만큼 크게 웃었다.
+~
+E: "I wrote, | 'Ask her | about dinner,'" | she said. | "I have a hundred | and ninety workers | and no good question. | You have a good question | and thirty-one workers."
+K: "저는 썼어요 | '그녀에게 물어보자 | 저녁 식사에 대해'라고" | 그녀가 말했다 | "제게는 백 | 구십 명의 작업자가 있는데 | 좋은 질문이 없어요 | 당신에게는 좋은 질문이 있고 | 작업자가 서른한 명이죠"
+N: "'저녁 같이 먹자고 하기'라고 썼죠." 그녀가 말했다. "저한테는 작업자가 190명 있지만 좋은 질문이 없어요. 당신은 좋은 질문이 있는데 작업자가 서른한 명이고요."
+E: Jiwon | put down her fork.
+K: 지원은 | 포크를 내려놓았다
+N: 지원은 포크를 내려놓았다.
+E: "And what do you do | when you're not | frightening | young researchers?" | asked the man | across the table.
+K: "그런데 무엇을 하시나요 | ~하지 않을 때는 | 겁주지 | 젊은 연구자들을" | 남자가 물었다 | 맞은편의
+N: "그런데 젊은 연구자들을 겁주지 않을 때는 뭘 하세요?" 맞은편 남자가 물었다.
+E: "I sing, badly, | in a church choir. | And you?"
+K: "노래해요, 형편없이 | 교회 성가대에서 | 당신은요"
+N: "교회 성가대에서 노래해요. 형편없지만요. 당신은요?"
+~
+E: So the evening went, | question by question, | each one | handed on | like a dish.
+K: 저녁은 그렇게 흘러갔다 | 질문에서 질문으로 | 하나하나가 | 건네지며 | 음식 접시처럼
+N: 그렇게 저녁은 음식 접시를 건네듯 질문을 주고받으며 흘러갔다.
+E: Jiwon noticed | that nobody | at the table | spoke perfect English, | and that nobody | was waiting for it.
+K: 지원은 알아차렸다 | 아무도 | 그 탁자의 | 완벽한 영어를 하지 않는다는 것을 | 그리고 아무도 | 그것을 기다리지 않는다는 것을
+N: 지원은 그 탁자에 완벽한 영어를 하는 사람도, 완벽한 영어를 기다리는 사람도 없다는 것을 알아차렸다.
+E: "Send me your protocol," | said Margaret | over the coffee. | "Not next month. | Tonight, | before we both | become sensible."
+K: "프로토콜을 보내 줘요" | 마거릿이 말했다 | 커피를 마시며 | "다음 달 말고 | 오늘 밤에 | 우리 둘 다 ~하기 전에 | 분별 있어지기"
+N: "프로토콜을 보내 줘요." 커피를 마시며 마거릿이 말했다. "다음 달 말고 오늘 밤에요. 우리 둘 다 정신 차리기 전에."
+V: be held=열리다; wine cellar=와인 저장고; seating plan=좌석표; courage=용기; exit=출구; Is this seat taken?=이 자리 주인 있나요?; evidence=증거; by way of=~를 거쳐; Not at all=전혀요; turn around=돌아보다; frighten=겁주다; choir=합창단, 성가대; badly=형편없이; hand on=건네다; notice=알아차리다; protocol=연구 계획서, 프로토콜; sensible=분별 있는
+Q: Why did Margaret want to talk to Jiwon? | *She had many workers but needed a good question. | She wanted to apologize for being late. | She was looking for a new job. | 190명의 자료와 지원의 질문을 합치자는 제안입니다.
+Q: What did Jiwon notice about English at the table? | *Nobody spoke it perfectly and nobody cared. | Everyone spoke it faster than she did. | Only Margaret could speak it. | 완벽한 영어를 하는 사람도, 기다리는 사람도 없었습니다.
+Q: What does "before we both become sensible" mean? | *Let's act now, before we start to hesitate. | We should think carefully for a month. | We have drunk too much coffee. | 신중해져서 망설이기 전에 바로 실행하자는 농담입니다.
+R: no seating plan / Is this seat taken? / a hundred and ninety workers / question by question / before we both become sensible
+G: Is this seat taken? — No, please. :: '이미 주인이 있나요?'라는 질문이므로 비어 있으면 **No**로 답합니다. 우리말 "네, 앉으세요"와 반대이니 주의하세요.
+G: And you? — 되돌려 묻기 :: 스몰토크는 답 + 되묻기로 이어집니다. **I sing, badly, in a church choir. And you?** 짧은 답에 작은 정보 하나를 더하면 상대가 다음 질문을 하기 쉽습니다.
+
+@@ T36 | B2 | Something to Declare | 신고할 것 | 여행 드라마 · 마지막 화 | 회고와 마무리, not … but …
+X: 마지막 날, 드디어 가방이 도착합니다. 열어 보니 정작 필요한 것은 하나도 없습니다.
+E: The suitcase arrived | on the third day, | two hours | before her flight home, | wearing | an orange sticker | that said SORRY.
+K: 여행 가방은 도착했다 | 사흘째 되는 날 | 두 시간 | 귀국 비행기보다 전에 | 붙인 채 | 주황색 스티커를 | 미안하다고 쓰인
+N: 가방은 사흘째 되는 날, 귀국 비행기 두 시간 전에 '미안합니다'라고 쓰인 주황색 스티커를 붙인 채 도착했다.
+E: Jiwon opened it | on the floor | of the lobby.
+K: 지원은 그것을 열었다 | 바닥에서 | 로비의
+N: 지원은 로비 바닥에서 가방을 열었다.
+E: Inside | were two ironed shirts, | a pair of shoes | she had bought | for the talk, | and forty pages of notes.
+K: 안에는 | 다림질한 셔츠 두 벌이 있었다 | 구두 한 켤레가 | 그녀가 산 | 발표를 위해 | 그리고 40쪽의 원고가
+N: 안에는 다림질한 셔츠 두 벌, 발표를 위해 산 구두 한 켤레, 그리고 40쪽짜리 원고가 들어 있었다.
+E: She had needed | none of it.
+K: 그녀는 필요로 하지 않았다 | 그중 어느 것도
+N: 그중 필요했던 것은 하나도 없었다.
+~
+E: "So you had | a bad trip," | said the receptionist, | looking at the sticker.
+K: "그러니까 하셨군요 | 힘든 여행을" | 접수 직원이 말했다 | 스티커를 보며
+N: "고생스러운 여행이었군요." 접수 직원이 스티커를 보며 말했다.
+E: She thought about | the empty baggage hall, | the singing floor, | the slides | that flew.
+K: 그녀는 생각했다 | 텅 빈 수하물장을 | 노래하는 바닥을 | 슬라이드를 | 날아가 버린
+N: 그녀는 텅 빈 수하물장과 노래하던 바닥, 날아가 버린 슬라이드를 떠올렸다.
+E: She thought about | thirty-one people | who had become | two hundred | and twenty-one.
+K: 그녀는 생각했다 | 서른한 명을 | ~이 된 | 이백 | 스물한 명
+N: 이제 221명이 된 서른한 명을 떠올렸다.
+E: "No," | she said. | "I had a good trip | with bad luggage."
+K: "아니요" | 그녀가 말했다 | "좋은 여행이었어요 | 짐이 말썽이었던"
+N: "아니요. 짐이 말썽이었을 뿐, 좋은 여행이었어요." 그녀가 말했다.
+~
+E: He came around | the desk | to shake her hand, | and she gave him | the chocolate | she had bought him | in return.
+K: 그는 돌아 나왔다 | 접수대를 | 그녀와 악수하려고 | 그리고 그녀는 그에게 주었다 | 초콜릿을 | 그를 위해 산 | 보답으로
+N: 그가 악수를 하려고 접수대를 돌아 나왔고, 그녀는 보답으로 산 초콜릿을 건넸다.
+E: "Did you speak slowly?" | he asked.
+K: "천천히 말했나요" | 그가 물었다
+N: "천천히 말하셨나요?" 그가 물었다.
+E: "I did. | Everybody woke up."
+K: "그랬어요 | 모두 깨어났죠"
+N: "네. 다들 잠이 깨던걸요."
+~
+E: On the plane | she took out | a clean sheet of paper | and wrote down | what she would tell | the students | in her lab.
+K: 비행기에서 | 그녀는 꺼냈다 | 깨끗한 종이 한 장을 | 그리고 적었다 | 말해 줄 것을 | 학생들에게 | 연구실의
+N: 비행기에서 그녀는 깨끗한 종이 한 장을 꺼내 연구실 학생들에게 들려줄 이야기를 적었다.
+E: Not that | the English | would be easy, | but that it | would be enough.
+K: ~가 아니라 | 영어가 | 쉬울 것이라는 | 그것이 ~하다는 | 충분할 것이라는
+N: 영어가 쉬울 것이라는 말이 아니라, 지금의 영어로 충분하다는 말을.
+E: Not that | nothing | would go wrong, | but that people, | in general, | are waiting | for a reason | to be kind.
+K: ~가 아니라 | 아무것도 ~않는다는 | 잘못되지 | 사람들은 ~라는 것을 | 대체로 | 기다리고 있다는 | 이유를 | 친절해질
+N: 아무 문제도 생기지 않을 것이라는 말이 아니라, 사람들은 대체로 친절해질 이유를 기다리고 있다는 말을.
+E: At customs, | the officer | pointed to her suitcase. | "Anything to declare?"
+K: 세관에서 | 직원이 | 그녀의 가방을 가리켰다 | "신고할 것이 있습니까"
+N: 세관에서 직원이 그녀의 가방을 가리켰다. "신고할 것 있으십니까?"
+E: "Not in there," | said Jiwon.
+K: "그 안에는 없습니다" | 지원이 말했다
+N: "그 안에는 없어요." 지원이 말했다.
+V: flight home=귀국 비행기; sticker=스티커; lobby=로비; iron=다림질하다; a pair of=한 켤레의; shake hands=악수하다; in return=보답으로; wake up=깨어나다; sheet=(종이) 한 장; go wrong=잘못되다; in general=대체로; customs=세관; officer=직원, 관리; point to=~을 가리키다; declare=신고하다
+Q: What did Jiwon learn from the suitcase? | *She had managed well without the things in it. | The airline had lost her notes. | Someone had opened it. | "She had needed none of it." 준비물 없이도 해냈다는 깨달음입니다.
+Q: How did "thirty-one" become "two hundred and twenty-one"? | *Margaret's 190 workers joined the study. | More people came to her talk. | She counted the hotel guests. | 31 + 190 = 221. 마거릿과의 공동 연구가 성사되었음을 알려 줍니다.
+Q: What does "Not in there" suggest? | *What she brought home was not in the bag. | She had hidden something in her pocket. | Her suitcase was empty. | 신고할 만한 귀한 것은 가방이 아니라 자신 안에 있다는 재치 있는 답입니다.
+R: a sticker that said SORRY / she had needed none of it / a good trip with bad luggage / it would be enough / Not in there
+G: not that A, but that B :: 'A라는 것이 아니라 B라는 것'. **Not that the English would be easy, but that it would be enough.** A는 가볍게, B는 힘주어 읽습니다. 연설과 에세이의 결말에 자주 쓰입니다.
+G: 분사로 붙이는 장면 묘사 :: **The suitcase arrived …, wearing an orange sticker that said SORRY.** 가방이 스티커를 '입고' 도착합니다. 의인화가 유머를 만듭니다.

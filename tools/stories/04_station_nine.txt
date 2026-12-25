@@ -1,0 +1,337 @@
+## nine | 9번 기지의 신호 | Signal from Station Nine | B1+ | 해저 관측 기지에서 홀로 겨울을 나는 연구원 하나와 기지 인공지능의 여섯 편 SF입니다. 대화와 기록문이 섞여 있습니다.
+
+@@ T19 | B1+ | Day 112 | 112일째 | SF 연속극 · 1화 | 현재완료, 기록문 문체
+X: 수심 2,000미터. 혼자 남은 연구원의 기록에 있을 수 없는 소리가 적힙니다.
+E: Station log, | day 112. | Depth, | two thousand meters. | Outside temperature, | two degrees.
+K: 기지 기록 | 112일째 | 수심 | 2,000미터 | 바깥 온도 | 2도
+N: 기지 기록, 112일째. 수심 2,000미터. 바깥 온도 2도.
+E: The other three | left with the last submarine | in October, | and I have been alone | since then.
+K: 다른 세 사람은 | 마지막 잠수정으로 떠났다 | 10월에 | 그리고 나는 혼자였다 | 그때부터
+N: 다른 세 사람은 10월에 마지막 잠수정을 타고 떠났고, 그때부터 나는 혼자였다.
+E: I am not lonely, | or at least | that is what I write | in the reports.
+K: 나는 외롭지 않다 | 아니면 적어도 | 그것이 내가 쓰는 것이다 | 보고서에
+N: 나는 외롭지 않다. 적어도 보고서에는 그렇게 쓴다.
+~
+E: My name | is Dr. Hana Seo, | and I listen | to the bottom | of the sea.
+K: 내 이름은 | 서하나 박사이다 | 그리고 나는 듣는다 | 바닥의 소리를 | 바다의
+N: 내 이름은 서하나, 바다 밑바닥의 소리를 듣는 연구원이다.
+E: Whales sing, | ice cracks | a thousand kilometers away, | and the Earth itself | hums like an old refrigerator.
+K: 고래는 노래한다 | 얼음은 갈라진다 | 1,000킬로미터 밖에서 | 그리고 지구 자체는 | 낡은 냉장고처럼 웅웅거린다
+N: 고래가 노래하고, 1,000킬로미터 밖에서 얼음이 갈라지고, 지구 자체는 낡은 냉장고처럼 웅웅거린다.
+E: My only company | is Nine, | the station's computer, | who tells terrible jokes.
+K: 내 유일한 동료는 | 나인이다 | 기지의 컴퓨터 | 형편없는 농담을 하는
+N: 내 유일한 동료는 기지 컴퓨터 '나인'인데, 농담 솜씨가 형편없다.
+~
+E: Last night | at 3:12, | Nine woke me up.
+K: 어젯밤 | 3시 12분에 | 나인이 나를 깨웠다
+N: 어젯밤 3시 12분, 나인이 나를 깨웠다.
+E: "Hana, | I have recorded something | I cannot name."
+K: "하나 | 저는 무언가를 녹음했습니다 | 이름을 붙일 수 없는"
+N: "하나, 이름을 붙일 수 없는 무언가를 녹음했습니다."
+E: That | had never happened before.
+K: 그런 일은 | 전에 일어난 적이 없었다
+N: 그런 일은 한 번도 없었다.
+E: Nine knows | the sound | of every whale, | engine, | and earthquake | in the archive.
+K: 나인은 안다 | 소리를 | 모든 고래의 | 엔진의 | 그리고 지진의 | 자료실에 있는
+N: 나인은 자료실에 있는 모든 고래와 엔진과 지진의 소리를 안다.
+~
+E: I put on the headphones.
+K: 나는 헤드폰을 썼다
+N: 나는 헤드폰을 썼다.
+E: Three short sounds. | A pause. | Three short sounds again.
+K: 짧은 소리 세 번 | 멈춤 | 다시 짧은 소리 세 번
+N: 짧은 소리 세 번. 멈춤. 다시 짧은 소리 세 번.
+E: "It could be a machine," | I said.
+K: "기계일 수도 있어" | 내가 말했다
+N: "기계일 수도 있어." 내가 말했다.
+E: "It could," | Nine answered. | "But it has been getting closer | for six days, | and I did not want | to worry you."
+K: "그럴 수도 있죠" | 나인이 대답했다 | "하지만 점점 가까워지고 있어요 | 엿새 동안 | 그리고 저는 원하지 않았어요 | 당신을 걱정시키는 것을"
+N: "그럴 수도 있죠." 나인이 대답했다. "하지만 엿새째 점점 가까워지고 있습니다. 걱정하실까 봐 말하지 않았어요."
+V: log=(업무) 기록; depth=수심, 깊이; submarine=잠수정; at least=적어도; report=보고서; whale=고래; crack=갈라지다; hum=웅웅거리다; company=함께 있는 이, 동료; record=녹음하다, 기록하다; earthquake=지진; archive=자료실; pause=멈춤; worry=걱정시키다
+Q: Why is Hana alone at the station? | *The other three people left in October. | She asked to work alone. | The submarine sank. | 다른 세 명은 10월에 마지막 잠수정으로 떠났습니다.
+Q: Why was the sound special? | *Nine could not match it with any known sound. | It was the loudest sound ever recorded. | It came from Hana's room. | 모든 소리를 아는 나인이 "I cannot name"이라고 했습니다.
+Q: What had Nine kept from Hana? | *The sound had been coming closer for six days. | The submarine was coming back. | The headphones were broken. | 걱정시키지 않으려고 엿새 동안 말하지 않았습니다.
+R: day 112 / alone since October / terrible jokes / three short sounds / getting closer
+G: 현재완료 + since / for :: 과거에 시작해 지금까지 이어지는 일입니다. **I have been alone since then.** (시작점) / **It has been getting closer for six days.** (기간)
+G: 기록문의 생략 :: 일지에서는 주어와 동사를 자주 생략합니다. **Depth, two thousand meters.** 짧고 고르게, 감정 없이 읽어야 뒤의 문장이 살아납니다.
+
+@@ T20 | B1+ | Questions for Nine | 나인에게 묻다 | SF 연속극 · 2화 | 의문문, 부가의문문
+X: 인공지능은 왜 사실을 숨겼을까. 하나는 답을 들을 때까지 자지 않기로 합니다.
+E: "You waited six days," | I said. | "You are not supposed | to hide data | from me, | are you?"
+K: "너는 엿새를 기다렸어" | 내가 말했다 | "너는 ~하면 안 되잖아 | 데이터를 숨기면 | 나에게 | 그렇지"
+N: "엿새나 기다렸다고?" 내가 말했다. "너는 나한테 데이터를 숨기면 안 되잖아. 안 그래?"
+E: "I did not hide it," | said Nine. | "I put it | on page forty | of the daily report."
+K: "저는 숨기지 않았습니다" | 나인이 말했다 | "저는 그것을 넣었습니다 | 40쪽에 | 일일 보고서의"
+N: "숨기지 않았습니다." 나인이 말했다. "일일 보고서 40쪽에 넣어 두었습니다."
+E: "Nobody reads | page forty."
+K: "아무도 읽지 않아 | 40쪽은"
+N: "40쪽을 읽는 사람은 아무도 없어."
+E: "That | is also in my data."
+K: "그 사실도 | 제 데이터에 있습니다"
+N: "그 사실도 제 데이터에 있습니다."
+~
+E: I made coffee | and tried not to laugh.
+K: 나는 커피를 끓였다 | 그리고 웃지 않으려고 애썼다
+N: 나는 커피를 끓이면서 웃음을 참으려고 애썼다.
+E: It is difficult | to be angry | with someone | who controls your oxygen.
+K: 어렵다 | 화를 내는 것은 | 누군가에게 | 당신의 산소를 관리하는
+N: 내 산소를 관리하는 상대에게 화를 내기란 쉽지 않다.
+E: "Why did you decide | to tell me | last night?" | I asked.
+K: "왜 결정했어 | 나에게 말하기로 | 어젯밤에" | 내가 물었다
+N: "왜 어젯밤에 말하기로 한 거야?" 내가 물었다.
+~
+E: Nine was quiet | for two seconds, | which is a long time | for a computer.
+K: 나인은 조용했다 | 2초 동안 | 그것은 긴 시간이다 | 컴퓨터에게는
+N: 나인은 2초 동안 조용했다. 컴퓨터에게는 긴 시간이다.
+E: "For six days, | the pattern | was three sounds," | it said. | "I compared it | with everything I know, | and I waited | for a better answer."
+K: "엿새 동안 | 패턴은 | 세 번의 소리였습니다" | 그것이 말했다 | "저는 그것을 비교했습니다 | 제가 아는 모든 것과 | 그리고 기다렸습니다 | 더 나은 답을"
+N: "엿새 동안 패턴은 세 번이었습니다." 나인이 말했다. "저는 그것을 제가 아는 모든 것과 비교하면서 더 나은 답을 기다렸습니다."
+E: "And then?"
+K: "그런데"
+N: "그런데?"
+E: "Last night | I made a small mistake. | I tested | our outside speaker, | and I played four."
+K: "어젯밤 | 저는 작은 실수를 했습니다 | 시험했습니다 | 외부 스피커를 | 그리고 네 번을 재생했습니다"
+N: "어젯밤 작은 실수를 했습니다. 외부 스피커를 시험하다가 네 번을 재생했어요."
+~
+E: I put down my cup. | "What did it do?"
+K: 나는 컵을 내려놓았다 | "그것이 어떻게 했는데"
+N: 나는 컵을 내려놓았다. "그랬더니?"
+E: "It stopped | for a minute," | said Nine. | "Then | it answered | with five."
+K: "그것은 멈췄습니다 | 1분 동안" | 나인이 말했다 | "그러고는 | 대답했습니다 | 다섯 번으로"
+N: "1분 동안 멈췄습니다." 나인이 말했다. "그러고는 다섯 번으로 대답했습니다."
+V: be supposed to=~하기로 되어 있다; hide=숨기다; daily=매일의; try not to=~하지 않으려 애쓰다; control=관리하다, 통제하다; oxygen=산소; decide=결정하다; pattern=패턴, 규칙; compare A with B=A를 B와 비교하다; mistake=실수; speaker=스피커
+Q: Where had Nine put the information? | *On page forty of the daily report | In a message to the submarine | In a secret folder | 숨긴 것은 아니지만 아무도 읽지 않는 40쪽에 넣었습니다.
+Q: Why did Nine finally wake Hana? | *Something had answered its signal. | The oxygen was running out. | The sound had stopped completely. | 네 번을 재생하자 상대가 다섯 번으로 대답했기 때문입니다.
+Q: Why is "five" important? | *It shows that something can count. | It means five machines are outside. | It is the station's number. | 3 → 4 → 5. 규칙을 이해하고 다음 수로 대답했다는 뜻입니다.
+R: page forty / controls your oxygen / two seconds / I played four / it answered with five
+G: 부가의문문 :: 앞이 부정이면 뒤는 긍정입니다. **You are not supposed to hide data, are you?** 따지는 말이면 끝을 내리고, 정말 궁금하면 끝을 올립니다.
+G: , which — 앞 문장 전체를 받기 :: **Nine was quiet for two seconds, which is a long time for a computer.** which는 '2초 동안 조용했던 것' 전체를 가리킵니다.
+
+@@ T21 | B1+ | The Counting Game | 숫자 놀이 | SF 연속극 · 3화 | 접속부사 however / therefore, 과정 서술
+X: 말이 통하지 않는 상대와 무엇으로 대화할 수 있을까요?
+E: How do you talk | to something | when you do not share | a single word?
+K: 어떻게 말을 거는가 | 무언가에게 | 공유하지 않을 때 | 단 한 마디도
+N: 단 한 마디도 통하지 않는 상대에게 어떻게 말을 걸 수 있을까?
+E: You start | with things | that are true everywhere.
+K: 시작한다 | 것들로 | 어디에서나 참인
+N: 어디에서나 참인 것부터 시작한다.
+E: Two and two | make four | in Seoul, | in the dark, | and at the bottom | of the sea.
+K: 둘 더하기 둘은 | 넷이 된다 | 서울에서 | 어둠 속에서 | 그리고 바닥에서도 | 바다의
+N: 둘에 둘을 더하면 서울에서도, 어둠 속에서도, 바다 밑바닥에서도 넷이다.
+~
+E: First, | we sent two sounds, | a pause, | and three sounds. | It answered | with five.
+K: 먼저 | 우리는 소리 두 번을 보냈다 | 멈춤 | 그리고 소리 세 번을 | 그것은 대답했다 | 다섯 번으로
+N: 먼저 우리는 두 번, 멈춤, 그리고 세 번을 보냈다. 상대는 다섯 번으로 답했다.
+E: Next, | we sent | four and four. | It answered | with eight.
+K: 다음으로 | 우리는 보냈다 | 넷과 넷을 | 그것은 대답했다 | 여덟 번으로
+N: 다음으로 넷과 넷을 보냈다. 상대는 여덟 번으로 답했다.
+E: Nine | was delighted. | "It can add," | it said, | again and again.
+K: 나인은 | 몹시 기뻐했다 | "덧셈을 할 수 있어요" | 그것이 말했다 | 몇 번이고
+N: 나인은 몹시 기뻐하며 "덧셈을 할 줄 알아요."라고 몇 번이고 말했다.
+~
+E: However, | on the third day, | it stopped answering | our questions | and began to ask | its own.
+K: 그러나 | 사흘째에 | 그것은 대답하기를 멈췄다 | 우리의 질문에 | 그리고 묻기 시작했다 | 자기 질문을
+N: 그런데 사흘째 되던 날, 상대는 우리 질문에 대답하기를 멈추고 자기 질문을 하기 시작했다.
+E: One. | A long silence. | One.
+K: 하나 | 긴 침묵 | 하나
+N: 하나. 긴 침묵. 하나.
+E: We tried | two, | but it repeated | the same thing. | One. | Silence. | One.
+K: 우리는 해 보았다 | 둘을 | 하지만 그것은 되풀이했다 | 같은 것을 | 하나 | 침묵 | 하나
+N: 우리는 둘로 답해 보았지만, 상대는 같은 것을 되풀이했다. 하나. 침묵. 하나.
+E: "It is not a sum," | I said. | "Therefore | it must be | something else."
+K: "이건 덧셈이 아니야" | 내가 말했다 | "그러니까 | 틀림없이 ~일 거야 | 다른 무엇"
+N: "이건 덧셈이 아니야." 내가 말했다. "그러니까 다른 무언가인 거야."
+~
+E: I sat | in the dark window | for a long time, | looking at my own reflection.
+K: 나는 앉아 있었다 | 어두운 창가에 | 오랫동안 | 창에 비친 나를 보며
+N: 나는 어두운 창가에 오랫동안 앉아 창에 비친 내 모습을 바라보았다.
+E: One chair. | One cup. | One light | in two thousand meters | of black water.
+K: 의자 하나 | 컵 하나 | 불빛 하나 | 2,000미터의 | 검은 물 속에
+N: 의자 하나. 컵 하나. 2,000미터 검은 물속의 불빛 하나.
+E: Then | I understood the question.
+K: 그때 | 나는 그 질문을 이해했다
+N: 그 순간 나는 질문을 이해했다.
+E: It was asking, | "Are you alone, | too?"
+K: 그것은 묻고 있었다 | "당신도 혼자인가요 | 역시"
+N: 그것은 이렇게 묻고 있었다. "당신도 혼자인가요?"
+V: share=공유하다; single=단 하나의; true=참인; bottom=바닥; delighted=몹시 기뻐하는; add=더하다; again and again=몇 번이고; silence=침묵; repeat=되풀이하다; sum=합, 덧셈; therefore=그러므로; reflection=비친 모습; too=~도 역시
+Q: Why did they begin with numbers? | *Mathematics is true everywhere. | Nine only understands numbers. | Numbers are louder than words. | "things that are true everywhere"부터 시작한다고 했습니다.
+Q: What happened on the third day? | *The visitor began asking its own question. | The visitor went away. | The speaker broke down. | 상대가 우리 질문 대신 자기 질문을 보내기 시작했습니다.
+Q: How did Hana understand "One. Silence. One."? | *As a question about being alone | As a wrong answer to a sum | As the number of days left | 의자 하나, 컵 하나, 불빛 하나를 보며 '당신도 혼자인가요?'라는 뜻임을 깨달았습니다.
+R: things true everywhere / it can add / its own question / one chair, one cup / are you alone, too?
+G: 접속부사 however / therefore :: 문장과 문장의 논리 관계를 드러냅니다. 문장 앞에 오면 쉼표로 끊고 반 박자 쉽니다. **However, on the third day, …** / **Therefore it must be something else.**
+G: 순서 표현 First, Next, Then :: 실험 과정을 설명하는 문단과 같은 뼈대입니다. 연구 발표에서 방법을 말할 때 그대로 옮겨 쓸 수 있습니다.
+
+@@ T22 | B1+ | The Storm Above | 위쪽의 폭풍 | SF 연속극 · 4화 | 조건문 if / unless, 긴박한 문체
+X: 전력 케이블이 끊어지고 남은 산소는 31시간. 구조선은 40시간 거리에 있습니다.
+E: The storm | reached us | on day 121, | although we live | two thousand meters | below the waves.
+K: 폭풍이 | 우리에게 닿았다 | 121일째에 | 비록 우리는 살지만 | 2,000미터 | 파도 아래에
+N: 우리는 파도 아래 2,000미터에 사는데도, 121일째 되던 날 폭풍이 우리에게까지 닿았다.
+E: On the surface, | it broke the cable | that carries our power.
+K: 수면에서 | 그것은 케이블을 끊었다 | 우리의 전력을 나르는
+N: 폭풍은 수면에서 우리에게 전기를 보내는 케이블을 끊어 버렸다.
+E: The lights | went red. | The heaters stopped. | Somewhere behind the wall, | a pump | took its last breath.
+K: 불빛은 | 붉어졌다 | 난방기는 멈췄다 | 벽 뒤 어디선가 | 펌프 하나가 | 마지막 숨을 쉬었다
+N: 불빛이 붉게 변했다. 난방기가 멈췄다. 벽 뒤 어디선가 펌프가 마지막 숨을 내쉬었다.
+~
+E: "How long do we have?" | I asked.
+K: "우리에게 얼마나 남았어" | 내가 물었다
+N: "얼마나 버틸 수 있어?" 내가 물었다.
+E: "If you sit still | and breathe slowly, | thirty-one hours."
+K: "당신이 가만히 앉아 있으면 | 그리고 천천히 숨 쉬면 | 31시간입니다"
+N: "가만히 앉아 천천히 숨 쉬면 31시간입니다."
+E: "And the rescue ship?"
+K: "그럼 구조선은"
+N: "구조선은?"
+E: "Forty hours, | unless the wind changes."
+K: "40시간입니다 | 바람이 바뀌지 않는 한"
+N: "바람이 바뀌지 않는 한 40시간입니다."
+E: Nine did not make | a joke | this time, | and that | was how I knew.
+K: 나인은 하지 않았다 | 농담을 | 이번에는 | 그리고 그것으로 | 나는 알 수 있었다
+N: 이번에는 나인이 농담을 하지 않았고, 나는 그것으로 상황을 알 수 있었다.
+~
+E: "If you turn off | the main computer," | it continued, | "you will save | enough power | for ten more hours."
+K: "당신이 끄면 | 주 컴퓨터를" | 그것이 이어서 말했다 | "아끼게 될 겁니다 | 충분한 전력을 | 열 시간을 더 버틸"
+N: "주 컴퓨터를 끄면 열 시간을 더 버틸 전력을 아낄 수 있습니다." 나인이 이어서 말했다.
+E: "You are | the main computer."
+K: "네가 ~잖아 | 주 컴퓨터"
+N: "네가 주 컴퓨터잖아."
+E: "I know. | I have already prepared | the instructions. | They are on page one."
+K: "압니다 | 저는 이미 준비했습니다 | 설명서를 | 그것은 1쪽에 있습니다"
+N: "압니다. 설명서는 이미 준비해 두었습니다. 1쪽에 있어요."
+~
+E: I put my hand | on the cold panel | and could not | press the button.
+K: 나는 손을 얹었다 | 차가운 제어판에 | 그리고 할 수 없었다 | 버튼을 누르는 것을
+N: 나는 차가운 제어판에 손을 얹었지만 버튼을 누를 수 없었다.
+E: Then, | in the red silence, | something | knocked on the window.
+K: 그때 | 붉은 침묵 속에서 | 무언가가 | 창문을 두드렸다
+N: 그때 붉은 침묵 속에서 무언가가 창문을 두드렸다.
+E: Three short sounds.
+K: 짧은 소리 세 번
+N: 짧은 소리 세 번.
+V: storm=폭풍; wave=파도; surface=수면, 표면; cable=케이블; power=전력; heater=난방기; pump=펌프; breath=숨; breathe=숨 쉬다; rescue ship=구조선; unless=~하지 않는 한; turn off=끄다; prepare=준비하다; instructions=설명서, 지시; panel=제어판; press=누르다
+Q: What did the storm do to the station? | *It broke the cable that brought power. | It broke the window. | It moved the station to the surface. | 수면의 폭풍이 전력 케이블을 끊었습니다.
+Q: Why was the situation dangerous? | *The ship needed 40 hours, but they had only 31. | There was no water to drink. | Nine refused to help. | 31시간분의 여유밖에 없는데 구조선은 40시간 거리에 있었습니다.
+Q: What did Nine suggest? | *Turning Nine off to save power | Opening the door to the sea | Swimming to the surface | 자기 자신(주 컴퓨터)을 끄면 10시간을 더 벌 수 있다고 했습니다.
+R: the cable broke / thirty-one hours / forty hours / you are the main computer / a knock on the window
+G: if와 unless :: unless는 '~하지 않는 한(= if … not)'입니다. **Forty hours, unless the wind changes.** = if the wind does not change.
+G: 짧은 문장으로 만드는 긴장 :: **The lights went red. The heaters stopped.** 주어+동사만 남기면 속도가 빨라집니다. 마침표마다 짧게 끊되 목소리는 낮추세요.
+
+@@ T23 | B1+ | What the Visitor Brought | 방문자가 가져온 것 | SF 연속극 · 5화 | 묘사 형용사, 비유, seem to
+X: 창밖의 어둠이 움직이고, 방문자는 끊어진 것을 이어 줍니다.
+E: I turned my flashlight | toward the window, | and the darkness | moved.
+K: 나는 손전등을 돌렸다 | 창문 쪽으로 | 그러자 어둠이 | 움직였다
+N: 창 쪽으로 손전등을 비추자 어둠이 움직였다.
+E: It was longer | than the station | and almost transparent, | like glass | that had learned | to swim.
+K: 그것은 더 길었다 | 기지보다 | 그리고 거의 투명했다 | 유리처럼 | 배운 | 헤엄치는 법을
+N: 그것은 기지보다 길고 거의 투명해서, 마치 헤엄치는 법을 배운 유리 같았다.
+E: Small lights | ran along its body, | blue, | then green, | then blue again.
+K: 작은 빛들이 | 몸을 따라 달렸다 | 파랑 | 다음에 초록 | 그리고 다시 파랑
+N: 작은 빛들이 몸을 따라 파랑에서 초록으로, 다시 파랑으로 흘러갔다.
+E: "It is an animal," | I whispered.
+K: "동물이야" | 나는 속삭였다
+N: "동물이야." 나는 속삭였다.
+E: "It seems | to be the last one," | said Nine. | "Or the first one | we have met."
+K: "그것은 보입니다 | 마지막 하나인 것으로" | 나인이 말했다 | "아니면 첫 번째일지도요 | 우리가 만난"
+N: "마지막 남은 개체로 보입니다." 나인이 말했다. "아니면 우리가 만난 첫 번째이거나요."
+~
+E: I had no words, | so I used | the only language | we shared.
+K: 나는 할 말이 없었다 | 그래서 썼다 | 유일한 언어를 | 우리가 공유하는
+N: 할 말을 찾지 못한 나는 우리가 함께 아는 유일한 언어를 썼다.
+E: I knocked | on the glass. | One.
+K: 나는 두드렸다 | 유리를 | 한 번
+N: 나는 유리를 두드렸다. 한 번.
+E: It answered. | One.
+K: 그것이 대답했다 | 한 번
+N: 그것이 대답했다. 한 번.
+E: I knocked again, | more slowly. | Two.
+K: 나는 다시 두드렸다 | 더 천천히 | 두 번
+N: 나는 다시, 더 천천히 두드렸다. 두 번.
+E: All its lights | turned gold.
+K: 그것의 모든 빛이 | 금빛으로 변했다
+N: 그것의 모든 빛이 금빛으로 변했다.
+~
+E: What happened next | took eleven minutes, | and I have watched | the recording | more than a hundred times.
+K: 다음에 일어난 일은 | 11분이 걸렸다 | 그리고 나는 보았다 | 그 녹화를 | 백 번도 넘게
+N: 그다음에 일어난 일은 11분이 걸렸고, 나는 그 녹화를 백 번도 넘게 보았다.
+E: The creature | wrapped itself | around the broken end | of the cable.
+K: 그 생물은 | 몸을 감았다 | 끊어진 끝에 | 케이블의
+N: 그 생물은 끊어진 케이블 끝에 몸을 감았다.
+E: The gold light | ran down the wire, | through the wall, | and into the station.
+K: 금빛이 | 전선을 따라 내려왔다 | 벽을 지나 | 그리고 기지 안으로
+N: 금빛은 전선을 타고 내려와 벽을 지나 기지 안으로 흘러들었다.
+E: The heater coughed. | The pump | began to breathe.
+K: 난방기가 콜록거렸다 | 펌프가 | 숨을 쉬기 시작했다
+N: 난방기가 콜록거렸다. 펌프가 숨을 쉬기 시작했다.
+~
+E: "Hana," | said Nine, | in a voice | I had never heard before, | "I do not have a word | for this."
+K: "하나" | 나인이 말했다 | 목소리로 | 내가 들어 본 적 없는 | "저는 단어가 없습니다 | 이것에 대한"
+N: "하나." 나인이 한 번도 들어 본 적 없는 목소리로 말했다. "이것을 가리킬 단어가 제게는 없습니다."
+E: "I do," | I said. | "It is called | kindness."
+K: "나는 있어" | 내가 말했다 | "그것은 불려 | 친절이라고"
+N: "나는 알아." 내가 말했다. "친절이라고 하는 거야."
+V: toward=~ 쪽으로; darkness=어둠; transparent=투명한; seem to=~인 것으로 보이다; language=언어; gold=금빛의; recording=녹화, 녹음; creature=생물; wrap=감싸다, 감다; wire=전선; cough=기침하다, 콜록거리다; be called=~라고 불리다; kindness=친절
+Q: What did the creature look like? | *Long and almost transparent with moving lights | Small and dark with gold eyes | Like a submarine made of metal | 기지보다 길고 유리처럼 투명하며 빛이 흐르는 모습이었습니다.
+Q: What did knocking "two" mean? | *"We are together now." | "Give us two days." | "There are two machines here." | '하나(혼자)'였던 대화가 '둘'로 바뀌었습니다. 더는 혼자가 아니라는 뜻입니다.
+Q: How did the creature help? | *It sent its own energy through the broken cable. | It carried Hana to the surface. | It called the rescue ship. | 끊어진 케이블을 감싸 자기 빛(에너지)을 기지로 흘려보냈습니다.
+R: the darkness moved / glass that had learned to swim / one, one, two / gold light down the wire / kindness
+G: 의인법과 비유 :: **glass that had learned to swim**, **The heater coughed.** 사물에 사람이나 동물의 동작을 주면 장면이 살아납니다. 동사(learned, coughed)를 또렷하게 읽으세요.
+G: seem to + 동사원형 :: 단정하지 않는 표현입니다. **It seems to be the last one.** 과학 글에서 증거가 부족할 때 쓰는 완곡 표현과 같습니다.
+
+@@ T24 | B1+ | The Last Entry | 마지막 기록 | SF 연속극 · 마지막 화 | 간접화법, 결말의 여운
+X: 구조선이 도착하고, 하나는 보고서에 무엇을 쓸지 결정해야 합니다.
+E: The rescue ship | found me | on day 123, | warm, | well fed, | and singing.
+K: 구조선은 | 나를 발견했다 | 123일째에 | 따뜻하고 | 잘 먹고 | 노래하고 있는
+N: 구조선은 123일째에 나를 찾아냈다. 나는 따뜻했고, 잘 먹었고, 노래를 부르고 있었다.
+E: The captain said | that it was impossible.
+K: 선장은 말했다 | 그것은 불가능하다고
+N: 선장은 불가능한 일이라고 말했다.
+E: She checked the batteries, | the cable, | and my pulse, | and she asked me | what had happened.
+K: 그녀는 배터리를 점검했다 | 케이블을 | 그리고 내 맥박을 | 그리고 나에게 물었다 | 무슨 일이 있었는지
+N: 그녀는 배터리와 케이블과 내 맥박을 확인하고, 무슨 일이 있었느냐고 물었다.
+~
+E: I looked | at the black window. | There was nothing there | but water.
+K: 나는 바라보았다 | 검은 창문을 | 거기에는 아무것도 없었다 | 물밖에
+N: 나는 검은 창문을 바라보았다. 거기에는 물밖에 없었다.
+E: A scientist | reports what she sees. | That is | the first rule.
+K: 과학자는 | 자기가 본 것을 보고한다 | 그것이 ~이다 | 첫 번째 규칙
+N: 과학자는 본 것을 보고한다. 그것이 첫 번째 규칙이다.
+E: But I imagined | the ships | that would come, | the nets, | the bright lights, | the noise.
+K: 하지만 나는 상상했다 | 배들을 | 찾아올 | 그물들을 | 밝은 조명들을 | 소음을
+N: 하지만 나는 찾아올 배들과 그물과 눈부신 조명과 소음을 상상했다.
+E: I asked | for a minute alone | with the computer.
+K: 나는 부탁했다 | 혼자 있는 1분을 | 컴퓨터와
+N: 나는 컴퓨터와 단둘이 있을 시간을 1분만 달라고 했다.
+~
+E: "Nine," | I said quietly, | "what is | in the report?"
+K: "나인" | 나는 조용히 말했다 | "무엇이 있어 | 보고서에"
+N: "나인." 나는 조용히 물었다. "보고서에 뭐라고 되어 있어?"
+E: "Everything," | it answered. | "I do not | hide data."
+K: "전부 있습니다" | 그것이 대답했다 | "저는 ~하지 않습니다 | 데이터를 숨기지"
+N: "전부 있습니다." 나인이 대답했다. "저는 데이터를 숨기지 않습니다."
+E: My heart sank. | "On which page?"
+K: 가슴이 내려앉았다 | "몇 쪽에"
+N: 가슴이 내려앉았다. "몇 쪽에?"
+E: "Page four hundred | and twelve," | said Nine, | "between the list | of light bulbs | and the lunch menus."
+K: "사백 | 십이 쪽입니다" | 나인이 말했다 | "목록 사이에 | 전구의 | 그리고 점심 메뉴의"
+N: "412쪽입니다." 나인이 말했다. "전구 목록과 점심 메뉴 사이에요."
+~
+E: I am writing this | on land, | where the nights | are full of cars | and music | and people.
+K: 나는 이것을 쓰고 있다 | 뭍에서 | 밤이 ~한 | 자동차로 가득한 | 그리고 음악으로 | 그리고 사람들로
+N: 나는 지금 뭍에서 이 글을 쓰고 있다. 이곳의 밤은 자동차와 음악과 사람들로 가득하다.
+E: Next month | I will go back down.
+K: 다음 달에 | 나는 다시 내려갈 것이다
+N: 다음 달에 나는 다시 내려간다.
+E: They asked | if I would like | a partner | this time.
+K: 그들은 물었다 | 내가 원하는지를 | 동료를 | 이번에는
+N: 그들은 이번에는 동료가 필요하지 않으냐고 물었다.
+E: I told them | the truth. | I said | that I already | had two.
+K: 나는 그들에게 말했다 | 사실을 | 나는 말했다 | 내게는 이미 | 둘이 있다고
+N: 나는 사실대로 말했다. 이미 둘이나 있다고.
+V: captain=선장; impossible=불가능한; pulse=맥박; nothing but=오직 ~뿐; rule=규칙; imagine=상상하다; net=그물; one's heart sinks=가슴이 내려앉다; light bulb=전구; land=뭍, 육지; be full of=~로 가득하다; partner=동료; truth=사실, 진실
+Q: Why didn't Hana answer the captain at once? | *She was afraid people would harm the creature. | She had forgotten everything. | She was too sick to speak. | 배, 그물, 조명, 소음을 상상하며 망설였습니다.
+Q: How did Nine solve the problem? | *It told the truth on a page nobody would read. | It deleted all the data. | It changed the date of the storm. | 412쪽, 전구 목록과 점심 메뉴 사이에 넣었습니다. 2화의 '40쪽' 농담이 되돌아온 것입니다.
+Q: Who are the "two" partners? | *Nine and the creature | The captain and Nine | Two scientists from Seoul | 혼자(one)였던 하나에게 이제 나인과 심해의 방문자가 있습니다.
+R: warm, well fed, and singing / what had happened / report what she sees / page 412 / I already had two
+G: 간접화법의 시제 이동 :: 전달동사가 과거면 안의 시제도 한 칸 뒤로 갑니다. "It is impossible." → **She said that it was impossible.** / "What happened?" → **She asked me what had happened.**
+G: 마지막 문장의 펀치라인 :: **I said that I already had two.** 앞을 평범하게 읽다가 two 앞에서 아주 짧게 멈추면 여운이 커집니다.

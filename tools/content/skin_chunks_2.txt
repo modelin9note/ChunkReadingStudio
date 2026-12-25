@@ -1,0 +1,459 @@
+S38.0
+Let us read the derivation | backwards. | Start from | the skin dose limit, | divide by | the dose rate coefficient, | and you get | a permissible skin contamination level.
+유도 과정을 읽어 봅시다 | 거꾸로 | 출발해서 | 피부선량 한도에서 | 나누면 | 선량률계수로 | 얻습니다 | 허용 피부오염도를
+S38.1
+Divide that | by a transfer factor of 0.1 | and you get | the permissible surface level of 4; | divide again by ten | and you get | the release criterion of 0.4.
+그것을 나누면 | 전이율 0.1로 | 얻습니다 | 허용 표면오염도 4를 | 다시 10으로 나누면 | 얻습니다 | 퇴거기준 0.4를
+S38.2
+Three divisions. | Each one | adds a layer | of conservatism.
+나눗셈 세 번입니다 | 하나하나가 | 한 겹을 더합니다 | 보수성의
+S38.3
+The 1999 IAEA CS-86 meeting | stated explicitly | that these are derived limits, | not primary limits. | Sasaki and Kimura | estimate the safety factor | at one hundred to one thousand.
+1999년 IAEA CS-86 회의는 | 명시했습니다 | 이 값들은 유도 한도라고 | 1차 한도가 아니라 | Sasaki와 Kimura는 | 안전계수를 추정합니다 | 100에서 1,000으로
+S38.4
+Miss that distinction | and you will mistake | 'slightly above 0.4' | for 'above the dose limit'. | They are | about four orders of magnitude | apart.
+그 구분을 놓치면 | 착각하게 됩니다 | '0.4를 조금 넘었다'를 | '선량한도를 넘었다'로 | 둘은 ~입니다 | 약 네 자릿수만큼 | 떨어져
+S39.0
+Part six. | This is where | the real problem starts. | 'If the direct reading | properly represents | the true value' | — let us examine | that hidden premise.
+제6부입니다 | 여기서부터 | 진짜 문제가 시작됩니다 | '직접법 판독값이 | 제대로 대표한다면 | 참값을' | 따져 봅시다 | 그 숨은 전제를
+S40.0
+Let me answer the question | I get most often. | Where does one centimetre | come from?
+질문에 답하겠습니다 | 가장 자주 받는 | 1 cm는 어디에서 | 왔을까요
+S40.1
+The answer | is calibration | and test geometry. | There is no clause | in ISO 7503 | setting a frisking distance | for skin.
+답은 | 교정과 | 시험 기하입니다 | 조항은 없습니다 | ISO 7503에 | 프리스킹 거리를 정한 | 피부의
+S40.2
+The German SSK, | clause 2.1.2.3, | codified one centimetre for beta | and half a centimetre for alpha; | the United States | runs the same concept | at half an inch.
+독일 SSK는 | 2.1.2.3절에서 | 베타 1 cm로 규범화했습니다 | 그리고 알파 0.5 cm로 | 미국은 | 같은 개념을 운용합니다 | 반 인치로
+S40.3
+IEC 61098 and 60325 | leave the distance | to the manufacturer, | so there is | no internationally fixed value.
+IEC 61098과 60325는 | 거리를 맡깁니다 | 제조사에 | 그래서 ~이 있습니다 | 국제적으로 정해진 값이 없음이
+S40.4
+The key is not the number | but the principle: | make the measurement distance | equal the calibration distance. | IAEA Safety Series 14 | said exactly this | back in 1980.
+핵심은 숫자가 아니라 | 원칙입니다 | 측정 거리를 ~하게 하십시오 | 교정 거리와 같게 | IAEA Safety Series 14가 | 바로 이것을 말했습니다 | 이미 1980년에
+S41.0
+The distance effect | depends entirely | on how widespread | the contamination is. | Most textbooks | never explain this.
+거리 효과는 | 전적으로 달려 있습니다 | 얼마나 넓은지에 | 오염이 | 대부분의 교재는 | 이것을 설명하지 않습니다
+S41.1
+For point contamination, | moving just one centimetre away | drops the count rate | to 59 percent | — almost half.
+점오염에서는 | 단 1 cm만 멀어져도 | 계수율이 떨어집니다 | 59퍼센트로 | 거의 절반입니다
+S41.2
+But for widespread | area contamination, | 90 percent remains. | Why?
+하지만 넓게 퍼진 | 면오염에서는 | 90퍼센트가 남습니다 | 왜일까요
+S41.3
+The solid angle | the detector sees | does shrink. | But if the contamination is wide, | the new area | coming into view | compensates for the loss.
+입체각은 | 검출기가 보는 | 분명 줄어듭니다 | 하지만 오염이 넓으면 | 새 면적이 | 시야에 들어오는 | 손실을 메웁니다
+S41.4
+In the limit, | for an infinite uniform | contaminated plane, | the geometric distance dependence | vanishes entirely.
+극한에서 | 무한히 넓고 균일한 | 오염면의 경우 | 기하학적 거리 의존성은 | 완전히 사라집니다
+S41.5
+So the 15 to 30 percent reduction | seen in field measurements | is not geometry alone. | It is geometry | plus air mass thickness | plus skin curvature | plus incidence angle.
+그러므로 15~30퍼센트 감소는 | 현장 측정에서 보이는 | 기하만이 아닙니다 | 그것은 기하 | 더하기 공기 질량두께 | 더하기 피부 곡률 | 더하기 입사각입니다
+S42.0
+This is | the most important physical shift | in the whole course.
+이것은 ~입니다 | 가장 중요한 물리적 전환 | 이 강의 전체에서
+S42.1
+What governs attenuation | is not how many centimetres | away you are, | but how many milligrams | per square centimetre | of material | the radiation passed through.
+감쇠를 결정하는 것은 | 몇 cm나 ~이 아니라 | 떨어져 있는지가 | 몇 밀리그램인지입니다 | 제곱센티미터당 | 물질의 | 방사선이 통과한
+S42.2
+With this single quantity | you can measure air, | the mica window, | cling film, | the sebum layer, | and the stratum corneum | on one common scale.
+이 하나의 양으로 | 공기를 잴 수 있습니다 | 운모창을 | 랩 필름을 | 피지막을 | 그리고 각질층을 | 하나의 공통된 자로
+S42.3
+One centimetre of air | is 1.29, | the mica window 1.7, | one layer of cling film | about 1.0, | the sebum layer 1.3.
+공기 1 cm는 | 1.29 | 운모창은 1.7 | 랩 한 겹은 | 약 1.0 | 피지막은 1.3입니다
+S42.4
+So 'hold it one centimetre away' | really means | 'add 1.29 milligrams | per square centimetre of air'. | That is roughly like | adding a second window.
+그러니 '1 cm 떨어뜨리라'는 | 사실 뜻합니다 | '1.29 밀리그램을 더하라 | 제곱센티미터당 공기를' | 그것은 대략 ~과 같습니다 | 창을 하나 더 대는 것
+S43.0
+Beta attenuation | with mass thickness | is well approximated | by an exponential. | The mass attenuation coefficient | is 17 divided by | the maximum beta energy | to the power 1.14.
+베타 감쇠는 | 질량두께에 따른 | 잘 근사됩니다 | 지수함수로 | 질량감쇠계수는 | 17을 나눈 것입니다 | 최대 베타 에너지의 | 1.14승으로
+S43.1
+The half-value mass thicknesses | are 1.9 for nickel-63, | 4.9 for carbon-14, | 11.1 for cobalt-60, | and 104 for yttrium-90.
+반감 질량두께는 | Ni-63이 1.9 | C-14가 4.9 | Co-60이 11.1 | 그리고 Y-90이 104입니다
+S43.2
+On the right | is the model validation. | It agrees | with the measured values | in ISO 7503-3 Table 4 | to within 15 percent. | For beta | the model works well.
+오른쪽은 | 모형 검증입니다 | 그것은 일치합니다 | 실측값과 | ISO 7503-3 표 4의 | 15퍼센트 이내로 | 베타에 대해서는 | 모형이 잘 맞습니다
+S43.3
+Alpha, however, | is an entirely different physics. | That is | the next slide.
+그러나 알파는 | 전혀 다른 물리입니다 | 그것이 ~입니다 | 다음 슬라이드
+S44.0
+Alpha particles | do not attenuate exponentially. | They travel | a fixed range | and then stop abruptly.
+알파 입자는 | 지수적으로 감쇠하지 않습니다 | 그것들은 갑니다 | 일정한 비정을 | 그러고는 갑자기 멈춥니다
+S44.1
+The full range | of an americium-241 alpha | is about five milligrams | per square centimetre | in mass thickness. | Think of it | as a budget.
+전체 비정은 | Am-241 알파의 | 약 5 밀리그램입니다 | 제곱센티미터당 | 질량두께로 | 그것을 생각해 보십시오 | 예산이라고
+S44.2
+Pressed against the surface | you spend | only the 1.7 | of the mica window, | leaving 3.3. | At the SSK's half centimetre, | 2.66 remains.
+표면에 밀착하면 | 씁니다 | 1.7만을 | 운모창의 | 그러면 3.3이 남습니다 | SSK의 0.5 cm에서는 | 2.66이 남습니다
+S44.3
+But at one centimetre, | with the sebum layer added, | you have spent 4.29 | and only 0.71 | remains.
+하지만 1 cm에서 | 피지막까지 더해지면 | 4.29를 쓴 것이고 | 0.71만이 | 남습니다
+S44.4
+Add one layer | of cling film | and the budget | is gone entirely. | Nothing is left.
+한 겹을 더하면 | 랩을 | 예산은 | 완전히 바닥납니다 | 아무것도 남지 않습니다
+S44.5
+This one chart | explains three things: | why the SSK sets alpha | at half a centimetre, | why wrapping is prohibited | for alpha, | and why the alpha release criterion | cannot be demonstrated.
+이 표 하나가 | 세 가지를 설명합니다 | SSK가 왜 알파를 정했는지 | 0.5 cm로 | 왜 랩핑이 금지되는지 | 알파에서 | 그리고 왜 알파 퇴거기준이 | 입증될 수 없는지
+S45.0
+ISO 7503-3 Table 4 | is one of the few | quantitative data sets | on the effect | of skin oil and sweat.
+ISO 7503-3 표 4는 | 몇 안 되는 ~ 중 하나입니다 | 정량 자료 | 영향에 관한 | 피부 유분과 땀의
+S45.1
+Through 1.3 milligrams | per square centimetre of oil, | only 30 percent | of plutonium-238 alpha | gets through. | Carbon-14 gives 70 percent, | strontium-90 and yttrium-90 | 100 percent.
+1.3 밀리그램을 지나면 | 제곱센티미터당 유분을 | 30퍼센트만 | Pu-238 알파의 | 통과합니다 | C-14는 70퍼센트 | Sr-90과 Y-90은 | 100퍼센트입니다
+S45.2
+So high-energy beta | is barely affected, | low-energy beta | loses 30 to 40 percent, | and alpha | loses 70 to 80 percent.
+그러므로 고에너지 베타는 | 거의 영향받지 않고 | 저에너지 베타는 | 30~40퍼센트를 잃고 | 알파는 | 70~80퍼센트를 잃습니다
+S45.3
+The UK IRPCG | reached the same conclusion | independently: | a two milligram | per square centimetre oil layer | reduces the alpha count rate | to about one third.
+영국 IRPCG도 | 같은 결론에 이르렀습니다 | 독립적으로 | 2 밀리그램의 | 제곱센티미터당 유분층이 | 알파 계수율을 줄입니다 | 약 3분의 1로
+S46.0
+Wrapping the probe | to keep it clean | is common practice. | Physically | it adds about one milligram | per square centimetre | of mass thickness.
+프로브에 랩을 씌우는 것은 | 깨끗하게 유지하려고 | 흔한 관행입니다 | 물리적으로 | 그것은 약 1 밀리그램을 더합니다 | 제곱센티미터당 | 질량두께를
+S46.1
+That is equivalent | to 0.8 centimetres of air. | So the idea | that wrapping is harmless | because it does not add distance | is wrong.
+그것은 맞먹습니다 | 공기 0.8 cm에 | 그러니 생각은 | 랩핑이 무해하다는 | 거리를 늘리지 않으므로 | 틀렸습니다
+S46.2
+Three pieces of evidence exist: | ISO 7503-3 Table 3, | a Health Physics Society observation | of about eight to one | with technetium-99m, | and a Harvard EHS warning.
+세 가지 근거가 있습니다 | ISO 7503-3 표 3 | Health Physics Society의 관찰 | 약 8대 1이라는 | Tc-99m으로 얻은 | 그리고 하버드 EHS의 경고
+S46.3
+However, | no primary source | gives film thickness | together with | nuclide-specific efficiency loss. | So the bars on this chart | are estimates. | I want to be explicit | about that.
+그러나 | 어떤 1차 문헌도 ~않습니다 | 필름 두께를 제시하지 | 함께 | 핵종별 효율손실과 | 그러므로 이 그래프의 막대는 | 추정값입니다 | 분명히 하고 싶습니다 | 그 점을
+S46.4
+One line | in your procedure | is enough: | if a protective film is used, | recalibrate efficiency | with the film in place, | and prohibit its use | for alpha measurement.
+한 줄이면 | 절차서에 | 충분합니다 | 보호 필름을 쓴다면 | 효율을 재교정하고 | 필름을 씌운 상태로 | 그 사용을 금지하십시오 | 알파 측정에서는
+S47.0
+There is no authoritative value | for skin source efficiency, | because ISO | excluded skin.
+공인된 값은 없습니다 | 피부 표면효율의 | ISO가 ~ 때문입니다 | 피부를 제외했기
+S47.1
+The only document | offering a skin-specific value | is the UK IRPCG guide | of 2009. | It recommends | a P-factor of 6 for alpha, | that is | a source efficiency | of about 0.17 | — 33 percent more conservative | than ISO's 0.25.
+유일한 문서는 | 피부용 값을 제시하는 | 영국 IRPCG 지침입니다 | 2009년의 | 그것은 권고합니다 | 알파에 P-factor 6을 | 즉 | 표면효율 | 약 0.17을 | 33퍼센트 더 보수적입니다 | ISO의 0.25보다
+S47.2
+The estimated | skin source efficiency column | in this table | is our own | model calculation. | It is not | an authoritative value | and must be replaced | by field measurement.
+추정된 | 피부 표면효율 열은 | 이 표의 | 우리 자체의 | 모형 계산입니다 | 그것은 ~이 아닙니다 | 공인된 값이 | 그리고 대체되어야 합니다 | 현장 실측으로
+S47.3
+For alpha in particular, | our model gives 0.075 | while IRPCG recommends 0.17 | — more than a factor of two apart. | Use the smaller value | conservatively, | but measurement | is essential.
+특히 알파의 경우 | 우리 모형은 0.075를 내고 | IRPCG는 0.17을 권고합니다 | 2배 이상 차이입니다 | 더 작은 값을 쓰십시오 | 보수적으로 | 하지만 실측이 | 필수입니다
+S48.0
+Part seven. | Now | a more fundamental question: | can that level | be detected | at all?
+제7부입니다 | 이제 | 더 근본적인 질문입니다 | 그 수준이 ~ 수 있을까요 | 검출될 | 애초에
+S49.0
+'We did not detect it' | and 'it is not there' | are different statements. | Detection-limit theory | turns that distinction | into numbers.
+'검출하지 못했다'와 | '거기 없다'는 | 다른 말입니다 | 검출한계 이론은 | 그 구분을 바꿉니다 | 숫자로
+S49.1
+The decision threshold | is the level | above which | we declare something present; | the detection limit | is the level | we will catch | 95 percent of the time.
+결정수준은 | 수준입니다 | 그것을 넘으면 | 무언가 있다고 판정하는 | 검출한계는 | 수준입니다 | 우리가 잡아내게 될 | 95퍼센트의 확률로
+S49.2
+In Currie's | paired-observation framework | the detection limit | is 2.71 plus 4.65 root B. | The current international framework | generalises this | in ISO 11929.
+Currie의 | 대응관측 체계에서 | 검출한계는 | 2.71 더하기 4.65 루트 B입니다 | 현행 국제 체계는 | 이를 일반화합니다 | ISO 11929에서
+S49.3
+Remember one line: | the MDC is proportional | to the square root | of background over time. | You must quadruple the time | to halve the MDC.
+한 줄만 기억하십시오 | MDC는 비례합니다 | 제곱근에 | 배경 나누기 시간의 | 시간을 네 배로 늘려야 합니다 | MDC를 절반으로 줄이려면
+S49.4
+Double the time | and you gain | only 29 percent. | That is why | 'just count a bit longer' | rarely solves the problem.
+시간을 두 배로 늘려도 | 얻는 것은 | 29퍼센트뿐입니다 | 그래서 | '조금 더 오래 재면 되지'가 | 좀처럼 문제를 풀지 못합니다
+S50.0
+Now let us actually compute. | Pancake GM, | background 50 cpm, | cobalt-60.
+이제 실제로 계산해 봅시다 | Pancake GM | 배경 50 cpm | Co-60입니다
+S50.1
+With a static count | the MDC is 0.24 | at one minute | and 0.35 | at thirty seconds. | Both meet | the 0.4 release criterion.
+정지측정이면 | MDC는 0.24입니다 | 1분에 | 그리고 0.35입니다 | 30초에 | 둘 다 충족합니다 | 퇴거기준 0.4를
+S50.2
+But in the field | we do not count statically. | We scan. | And scanning | is a statistically | different problem.
+하지만 현장에서 | 우리는 정지측정을 하지 않습니다 | 훑습니다 | 그리고 스캔은 | 통계적으로 | 다른 문제입니다
+S50.3
+At the prescribed | five centimetres per second | the dwell time | is 0.89 seconds, | during which | the background accumulates | 0.74 counts | — fewer than one.
+규정된 | 초당 5 cm에서 | 체류시간은 | 0.89초이고 | 그동안 | 배경은 쌓입니다 | 0.74계수가 | 1개 미만입니다
+S50.4
+Using the MARSSIM formula | the scan MDC | comes out at 0.76 | — about 1.9 times | the release criterion.
+MARSSIM 공식을 쓰면 | 스캔 MDC는 | 0.76으로 나옵니다 | 약 1.9배입니다 | 퇴거기준의
+S50.5
+For reference, | the US practical MDA | is 100 ccpm, | about 0.67 for cobalt-60. | The level | the NRC advised in 1981 | not to go below | is about 0.83.
+참고로 | 미국의 실무 MDA는 | 100 ccpm입니다 | Co-60으로 약 0.67 | 수준은 | NRC가 1981년에 권고한 | 그 아래로 내려가지 말라고 | 약 0.83입니다
+S51.0
+Scanning and static counting | should be treated | as two different instruments.
+스캔과 정지측정은 | 다루어져야 합니다 | 서로 다른 두 계측기로
+S51.1
+The scan formula | includes a surveyor efficiency, | because a human | must notice the change | in sound and needle | within a second. | MARSSIM quantifies this | at 0.5 to 0.75.
+스캔 공식은 | 관찰자 효율을 포함합니다 | 사람이 ~ 때문입니다 | 변화를 알아채야 하기 | 소리와 바늘의 | 1초 안에 | MARSSIM은 이를 정량화합니다 | 0.5에서 0.75로
+S51.2
+On the left, | static counting | reaches the criterion | if you buy enough time. | On the right, | scanning never reaches it | no matter how slowly | you move.
+왼쪽에서 | 정지측정은 | 기준에 도달합니다 | 시간을 충분히 벌면 | 오른쪽에서 | 스캔은 결코 도달하지 못합니다 | 아무리 천천히 | 움직여도
+S51.3
+Even at two centimetres | per second | — two and a half times slower | than prescribed — | the MDC is 0.48, | still above the criterion.
+2 cm에서도 | 초당 | 2.5배 느린 | 규정보다 | MDC는 0.48입니다 | 여전히 기준을 넘습니다
+S52.0
+Now alpha. | The Korean release criterion | is 0.04 becquerels | per square centimetre.
+이제 알파입니다 | 한국의 퇴거기준은 | 0.04 베크렐입니다 | 제곱센티미터당
+S52.1
+Even under ideal conditions | using the datasheet efficiency, | a one-minute static MDC | is 0.053 | — already above | the criterion.
+이상적인 조건에서도 | 사양서 효율을 쓰는 | 1분 정지측정 MDC는 | 0.053입니다 | 이미 넘습니다 | 기준을
+S52.2
+Under real conditions, | with 30 percent transmission | through the sebum layer | plus air and window losses, | the effective efficiency | falls to about 0.008. | The signal | at criterion level | is 0.3 cpm | — below the 1 cpm background.
+현실 조건에서는 | 30퍼센트 투과와 함께 | 피지막을 지나는 | 공기와 창의 손실을 더하면 | 실효 효율은 | 약 0.008로 떨어집니다 | 신호는 | 기준 수준에서의 | 0.3 cpm입니다 | 배경 1 cpm보다 작습니다
+S52.3
+Even a five-minute count | gives an MDC of 0.35, | about nine times | the criterion.
+5분을 재도 | MDC는 0.35가 나옵니다 | 약 9배입니다 | 기준의
+S52.4
+The German SSK | reaches the same conclusion: | alpha on hands and shoes | is readily detectable | at half a centimetre, | but alpha | on clothing and hair | is, in their words, | not detected | by normal methods.
+독일 SSK도 | 같은 결론에 이릅니다 | 손과 신발의 알파는 | 쉽게 검출됩니다 | 0.5 cm에서 | 하지만 알파는 | 의복과 머리카락의 | 그들의 표현으로 | 검출되지 않습니다 | 통상의 방법으로는
+S53.0
+So what should be done? | There are | three alternatives.
+그러면 무엇을 해야 할까요 | 있습니다 | 세 가지 대안이
+S53.1
+First, | hand the judgement | to the installed | personnel contamination monitor. | Its detector area | is hundreds to thousands | of square centimetres, | counting time | ten to thirty seconds, | and surveyor efficiency 1.0.
+첫째 | 판정을 맡기십시오 | 고정 설치된 | 전신오염감시기에 | 그 검출기 면적은 | 수백에서 수천입니다 | 제곱센티미터로 | 계수시간은 | 10에서 30초 | 그리고 관찰자 효율은 1.0입니다
+S53.2
+Divide the roles clearly: | the PCM static count | is the primary judgement, | and the frisker | is for locating the spot | and for static quantification. | This matches | the UK IRPCG recommendation | exactly.
+역할을 분명히 나누십시오 | PCM 정지계수가 | 1차 판정이고 | 프리스커는 | 부위를 찾기 위한 것이고 | 정지측정 정량을 위한 것입니다 | 이것은 일치합니다 | 영국 IRPCG 권고와 | 정확히
+S53.3
+Second, | use a key nuclide | and a nuclide vector | to cover | the undetectable ones | indirectly. | That is the SSK approach. | It only works | if the vector | is measured and updated | periodically.
+둘째 | 지표핵종을 쓰십시오 | 그리고 핵종벡터를 | 보증하기 위해 | 검출할 수 없는 것들을 | 간접적으로 | 그것이 SSK 방식입니다 | 그것은 ~할 때만 통합니다 | 벡터가 | 측정되고 갱신될 때 | 주기적으로
+S53.4
+Third, | revisit the criterion itself. | This course recommends | the first option: | keep the current criterion | but codify | the measurement method.
+셋째 | 기준 자체를 재검토하십시오 | 이 강의는 권고합니다 | 첫 번째 선택지를 | 현행 기준을 유지하되 | 명문화하는 것을 | 측정방법을
+S54.0
+Part eight. | Let us convert | the measurement error | into dose | and see | how dangerous | it really is.
+제8부입니다 | 환산해 봅시다 | 측정 오차를 | 선량으로 | 그리고 봅시다 | 얼마나 위험한지 | 그것이 실제로
+S55.0
+First a correction. | The report | that defines | the new operational quantities | is ICRU Report 95 of 2020, | not the frequently cited | ICRU 97.
+먼저 정정입니다 | 보고서는 | 정의하는 | 새 운영량을 | 2020년 ICRU Report 95입니다 | 흔히 인용되는 ~이 아니라 | ICRU 97이
+S55.1
+For skin | it introduces | the personal absorbed dose | in local skin, | in grays, | in place of Hp(0.07) | in sieverts.
+피부에 대해 | 그것은 도입합니다 | 개인흡수선량을 | 국소 피부의 | 그레이 단위로 | Hp(0.07) 대신 | 시버트 단위의
+S55.2
+Fortunately | the phantoms are similar, | so the numbers | are nearly identical. | The conversion | from becquerels per square centimetre | to skin dose | changes only in notation.
+다행히 | 팬텀이 비슷합니다 | 그래서 수치는 | 거의 같습니다 | 환산은 | 제곱센티미터당 베크렐에서 | 피부선량으로의 | 표기만 바뀝니다
+S55.3
+Still, | please use the correct name | for the quantity | in your documents. | In Korean practice | the three are | deep dose, | lens dose, | and skin dose.
+그래도 | 정확한 명칭을 써 주십시오 | 그 양의 | 문서에서는 | 국내 실무에서 | 그 셋은 ~입니다 | 심부선량 | 수정체선량 | 그리고 피부선량
+S56.0
+Now the key point. | The gap | between the management criterion | and the dose limit | is about four orders | of magnitude.
+이제 핵심입니다 | 간격은 | 관리기준과 | 선량한도 사이의 | 약 네 자리입니다 | 크기로
+S56.1
+For cobalt-60, | even if 0.4 stays | on the skin | for a whole week | the skin dose | is 0.074 millisieverts | — 0.015 percent | of the 500 millisievert | annual limit.
+Co-60의 경우 | 0.4가 머물러도 | 피부에 | 일주일 내내 | 피부선량은 | 0.074 밀리시버트입니다 | 0.015퍼센트입니다 | 500 밀리시버트의 | 연간한도인
+S56.2
+To reach the annual limit | you would need | about 2,700 becquerels | per square centimetre | — roughly 6,800 times | the release criterion.
+연간한도에 이르려면 | 필요할 것입니다 | 약 2,700 베크렐이 | 제곱센티미터당 | 대략 6,800배입니다 | 퇴거기준의
+S56.3
+So the surface contamination criterion | is not | a dose-safety threshold. | It is a management value | for preventing | secondary spread | and ingestion.
+그러므로 표면오염 기준은 | ~이 아닙니다 | 선량 안전의 문턱이 | 그것은 관리값입니다 | 막기 위한 | 2차 확산과 | 섭취를
+S56.4
+I say this | for accuracy. | The several-fold underestimates | we saw in Parts 6 and 7 | do not immediately cause | an exposure accident. | But they do fail | compliance demonstration | and contamination control.
+이 말씀을 드리는 것은 | 정확성을 위해서입니다 | 수 배의 과소평가는 | 6부와 7부에서 본 | 곧바로 일으키지는 않습니다 | 피폭사고를 | 하지만 분명히 실패합니다 | 준수 입증과 | 오염 관리에는
+S57.0
+Let us take it | all the way. | The dose rate coefficients | are 1.1 for cobalt-60, | 1.57 for caesium-137, | and 0.015 for americium-241, | in microsieverts per hour | per becquerel per square centimetre.
+가 봅시다 | 끝까지 | 선량률계수는 | Co-60이 1.1 | Cs-137이 1.57 | 그리고 Am-241이 0.015입니다 | 시간당 마이크로시버트로 | 제곱센티미터당 베크렐당
+S57.1
+One caution: | the cobalt-60 coefficients | from SSK Band 43 | and the UK IRPCG | differ | by about a factor of 1.4, | because the calculation assumptions | differ.
+한 가지 주의 | Co-60 계수는 | SSK Band 43과 | 영국 IRPCG의 | 다릅니다 | 약 1.4배 | 계산 가정이 ~ 때문입니다 | 다르기
+S57.2
+Always record | which coefficient | you used, | and use the larger one | for conservative assessment.
+항상 기록하십시오 | 어느 계수를 | 썼는지 | 그리고 더 큰 것을 쓰십시오 | 보수적 평가에는
+S57.3
+Looking again | at the numbers on the right, | they are consistent | with the estimate | that the derivation | carries a safety factor | of one hundred | to one thousand.
+다시 보시면 | 오른쪽의 숫자들을 | 그것들은 일관됩니다 | 평가와 | 유도 과정이 | 안전계수를 담고 있다는 | 100에서 | 1,000의
+S58.0
+The German SSK | judges whether | residual skin contamination | is acceptable | using two criteria.
+독일 SSK는 | ~인지 판정합니다 | 잔류 피부오염이 | 받아들일 만한지 | 두 기준으로
+S58.1
+The first | is a skin dose | of five millisieverts | over the most exposed | square centimetre | — one percent | of the annual limit.
+첫째는 | 피부선량입니다 | 5 밀리시버트의 | 가장 많이 피폭된 | 1 제곱센티미터에 걸친 | 1퍼센트입니다 | 연간한도의
+S58.2
+The second | is an effective dose | of 0.2 millisieverts | from ingesting | shed corneocytes, | assuming 25 percent | of the residual activity | is ingested.
+둘째는 | 유효선량입니다 | 0.2 밀리시버트의 | 섭취에 따른 | 탈락한 각질의 | 25퍼센트가 ~라고 가정하여 | 잔류 방사능의 | 섭취된다고
+S58.3
+There is also | a simplified test: | for non-alpha nuclides | below ten becquerels | per square centimetre, | both criteria | are always satisfied.
+또 있습니다 | 간편 판정이 | 비알파 핵종이 | 10 베크렐 미만이면 | 제곱센티미터당 | 두 기준은 | 항상 충족됩니다
+S58.4
+For alpha, | the ingestion pathway | is about 250 times | more restrictive | than skin dose. | That is why | the alpha criterion | is ten times stricter | than beta.
+알파의 경우 | 섭취 경로가 | 약 250배 | 더 제한적입니다 | 피부선량보다 | 그래서 | 알파 기준이 | 열 배 더 엄격합니다 | 베타보다
+S59.0
+Everything so far | has assumed | the contamination | is spread evenly | over an area. | Hot particles | break that assumption.
+지금까지의 모든 것은 | 가정했습니다 | 오염이 | 고르게 퍼져 있다고 | 면적에 | 핫파티클은 | 그 가정을 깨뜨립니다
+S59.1
+Whether the same total activity | is spread | over 100 square centimetres | or concentrated in one, | the probe | reads the same.
+같은 총 방사능이 ~든 | 퍼져 있든 | 100 제곱센티미터에 | 1에 집중되어 있든 | 프로브는 | 똑같이 읽습니다
+S59.2
+But the local dose | over one square centimetre | differs | by a factor | of a hundred.
+하지만 국소선량은 | 1 제곱센티미터에 걸친 | 다릅니다 | 배수만큼 | 100이라는
+S59.3
+US practice | classifies anything | above 50,000 ccpm | as a discrete radioactive particle, | abandons area averaging, | and switches | to a one square centimetre | local assessment | using VARSKIN+.
+미국 실무는 | 무엇이든 분류합니다 | 50,000 ccpm을 넘는 | 개별 방사성 입자로 | 면적 평균을 버리고 | 전환합니다 | 1 제곱센티미터 | 국소 평가로 | VARSKIN+를 써서
+S60.0
+Finally, | a problem | outside the surface contamination | framework altogether: | dermal absorption.
+마지막으로 | 문제 하나입니다 | 표면오염의 ~ 밖에 있는 | 체계 자체의 | 경피흡수입니다
+S60.1
+Tritiated water | is readily absorbed | through the skin | and is completely undetectable | with a pancake GM.
+삼중수소수는 | 쉽게 흡수됩니다 | 피부를 통해 | 그리고 전혀 검출되지 않습니다 | Pancake GM으로는
+S60.2
+And this is | the most dangerous judgement | of all: | 'the frisker shows nothing, | so it is clean.'
+그리고 이것이 ~입니다 | 가장 위험한 판단 | 모든 것 중에 | '프리스커에 아무것도 안 나온다 | 그러니 깨끗하다'
+S60.3
+After any tritium work, | perform a bioassay | regardless of | what the surface measurement shows. | Wound contamination | likewise | goes straight | to medical response.
+삼중수소 작업 뒤에는 | 생체시료분석을 하십시오 | 관계없이 | 표면 측정이 무엇을 보여 주든 | 상처 오염도 | 마찬가지로 | 곧바로 갑니다 | 의료 대응으로
+S61.0
+Part nine. | Let us set | 'the direct method is conservative' | against | 'measurement has losses' | and settle the account.
+제9부입니다 | 놓아 봅시다 | '직접법은 보수적이다'를 | 맞세워 | '측정에는 손실이 있다'와 | 그리고 결산해 봅시다
+S62.0
+Call the ratio | of measured to true value | the bias factor. | Above one | is conservative and safe; | below one | is non-conservative and dangerous.
+비를 부르겠습니다 | 측정값과 참값의 | 편향계수라고 | 1보다 크면 | 보수적이고 안전합니다 | 1보다 작으면 | 비보수적이고 위험합니다
+S62.1
+The important thing | is that these multiply. | Each loss | occurs in sequence, | so the survival probabilities | are multiplied together.
+중요한 것은 | 이것들이 곱해진다는 점입니다 | 각 손실은 | 차례로 일어납니다 | 그래서 생존 확률들이 | 서로 곱해집니다
+S62.2
+Five factors | each taking ten percent | gives 0.9 | to the fifth power, | which is 0.59 | — a 41 percent loss.
+다섯 요인이 | 각각 10퍼센트씩 가져가면 | 0.9가 됩니다 | 다섯제곱의 | 즉 0.59입니다 | 41퍼센트 손실입니다
+S62.3
+In the waterfall, | including the fixed fraction | gives a factor of 1.5 | and gamma contribution 1.1. | So far | so good.
+폭포 차트에서 | 고착분을 포함하면 | 1.5배가 되고 | 감마 기여는 1.1배입니다 | 여기까지는 | 좋습니다
+S62.4
+But multiply by 0.55 | for distance, | 0.85 | for skin source efficiency, | 0.80 for wrapping, | and 0.53 for scanning, | and you end at 0.33.
+하지만 0.55를 곱하고 | 거리로 | 0.85를 | 피부 표면효율로 | 랩핑으로 0.80을 | 그리고 스캔으로 0.53을 곱하면 | 0.33에서 끝납니다
+S62.5
+In other words, | the safety margin | from 'total exceeds removable' | is wiped out | by just two | measurement defects.
+다시 말해 | 안전마진은 | '총오염이 유리성보다 크다'에서 온 | 사라집니다 | 단 두 개의 | 측정 결함만으로
+S63.0
+Let us close the books | scenario by scenario | — six of them.
+장부를 마감해 봅시다 | 시나리오별로 | 모두 여섯입니다
+S63.1
+High-energy beta area contamination, | measured statically in contact, | gives 1.5 | — safe. | A typical plant mixture | measured statically | gives 1.23 | — also safe.
+고에너지 베타 면오염은 | 밀착 정지측정하면 | 1.5가 나옵니다 | 안전합니다 | 전형적인 발전소 혼합은 | 정지측정하면 | 1.23이 나옵니다 | 역시 안전합니다
+S63.2
+But the most common | field condition | — cobalt-60 | at one centimetre, | wrapped, | scanned — | gives 0.65. | A 1.5-fold underestimate.
+하지만 가장 흔한 | 현장 조건은 | Co-60을 | 1 cm에서 | 랩을 씌우고 | 스캔하는 | 0.65가 나옵니다 | 1.5배 과소평가입니다
+S63.3
+Add low-energy beta | and it falls to 0.35; | alpha gives 0.045, | hot particles 0.01. | At that point | the system | simply does not work.
+저에너지 베타를 더하면 | 0.35로 떨어집니다 | 알파는 0.045 | 핫파티클은 0.01입니다 | 그 지점에서는 | 체계가 | 아예 작동하지 않습니다
+S63.4
+Fortunately | moving from scenario C to B | is simple: | replace the scan | with a static count. | It is | the highest-value improvement | available.
+다행히 | 시나리오 C에서 B로 옮기는 것은 | 간단합니다 | 스캔을 바꾸십시오 | 정지측정으로 | 그것이 ~입니다 | 가장 가치 있는 개선 | 할 수 있는 것 중에
+S64.0
+So let me state | the conclusion | in one sentence.
+그러면 말씀드리겠습니다 | 결론을 | 한 문장으로
+S64.1
+The removable-versus-fixed debate | has no substance.
+유리성 대 고착성 논쟁은 | 실체가 없습니다
+S64.2
+The substance | is the practice | of scanning quickly | at one centimetre | with a wrapped probe | and recording | that 0.4 was demonstrated.
+실체는 | 관행입니다 | 빠르게 훑는 | 1 cm에서 | 랩을 씌운 프로브로 | 그리고 기록하는 | 0.4가 입증되었다고
+S64.3
+There are three layers: | the concept is settled, | the measurement | systematically underestimates, | and the detection capability | cannot demonstrate | the criterion.
+세 층위가 있습니다 | 개념은 해소되었고 | 측정은 | 체계적으로 과소평가하며 | 검출능력은 | 입증하지 못합니다 | 기준을
+S65.0
+Part ten. | Let us turn | all of this | into procedure text.
+제10부입니다 | 바꾸어 봅시다 | 이 모든 것을 | 절차서 문안으로
+S66.0
+This is | the field decision flowchart. | It has two stages.
+이것은 ~입니다 | 현장 판정 흐름도 | 두 단계로 되어 있습니다
+S66.1
+Stage one | is contamination control: | screening, | then quantification, | then judgement | — all in becquerels | per square centimetre.
+1단계는 | 오염 관리입니다 | 스크리닝 | 그다음 정량 | 그다음 판정 | 모두 베크렐로 | 제곱센티미터당
+S66.2
+Stage two | is dose assessment: | decontaminate, | judge the residue, | then conditional release | — in millisieverts.
+2단계는 | 선량 평가입니다 | 제염하고 | 잔류분을 판정하고 | 그다음 조건부 퇴거 | 밀리시버트로
+S66.3
+The key point | of this flowchart: | at no stage | does it ask | whether the contamination | is removable or fixed.
+핵심은 | 이 흐름도의 | 어느 단계에서도 ~않습니다 | 묻지 | 오염이 ~인지 | 유리성인지 고착성인지
+S66.4
+It asks only two things: | how much is there, | and does washing | reduce it.
+두 가지만 묻습니다 | 얼마나 있는가 | 그리고 씻으면 ~하는가 | 줄어드는가
+S67.0
+There are six core provisions | to put into the procedure, | each | with its supporting reference.
+핵심 조항이 여섯 개 있습니다 | 절차서에 넣을 | 각각 | 근거 문헌과 함께
+S67.1
+First, definitions: | skin surface contamination | is assessed | as direct-method total contamination; | all skin contamination | is treated | as potentially removable; | smear assessment | is not performed.
+첫째, 정의입니다 | 피부 표면오염은 | 평가된다 | 직접법 총오염으로 | 모든 피부 오염은 | 간주된다 | 잠재적 유리성으로 | 스미어 평가는 | 수행하지 않는다
+S67.2
+Second, measurement geometry: | beta within one centimetre, | alpha a static count | within half a centimetre | with no film, | and efficiency calibrated | at the same distance | using an ISO 8769 | Class 2 area source.
+둘째, 측정 기하입니다 | 베타는 1 cm 이내 | 알파는 정지측정 | 0.5 cm 이내에서 | 필름 없이 | 그리고 효율은 교정한다 | 같은 거리에서 | ISO 8769 | Class 2 면선원으로
+S67.3
+Third, two-stage judgement: | 100 ccpm or more | is a positive screen; | quantify with a static count | of at least thirty seconds; | and never declare compliance | on a scan alone.
+셋째, 2단 판정입니다 | 100 ccpm 이상이면 | 스크리닝 양성이다 | 정지측정으로 정량하고 | 최소 30초의 | 결코 적합 판정하지 않는다 | 스캔만으로는
+S67.4
+Fourth, decontamination endpoints; | fifth, alpha management; | sixth, | twelve mandatory record fields. | The full text | is in Part 10 | of the lecture notes.
+넷째, 제염 종료점 | 다섯째, 알파 관리 | 여섯째 | 필수 기록 항목 열두 개 | 전체 문안은 | 제10부에 있습니다 | 강의노트의
+S67.5
+If you adopt only one, | make it the last sentence | of the third provision: | never declare compliance | on a scan alone.
+하나만 채택한다면 | 마지막 문장으로 하십시오 | 세 번째 조항의 | 결코 적합 판정하지 않는다 | 스캔만으로는
+S68.0
+Here is the field checklist | on a single page. | Laminate it | and post it | by the exit monitor.
+현장 체크리스트입니다 | 한 장으로 된 | 코팅해서 | 붙여 두십시오 | 퇴거 모니터 옆에
+S68.1
+Before measuring: | is the calibration distance | the same as | the measurement distance, | are you using | the wrapped efficiency | if the probe is wrapped, | and have you removed the film | for alpha.
+측정 전에 | 교정 거리가 | ~과 같은가 | 측정 거리와 | 쓰고 있는가 | 랩 포함 효율을 | 프로브에 랩을 씌웠다면 | 그리고 필름을 벗겼는가 | 알파라면
+S68.2
+During measurement and judgement: | did you avoid | declaring compliance | on a scan alone, | and did you record | both the averaging area | and the one square centimetre | maximum.
+측정과 판정 중에 | 피했는가 | 적합 판정하는 것을 | 스캔만으로 | 그리고 기록했는가 | 평균화 면적과 | 1 제곱센티미터 | 최고치를 모두
+S68.3
+For decontamination and residue: | the ten percent improvement rule, | the wording | 'residual penetrated skin contamination' | instead of 'fixed', | and the two dose criteria.
+제염과 잔류분에서는 | 10퍼센트 개선 규칙 | 표현 | '잔류 침투 피부오염'이라는 | '고착성' 대신 | 그리고 두 가지 선량 기준
+S69.0
+Part eleven. | The value | of good technical material | lies in knowing precisely | what you do not know.
+제11부입니다 | 가치는 | 좋은 기술자료의 | 정확히 아는 데 있습니다 | 무엇을 모르는지를
+S69.1
+There are nine primary sources | we could not verify: | the test distances | in the paywalled IEC texts, | the body of ISO 7503-2, | the original experiments | behind the default source efficiency | and removal factor, | and others.
+1차 문헌이 아홉 가지 있습니다 | 확인하지 못한 | 시험거리 | 유료 IEC 본문의 | ISO 7503-2의 본문 | 원 실험 | 표면효율 기본값과 | 전이율의 바탕이 된 | 그리고 그 밖의 것들
+S69.2
+And six values | are marked as estimates: | the film mass thickness, | the loss per film layer, | the skin source efficiency, | the effective alpha efficiency, | the scenario bias factors, | and the Monte Carlo | distance efficiencies.
+그리고 여섯 값은 | 추정으로 표시되어 있습니다 | 필름 질량두께 | 필름 한 겹당 손실 | 피부 표면효율 | 알파 실효 효율 | 시나리오별 편향계수 | 그리고 몬테카를로 | 거리 효율
+S69.3
+Every estimate | should be read | as an order-of-magnitude intuition, | and must not be quoted directly | in a regulatory submission.
+모든 추정값은 | 읽혀야 합니다 | 크기 규모의 직관으로 | 그리고 그대로 인용되어서는 안 됩니다 | 규제 제출 문서에
+S70.0
+The errata table. | Errors found | in prior material | and in common field belief, | graded A, B, and C.
+정오표입니다 | 발견된 오류들 | 선행 자료와 | 현장 통념에서 | A, B, C 등급으로 나눈
+S70.1
+Two grade-A factual errors. | First, | the new operational quantity report | is ICRU 95, | not ICRU 97.
+A등급 사실오류 둘입니다 | 첫째 | 새 운영량 보고서는 | ICRU 95입니다 | ICRU 97이 아니라
+S70.2
+Second, | the release provision | in the Reactor Facility Rule | works by incorporation | under Article 51, item 1. | We have now identified | what a previous review | left as unverified.
+둘째 | 퇴거 조항은 | 원자로시설 규칙의 | 준용으로 작동합니다 | 제51조제1호에 따른 | 이제 특정했습니다 | 선행 조사가 | 미확인으로 남겼던 것을
+S70.3
+Grade B includes | the removable-to-total ratio | being one to five | rather than one to ten, | and the fact | that skin removal data | do in fact exist.
+B등급은 포함합니다 | 유리성 대 총오염 비율이 | 1대 5라는 것 | 1대 10이 아니라 | 그리고 사실 | 피부 제거율 자료가 | 실제로 존재한다는
+S70.4
+Grade C is terminology: | use 'residual penetrated skin contamination' | rather than | 'fixed skin contamination', | and note | that a ten square centimetre | smear area | has no international basis.
+C등급은 용어입니다 | '잔류 침투 피부오염'을 쓰십시오 | 대신 | '피부 고착성 오염' | 그리고 유의하십시오 | 10 제곱센티미터라는 | 스미어 면적은 | 국제적 근거가 없음을
+S71.0
+Finally, | six measurement campaigns | I would propose.
+마지막으로 | 여섯 가지 실측입니다 | 제가 제안하는
+S71.1
+Wrapping attenuation, | skin-phantom source efficiency, | a human-factors | scan MDC trial, | per-unit | nuclide vector updates, | a PCM versus frisker | MDA comparison, | and distance correction factors.
+랩핑 감쇠 | 피부 팬텀 표면효율 | 실인자 | 스캔 MDC 시험 | 호기별 | 핵종벡터 갱신 | PCM 대 프리스커 | MDA 비교 | 그리고 거리 보정계수
+S71.2
+R1 and R6 | can start immediately | with existing equipment | and take | one to three days each. | And they fill | exactly the two largest gaps | this course | had to leave as estimates.
+R1과 R6은 | 바로 시작할 수 있고 | 기존 장비로 | 걸립니다 | 각각 1~3일이 | 그리고 그것들은 메웁니다 | 바로 가장 큰 두 공백을 | 이 강의가 | 추정으로 남겨야 했던
+S72.0
+To summarise: | the concept | is already settled. | What remains | is to do the measurement | properly.
+요약하겠습니다 | 개념은 | 이미 해소되었습니다 | 남은 것은 | 측정을 하는 일입니다 | 제대로
+S72.1
+Four actions. | First, | write into the procedure | that skin contamination | is potentially removable | and is judged | by direct total measurement.
+네 가지 행동입니다 | 첫째 | 절차서에 써 넣으십시오 | 피부 오염은 | 잠재적 유리성이고 | 판정된다고 | 직접법 총오염 측정으로
+S72.2
+Second, | make the calibration distance | equal the measurement distance: | one centimetre for beta, | half for alpha, | and recalibrate | with the film | if you use one.
+둘째 | 교정 거리를 ~하게 하십시오 | 측정 거리와 같게 | 베타는 1 cm | 알파는 0.5 cm | 그리고 재교정하십시오 | 필름을 씌운 채 | 필름을 쓴다면
+S72.3
+Third, | use scanning | only for screening | and judge | with the PCM static count. | Document the detection limit | under ISO 11929.
+셋째 | 스캔을 쓰십시오 | 스크리닝에만 | 그리고 판정하십시오 | PCM 정지계수로 | 검출한계를 문서화하십시오 | ISO 11929에 따라
+S72.4
+Fourth, | hand residual contamination | after decontamination | to dose assessment, | not to the label 'fixed'.
+넷째 | 잔류오염을 넘기십시오 | 제염 뒤의 | 선량 평가로 | '고착성'이라는 이름표가 아니라
+S73.0
+These are the key sources, | grouped as | international standards, | international organisations, | the United States, | Germany and Switzerland | and Japan and the UK, | skin decontamination research, | and Korean regulations.
+이것이 주요 출처입니다 | 묶은 | 국제 표준 | 국제기구 | 미국 | 독일과 스위스 | 그리고 일본과 영국 | 피부 제염 연구 | 그리고 국내 법령으로
+S73.1
+All 57 references | with URLs | are in Appendix F | of the lecture notes.
+참고문헌 57건 전체는 | URL과 함께 | 부록 F에 있습니다 | 강의노트의
+S73.2
+One more note: | every figure | in this course | was newly drawn | from the numbers | in the cited sources. | No original artwork | has been reproduced.
+한 가지 더 | 모든 그림은 | 이 강의의 | 새로 그린 것입니다 | 수치를 바탕으로 | 인용 문헌의 | 원 도판은 | 복제하지 않았습니다
+S74.0
+Thank you. | I am happy | to take questions.
+감사합니다 | 기꺼이 ~하겠습니다 | 질문을 받겠습니다
+S74.1
+The 87-page lecture notes | and the presentation scripts | have been distributed | — Korean, | English, | and a line-by-line | bilingual version.
+87쪽 강의노트와 | 발표 스크립트가 | 배포되었습니다 | 한국어판 | 영어판 | 그리고 한 줄씩 나란히 놓은 | 대역판입니다
+S74.2
+And once more: | this material | is for education | and training. | Verify any value | marked as an estimate | by field measurement | before using it.
+그리고 다시 한 번 | 이 자료는 | 교육과 | 훈련을 위한 것입니다 | 어떤 값이든 확인하십시오 | 추정으로 표시된 | 현장 실측으로 | 사용하기 전에

@@ -1,0 +1,335 @@
+## harbor | 하버역의 멈춘 시계 | The Clock at Harbor Station | B1 | 분실물 보관소 직원 이리스가 멈춘 시계의 비밀을 좇는 여섯 편의 연속 미스터리입니다. 단서를 기억하며 읽어 보세요.
+
+@@ T13 | B1 | 9:17 | 9시 17분 | 연속 미스터리 · 1화 | 과거완료, 시간 표현
+X: 역 시계가 멈춘 아침, 분실물 보관소에 주인 없는 파란 가방이 들어옵니다.
+E: Iris Bell | had worked | in the lost property office | of Harbor Station | for eleven years.
+K: 이리스 벨은 | 일해 왔다 | 분실물 보관소에서 | 하버역의 | 11년 동안
+N: 이리스 벨은 하버역 분실물 보관소에서 11년째 일하고 있었다.
+E: She knew | the secrets | of umbrellas, | gloves, | and single shoes.
+K: 그녀는 알았다 | 비밀을 | 우산들의 | 장갑들의 | 그리고 한 짝뿐인 신발들의
+N: 그녀는 우산과 장갑, 그리고 한 짝만 남은 신발들의 비밀을 알고 있었다.
+E: But she had never seen | a morning | like this one.
+K: 하지만 그녀는 본 적이 없었다 | 아침을 | 이런
+N: 하지만 이런 아침은 처음이었다.
+~
+E: The great clock | above the main hall | had stopped | at 9:17.
+K: 커다란 시계가 | 중앙 홀 위의 | 멈춰 있었다 | 9시 17분에
+N: 중앙 홀 위의 커다란 시계가 9시 17분에 멈춰 있었다.
+E: It had not stopped | in fifty years, | not even | during the war.
+K: 그것은 멈춘 적이 없었다 | 50년 동안 | 심지어 ~조차 | 전쟁 중에
+N: 50년 동안, 심지어 전쟁 중에도 멈춘 적이 없는 시계였다.
+E: Passengers | looked up, | looked at their watches, | and hurried on.
+K: 승객들은 | 올려다보았다 | 손목시계를 보았다 | 그리고 서둘러 지나갔다
+N: 승객들은 시계를 올려다보고 자기 손목시계를 본 뒤 서둘러 지나갔다.
+E: Nobody thought | it was important.
+K: 아무도 생각하지 않았다 | 그것이 중요하다고
+N: 아무도 그것을 중요하게 여기지 않았다.
+~
+E: At ten o'clock, | a cleaner | brought Iris | a small blue suitcase.
+K: 열 시에 | 청소원이 | 이리스에게 가져왔다 | 작은 파란 여행 가방을
+N: 열 시에 청소원이 이리스에게 작은 파란 여행 가방을 가져왔다.
+E: "It was | under the clock," | he said. | "Nobody came back | for it."
+K: "그것은 있었어요 | 시계 밑에" | 그가 말했다 | "아무도 돌아오지 않았어요 | 그것을 찾으러"
+N: "시계 밑에 있었어요. 아무도 찾으러 오지 않더군요." 그가 말했다.
+E: The suitcase | was not locked.
+K: 여행 가방은 | 잠겨 있지 않았다
+N: 가방은 잠겨 있지 않았다.
+E: Inside, | Iris found | a folded map, | a train ticket | from 1974, | and a key | made of brass.
+K: 안에서 | 이리스는 발견했다 | 접힌 지도를 | 기차표를 | 1974년의 | 그리고 열쇠를 | 황동으로 만든
+N: 안에서 이리스는 접힌 지도와 1974년 기차표, 그리고 황동 열쇠 하나를 발견했다.
+E: The ticket | had never been used.
+K: 그 표는 | 사용된 적이 없었다
+N: 그 표는 한 번도 사용되지 않은 것이었다.
+E: She turned it over | and read | the departure time | twice.
+K: 그녀는 그것을 뒤집었다 | 그리고 읽었다 | 출발 시각을 | 두 번
+N: 그녀는 표를 뒤집어 출발 시각을 두 번 읽었다.
+E: It was 9:17.
+K: 9시 17분이었다
+N: 9시 17분이었다.
+V: lost property office=분실물 보관소; secret=비밀; single=한 짝의, 단 하나의; main hall=중앙 홀; passenger=승객; hurry on=서둘러 가다; suitcase=여행 가방; locked=잠긴; folded=접힌; ticket=표; brass=황동; turn over=뒤집다; departure=출발
+Q: What was unusual about the station that morning? | *The great clock had stopped at 9:17. | All the trains were late. | The lost property office was closed. | 50년 동안 멈춘 적 없던 시계가 9시 17분에 멈췄습니다.
+Q: What did Iris find in the suitcase? | *A map, an old ticket, and a brass key | A watch, a letter, and a glove | A photo, a ticket, and some money | 접힌 지도, 1974년의 표, 황동 열쇠였습니다.
+Q: Why did Iris read the time twice? | *It was the same time as the stopped clock. | The numbers were too small to read. | She had missed her own train. | 표의 출발 시각과 시계가 멈춘 시각이 모두 9:17이었습니다.
+R: eleven years / the clock stopped / a blue suitcase / never been used / 9:17
+G: had + p.p. (과거완료) :: 이야기의 현재(과거)보다 더 앞선 일입니다. **The clock had stopped. / The ticket had never been used.** 시계가 먼저 멈추었고, 이리스는 나중에 발견했습니다.
+G: made of + 재료 :: **a key made of brass** 는 which was가 생략된 형태입니다. key 뒤에서 살짝 끊어 읽습니다.
+
+@@ T14 | B1 | The Clockmaker's Daughter | 시계공의 딸 | 연속 미스터리 · 2화 | 간접의문문
+X: 시계를 고칠 줄 아는 마지막 사람은 이리스에게 이상한 부탁을 합니다.
+E: Only one family | knew how to repair | the station clock.
+K: 단 한 집안만이 | 고치는 법을 알았다 | 역의 시계를
+N: 역 시계를 고칠 줄 아는 집안은 단 하나뿐이었다.
+E: The father | had died | long ago, | so the station | called his daughter.
+K: 아버지는 | 세상을 떠났다 | 오래전에 | 그래서 역은 | 그의 딸에게 전화했다
+N: 아버지는 오래전에 세상을 떠났기 때문에 역에서는 딸에게 연락했다.
+E: Vera Lind | was seventy years old, | with silver hair | and very steady hands.
+K: 베라 린드는 | 일흔 살이었다 | 은빛 머리와 | 아주 흔들림 없는 손을 가진
+N: 베라 린드는 은빛 머리에 손이 조금도 떨리지 않는 일흔 살 여인이었다.
+E: She looked | at the clock | for a long time | and did not open | her toolbox.
+K: 그녀는 바라보았다 | 시계를 | 오랫동안 | 그리고 열지 않았다 | 공구 상자를
+N: 그녀는 시계를 오랫동안 바라볼 뿐 공구 상자를 열지 않았다.
+~
+E: "Can you tell me | what is wrong | with it?" | Iris asked.
+K: "말해 주실 수 있나요 | 무엇이 잘못되었는지 | 그것의" | 이리스가 물었다
+N: "무엇이 고장 났는지 말씀해 주실 수 있나요?" 이리스가 물었다.
+E: "Nothing is wrong," | said Vera. | "Somebody stopped it."
+K: "아무 문제도 없어요" | 베라가 말했다 | "누군가 멈춘 거예요"
+N: "고장 난 게 아니에요. 누군가 멈춘 거예요." 베라가 말했다.
+E: "How do you know?"
+K: "어떻게 아세요"
+N: "그걸 어떻게 아세요?"
+E: "A tired clock | slows down first. | It loses a minute, | then five. | This one | stopped like a person | who has heard | his name."
+K: "지친 시계는 | 먼저 느려져요 | 1분을 잃고 | 그다음엔 5분을 | 이 시계는 | 사람처럼 멈췄어요 | 들은 | 자기 이름을"
+N: "낡은 시계는 먼저 느려져요. 1분이 늦고, 그다음엔 5분이 늦죠. 이 시계는 자기 이름을 들은 사람처럼 딱 멈췄어요."
+~
+E: Iris decided | to show her | the suitcase.
+K: 이리스는 결심했다 | 그녀에게 보여 주기로 | 그 가방을
+N: 이리스는 그녀에게 가방을 보여 주기로 했다.
+E: When Vera saw | the brass key, | the color | left her face.
+K: 베라가 보았을 때 | 황동 열쇠를 | 핏기가 | 그녀의 얼굴에서 사라졌다
+N: 황동 열쇠를 본 베라의 얼굴에서 핏기가 사라졌다.
+E: "My father | made two of these," | she said. | "One | is in my pocket. | He told me | the other one | was lost at sea."
+K: "아버지가 | 이걸 두 개 만드셨어요" | 그녀가 말했다 | "하나는 | 내 주머니에 있어요 | 아버지는 말씀하셨죠 | 다른 하나는 | 바다에서 잃어버렸다고"
+N: "아버지가 이 열쇠를 두 개 만드셨어요. 하나는 내 주머니에 있고, 다른 하나는 바다에서 잃어버렸다고 하셨죠." 그녀가 말했다.
+E: "Do you know | who had it?"
+K: "아세요 | 누가 그것을 가지고 있었는지"
+N: "누가 가지고 있었는지 아세요?"
+E: Vera closed | her toolbox, | which she had never opened.
+K: 베라는 닫았다 | 공구 상자를 | 그녀가 한 번도 열지 않았던
+N: 베라는 열지도 않았던 공구 상자의 고리를 잠갔다.
+E: "Yes," | she said. | "I was going to marry him."
+K: "네" | 그녀가 말했다 | "나는 그 사람과 결혼할 예정이었어요"
+N: "네. 나는 그 사람과 결혼할 예정이었어요." 그녀가 말했다.
+V: repair=고치다; clockmaker=시계공; steady=흔들림 없는; toolbox=공구 상자; What is wrong with ~?=~에 무슨 문제가 있나요?; slow down=느려지다; lose a minute=1분 늦어지다; color=혈색; pocket=주머니; be going to=~할 예정이다; marry=결혼하다
+Q: Why did Vera think somebody had stopped the clock? | *It stopped suddenly without slowing down first. | She found a broken part inside. | The station manager told her. | 낡은 시계는 먼저 느려지는데 이 시계는 갑자기 멈췄기 때문입니다.
+Q: What did Vera know about the key? | *Her father had made two of them. | It opened the suitcase. | It was made last year. | 하나는 베라가, 다른 하나는 그녀의 약혼자가 가지고 있었습니다.
+Q: What do we learn in the last line? | *Vera had planned to marry the owner of the key. | Vera had stopped the clock herself. | Vera's father was still alive. | "I was going to marry him" — 이루어지지 않은 과거의 계획입니다.
+R: only one family / somebody stopped it / two brass keys / lost at sea / going to marry him
+G: 간접의문문의 어순 :: 질문이 문장 속에 들어가면 '의문사 + 주어 + 동사'가 됩니다. **Who had it? → Do you know who had it?** / **What is wrong? → Can you tell me what is wrong?**
+G: was going to — 이루지 못한 계획 :: **I was going to marry him.** 은 '결혼할 예정이었다(그러나 하지 못했다)'라는 여운을 남깁니다. was를 살짝 늘려 읽으면 아쉬움이 전해집니다.
+
+@@ T15 | B1 | Platform Zero | 0번 승강장 | 연속 미스터리 · 3화 | 분사구문의 기초, 수동태
+X: 낡은 지도에는 역무원들도 모르는 승강장이 하나 그려져 있습니다.
+E: The map | in the suitcase | showed Harbor Station, | but it was not | the station | Iris knew.
+K: 지도는 | 가방 속의 | 하버역을 보여 주었다 | 하지만 그것은 아니었다 | 그 역이 | 이리스가 아는
+N: 가방 속 지도에는 하버역이 그려져 있었지만, 이리스가 아는 역이 아니었다.
+E: There were | eight platforms | on her wall map, | and nine | on this one.
+K: 있었다 | 여덟 개의 승강장이 | 그녀의 벽 지도에는 | 그리고 아홉 개가 | 이 지도에는
+N: 벽에 걸린 지도에는 승강장이 여덟 개였는데, 이 지도에는 아홉 개였다.
+E: The ninth | was drawn | in red ink | and marked | with a zero.
+K: 아홉 번째는 | 그려져 있었다 | 빨간 잉크로 | 그리고 표시되어 있었다 | 0으로
+N: 아홉 번째 승강장은 빨간 잉크로 그려져 있었고 0이라고 표시되어 있었다.
+~
+E: That evening, | after the last train, | Iris and Vera | followed the red line.
+K: 그날 저녁 | 막차가 떠난 뒤 | 이리스와 베라는 | 빨간 선을 따라갔다
+N: 그날 저녁 막차가 떠난 뒤, 이리스와 베라는 빨간 선을 따라갔다.
+E: It led them | past the ticket office, | down a service corridor, | and to a wall | covered with old posters.
+K: 그것은 그들을 이끌었다 | 매표소를 지나 | 직원용 복도를 따라 | 그리고 벽으로 | 낡은 포스터로 덮인
+N: 빨간 선은 매표소를 지나고 직원용 복도를 따라, 낡은 포스터로 뒤덮인 벽으로 이어졌다.
+E: "It ends here," | said Iris.
+K: "여기서 끝나네요" | 이리스가 말했다
+N: "여기서 끝나네요." 이리스가 말했다.
+E: Vera put | her hand | on a poster | of a white ship. | "No," | she said. | "It begins here."
+K: 베라는 얹었다 | 손을 | 포스터에 | 하얀 배가 그려진 | "아니" | 그녀가 말했다 | "여기서 시작해요"
+N: 베라는 하얀 배가 그려진 포스터에 손을 얹었다. "아니, 여기서 시작해요." 그녀가 말했다.
+~
+E: Behind the paper | was a narrow door, | and in the door | was a lock | made of brass.
+K: 종이 뒤에는 | 좁은 문이 있었다 | 그리고 문에는 | 자물쇠가 있었다 | 황동으로 만든
+N: 포스터 뒤에는 좁은 문이 있었고, 문에는 황동 자물쇠가 달려 있었다.
+E: The key | turned easily, | as if it had been used | the day before.
+K: 열쇠는 | 쉽게 돌아갔다 | 마치 사용된 것처럼 | 바로 전날
+N: 열쇠는 마치 바로 어제 쓴 것처럼 쉽게 돌아갔다.
+E: Holding a flashlight, | Iris went down | the stone steps | first.
+K: 손전등을 들고 | 이리스가 내려갔다 | 돌계단을 | 먼저
+N: 손전등을 든 이리스가 먼저 돌계단을 내려갔다.
+E: Below them | lay an empty platform, | silent and perfectly clean.
+K: 그들 아래에는 | 빈 승강장이 놓여 있었다 | 고요하고 완벽하게 깨끗한
+N: 아래에는 고요하고 완벽하게 깨끗한 빈 승강장이 있었다.
+~
+E: "Clean," | Iris whispered. | "Vera, | who cleans a platform | that does not exist?"
+K: "깨끗해요" | 이리스가 속삭였다 | "베라 | 누가 승강장을 청소할까요 | 존재하지 않는"
+N: "깨끗해요." 이리스가 속삭였다. "베라, 존재하지도 않는 승강장을 누가 청소하는 걸까요?"
+E: On a wooden bench, | a cup of tea | was still warm.
+K: 나무 벤치 위에서 | 차 한 잔이 | 아직 따뜻했다
+N: 나무 벤치 위에는 아직 따뜻한 차 한 잔이 놓여 있었다.
+V: platform=승강장; ink=잉크; mark=표시하다; follow=따라가다; past=~을 지나; service corridor=직원용 복도; covered with=~로 덮인; poster=포스터; narrow=좁은; lock=자물쇠; as if=마치 ~처럼; flashlight=손전등; lie=놓여 있다; exist=존재하다; bench=벤치
+Q: What was different about the map in the suitcase? | *It showed one more platform than the real station map. | It showed a different city. | It was drawn completely in red ink. | 역 지도에는 8개, 낡은 지도에는 9개의 승강장이 있었습니다.
+Q: Where was the door hidden? | *Behind a poster of a white ship | Under the great clock | Inside the ticket office | 하얀 배 포스터 뒤에 좁은 문이 있었습니다.
+Q: What showed that someone had been there recently? | *A clean platform and a warm cup of tea | A new ticket on the floor | Footprints on the stone steps | 깨끗한 승강장과 아직 따뜻한 차가 단서입니다.
+R: nine platforms / the red line / a white ship / a brass lock / still warm
+G: 분사구문 Holding a flashlight, :: '~하면서'. **Holding a flashlight, Iris went down first.** 주절의 주어(Iris)와 같은 사람의 동작입니다. 쉼표에서 확실히 끊어 읽습니다.
+G: 장소 도치 :: **Below them lay an empty platform.** 장소를 앞에 두면 주어와 동사가 뒤바뀝니다. 카메라가 천천히 움직이듯, 보는 사람의 시선을 따라가는 효과가 있습니다.
+
+@@ T16 | B1 | The Man Who Missed the Train | 기차를 놓친 남자 | 연속 미스터리 · 4화 | 관계사 where / when, should have p.p.
+X: 따뜻한 찻잔의 주인이 어둠 속에서 베라의 이름을 부릅니다.
+E: "You should not have come | so late," | said a voice | from the dark. | "The tea | is getting cold."
+K: "당신은 오지 말았어야 했어요 | 이렇게 늦게" | 한 목소리가 말했다 | 어둠 속에서 | "차가 | 식고 있어요"
+N: "이렇게 늦게 오면 어떡해요." 어둠 속에서 목소리가 들렸다. "차가 식잖아요."
+E: An old man | stepped into the light, | carrying a second cup.
+K: 한 노인이 | 불빛 속으로 걸어 나왔다 | 두 번째 잔을 들고
+N: 한 노인이 두 번째 잔을 들고 불빛 속으로 걸어 나왔다.
+E: He looked | at Vera, | and the cup | began to shake.
+K: 그는 바라보았다 | 베라를 | 그리고 잔이 | 떨리기 시작했다
+N: 그가 베라를 바라보자 잔이 떨리기 시작했다.
+E: "Tomas," | she said.
+K: "토마스" | 그녀가 말했다
+N: "토마스." 그녀가 말했다.
+~
+E: In 1974, | Tomas Reed | had bought two tickets | for the 9:17, | the train | that met the white ship.
+K: 1974년에 | 토마스 리드는 | 표 두 장을 샀다 | 9시 17분 기차의 | 기차 | 하얀 배와 이어지는
+N: 1974년, 토마스 리드는 하얀 배와 이어지는 9시 17분 기차표를 두 장 샀다.
+E: He waited | for Vera | under the clock, | where they had promised | to meet.
+K: 그는 기다렸다 | 베라를 | 시계 아래에서 | 그들이 약속한 | 만나기로
+N: 그는 만나기로 약속한 시계 아래에서 베라를 기다렸다.
+E: Vera waited | for him | on Platform Zero, | where the train | was going to leave.
+K: 베라는 기다렸다 | 그를 | 0번 승강장에서 | 기차가 | 떠날 예정이었던
+N: 베라는 기차가 떠날 0번 승강장에서 그를 기다렸다.
+E: Each of them | believed | that the other | had changed his mind, | or hers.
+K: 두 사람은 각자 | 믿었다 | 상대방이 | 마음을 바꾸었다고 | 그가, 혹은 그녀가
+N: 두 사람은 저마다 상대가 마음을 바꾸었다고 믿었다.
+E: At 9:17, | the train left | without either of them.
+K: 9시 17분에 | 기차는 떠났다 | 둘 중 누구도 태우지 않은 채
+N: 9시 17분, 기차는 두 사람 누구도 태우지 않은 채 떠났다.
+~
+E: "I should have looked | downstairs," | said Tomas.
+K: "찾아보았어야 했는데 | 아래층을" | 토마스가 말했다
+N: "아래층을 찾아봤어야 했는데." 토마스가 말했다.
+E: "I should have walked | up," | said Vera.
+K: "걸어갔어야 했는데 | 위로" | 베라가 말했다
+N: "내가 올라가 봤어야 했는데." 베라가 말했다.
+E: There were | only forty steps | between them | that morning.
+K: 있었다 | 겨우 마흔 개의 계단이 | 그들 사이에 | 그날 아침
+N: 그날 아침 두 사람 사이에는 계단이 겨우 마흔 개뿐이었다.
+~
+E: Iris | looked away | politely, | but one question | would not leave her.
+K: 이리스는 | 눈길을 돌렸다 | 예의 바르게 | 하지만 한 가지 질문이 | 그녀를 떠나지 않았다
+N: 이리스는 예의 바르게 눈길을 돌렸지만, 한 가지 의문이 머릿속을 떠나지 않았다.
+E: "Mr. Reed," | she said, | "if you are here, | then who | left the suitcase | upstairs?"
+K: "리드 씨" | 그녀가 말했다 | "당신이 여기 계신다면 | 그럼 누가 | 가방을 두고 간 거죠 | 위층에"
+N: "리드 씨." 그녀가 말했다. "선생님이 여기 계신다면, 위층에 가방을 두고 간 사람은 누구죠?"
+E: Tomas | put down his cup. | "What suitcase?" | he said.
+K: 토마스는 | 잔을 내려놓았다 | "무슨 가방 말이오" | 그가 말했다
+N: 토마스가 잔을 내려놓았다. "무슨 가방 말이오?" 그가 말했다.
+V: voice=목소리; step into=~ 속으로 걸어 들어가다; shake=떨리다; promise=약속하다; change one's mind=마음을 바꾸다; either of=둘 중 어느 하나; downstairs=아래층에; upstairs=위층에; step=계단; politely=예의 바르게; look away=눈길을 돌리다
+Q: Why did Tomas and Vera miss each other in 1974? | *They waited in two different places. | Tomas forgot the day. | The train left too early. | 토마스는 시계 아래, 베라는 0번 승강장에서 서로를 기다렸습니다.
+Q: What does "only forty steps" suggest? | *They were sadly very close to each other. | The stairs were dangerous. | The station was very small. | 단 마흔 계단이 두 사람의 50년을 갈라놓았다는 안타까움을 전합니다.
+Q: What new mystery appears at the end? | *Tomas did not leave the blue suitcase. | Tomas had stopped the clock. | The brass key was not real. | 토마스가 "What suitcase?"라고 되물으면서 제3의 인물이 있음을 암시합니다.
+R: the tea is getting cold / two tickets for the 9:17 / each believed / forty steps / what suitcase?
+G: should have + p.p. — 과거에 대한 후회 :: **I should have looked downstairs.** '찾아봤어야 했는데 (안 했다)'. should have는 [슈더브]처럼 이어 읽습니다.
+G: 장소, where … :: **under the clock, where they had promised to meet** 쉼표 + where는 앞의 장소에 정보를 덧붙입니다. 쉼표에서 숨을 쉬고 이어 갑니다.
+
+@@ T17 | B1+ | The Third Ticket | 세 번째 표 | 연속 미스터리 · 5화 | 추측의 조동사 must have / might have
+X: 표는 두 장이 아니라 세 장이었습니다. 이리스는 장부를 뒤지기 시작합니다.
+E: Iris did not sleep | that night.
+K: 이리스는 자지 않았다 | 그날 밤
+N: 그날 밤 이리스는 잠을 자지 않았다.
+E: She sat | in her office | with the blue suitcase | and fifty years | of dusty record books.
+K: 그녀는 앉아 있었다 | 사무실에 | 파란 가방과 함께 | 그리고 50년 치의 | 먼지 쌓인 장부들과
+N: 그녀는 파란 가방과 50년 치의 먼지 쌓인 장부를 앞에 두고 사무실에 앉아 있었다.
+E: Tomas had his ticket. | Vera had hers. | So the one | in the suitcase | must have belonged | to someone else.
+K: 토마스는 자기 표가 있었다 | 베라도 자기 표가 있었다 | 그러니 표는 | 가방 속의 | 틀림없이 ~의 것이었다 | 다른 누군가의
+N: 토마스에게는 자기 표가 있었고 베라에게도 있었다. 그러니 가방 속의 표는 틀림없이 다른 누군가의 것이었다.
+~
+E: At four in the morning, | she found it.
+K: 새벽 네 시에 | 그녀는 그것을 찾아냈다
+N: 새벽 네 시, 그녀는 마침내 찾아냈다.
+E: "June 2, 1974," | said the book. | "One child's coat, | yellow. | Never collected."
+K: "1974년 6월 2일" | 장부에 쓰여 있었다 | "어린이 외투 한 벌 | 노란색 | 찾아가지 않음"
+N: 장부에는 이렇게 쓰여 있었다. "1974년 6월 2일. 어린이 외투 한 벌, 노란색. 찾아가지 않음."
+E: The name | inside the coat | was Emil Lind.
+K: 이름은 | 외투 안쪽의 | 에밀 린드였다
+N: 외투 안쪽에 적힌 이름은 에밀 린드였다.
+E: Iris read | the family name | again. | Lind. | Vera's name.
+K: 이리스는 읽었다 | 그 성을 | 다시 | 린드 | 베라의 성
+N: 이리스는 그 성을 다시 읽었다. 린드. 베라의 성이었다.
+~
+E: "My little brother," | said Vera | in the morning, | holding the yellow coat. | "He was seven. | He wanted | to come with us."
+K: "내 어린 남동생이에요" | 베라가 말했다 | 아침에 | 노란 외투를 들고 | "그 애는 일곱 살이었어요 | 그 애는 원했죠 | 우리와 함께 가기를"
+N: "내 어린 남동생이에요." 아침에 베라가 노란 외투를 들고 말했다. "일곱 살이었어요. 우리와 함께 가고 싶어 했죠."
+E: "He might have known | where each of you | was waiting," | Iris said carefully.
+K: "그가 알고 있었을지도 몰라요 | 두 분이 각각 어디서 | 기다리고 있었는지" | 이리스가 조심스럽게 말했다
+N: "동생분은 두 분이 각각 어디서 기다리고 있었는지 알았을지도 몰라요." 이리스가 조심스럽게 말했다.
+E: Vera | was very still.
+K: 베라는 | 꼼짝하지 않았다
+N: 베라는 꼼짝도 하지 않았다.
+E: "He came home | without his coat | that day. | He was crying, | and he would not | tell me why."
+K: "그 애는 집에 왔어요 | 외투 없이 | 그날 | 울고 있었어요 | 그리고 ~하려 하지 않았죠 | 이유를 말해 주려"
+N: "그날 그 애는 외투도 없이 집에 왔어요. 울고 있었는데, 이유를 말하려 하지 않았죠."
+E: "He must have seen you both," | said Iris, | "and said nothing, | because he was afraid | you would leave | without him."
+K: "두 분을 다 본 게 틀림없어요" | 이리스가 말했다 | "그리고 아무 말도 안 한 거예요 | 두려웠기 때문에 | 두 분이 떠날까 봐 | 자기를 두고"
+N: "두 분을 모두 본 게 틀림없어요." 이리스가 말했다. "자기를 두고 떠날까 봐 겁이 나서 아무 말도 하지 않은 거예요."
+~
+E: "Where is he now?" | Tomas asked.
+K: "그는 지금 어디 있소" | 토마스가 물었다
+N: "그 애는 지금 어디 있소?" 토마스가 물었다.
+E: Vera looked | at the stopped clock.
+K: 베라는 바라보았다 | 멈춘 시계를
+N: 베라는 멈춘 시계를 바라보았다.
+E: "There is only | one other person," | she said, | "who learned clocks | from my father."
+K: "단 한 명 있어요 | 다른 사람이" | 그녀가 말했다 | "시계를 배운 | 아버지에게서"
+N: "아버지에게서 시계를 배운 사람이 딱 한 명 더 있어요." 그녀가 말했다.
+V: dusty=먼지 쌓인; record book=장부; belong to=~의 것이다; someone else=다른 누군가; coat=외투; collect=찾아가다; family name=성(姓); might have=~했을지도 모른다; carefully=조심스럽게; still=가만히 있는; must have=~했음이 틀림없다; learn=배우다
+Q: How did Iris know there was a third traveler? | *Tomas and Vera both still had their own tickets. | She remembered selling the ticket. | The cleaner had seen a child. | 두 사람이 각자 표를 가지고 있으므로 가방 속 표는 제3의 인물의 것입니다.
+Q: Who was Emil Lind? | *Vera's younger brother | Tomas's son | The old station master | 외투 안쪽의 이름이었고, 베라의 일곱 살 남동생이었습니다.
+Q: Why had Emil said nothing in 1974? | *He was afraid of being left behind. | He did not see either of them. | He had promised Tomas to be quiet. | 두 사람이 자기를 두고 떠날까 봐 두려워 침묵했습니다.
+R: fifty years of record books / one child's coat, yellow / my little brother / he must have seen you both / one other person
+G: must have p.p. / might have p.p. :: 과거에 대한 추측의 확신 정도가 다릅니다. **He must have seen you both.**(틀림없이 보았다) > **He might have known.**(알았을지도 모른다). 논문의 고찰에서도 똑같이 쓰는 표현입니다.
+G: would not — 고집, 거부 :: **He would not tell me why.** '(아무리 물어도) 말하려 하지 않았다'. not에 강세를 둡니다.
+
+@@ T18 | B1+ | The 9:17, Again | 다시, 9시 17분 | 연속 미스터리 · 마지막 화 | 가정법 과거완료 If … had p.p.
+X: 멈춘 시계 아래, 마지막 승객이 외투를 찾으러 옵니다.
+E: He came | on the third morning, | a small man | with a gray beard, | and stood | in front of Iris's window.
+K: 그는 왔다 | 사흘째 아침에 | 자그마한 남자가 | 회색 수염을 기른 | 그리고 섰다 | 이리스의 창구 앞에
+N: 사흘째 아침, 회색 수염을 기른 자그마한 남자가 와서 이리스의 창구 앞에 섰다.
+E: "I lost a coat," | he said, | "a long time ago."
+K: "외투를 잃어버렸어요" | 그가 말했다 | "오래전에"
+N: "외투를 잃어버렸어요. 오래전에요." 그가 말했다.
+E: Iris | did not ask him | for the color.
+K: 이리스는 | 그에게 묻지 않았다 | 색깔을
+N: 이리스는 외투 색깔을 묻지 않았다.
+~
+E: Emil had written | many letters | to his sister, | and he had burned | all of them.
+K: 에밀은 썼다 | 많은 편지를 | 누나에게 | 그리고 태워 버렸다 | 그것들을 모두
+N: 에밀은 누나에게 수많은 편지를 썼고, 그것을 모두 태워 버렸다.
+E: "If I had spoken | that morning," | he told her, | "you would have had | another life."
+K: "내가 말했더라면 | 그날 아침에" | 그가 그녀에게 말했다 | "누나는 가졌을 거야 | 다른 인생을"
+N: "그날 아침 내가 말했더라면, 누나는 다른 인생을 살았을 거야." 그가 말했다.
+E: "I was seven years old. | I told myself | I would explain it | the next day. | The next day | lasted fifty years."
+K: "나는 일곱 살이었어 | 나 자신에게 말했지 | 설명하겠다고 | 다음 날 | 그 다음 날이 | 50년이나 이어졌어"
+N: "나는 일곱 살이었어. 내일 설명하자고 스스로에게 말했지. 그 내일이 50년이나 이어졌어."
+E: So he had cleaned | the old platform | at night, | made tea for Tomas, | and never told him | his name.
+K: 그래서 그는 청소해 왔다 | 낡은 승강장을 | 밤마다 | 토마스에게 차를 끓여 주었다 | 그리고 그에게 말하지 않았다 | 자기 이름을
+N: 그래서 그는 밤마다 낡은 승강장을 청소하고 토마스에게 차를 끓여 주면서도 자기 이름은 끝내 말하지 않았다.
+E: And when he learned | that the platform | would be closed | for good, | he stopped the clock | and left the suitcase.
+K: 그리고 알게 되었을 때 | 승강장이 | 폐쇄될 것을 | 영원히 | 그는 시계를 멈췄다 | 그리고 가방을 두고 갔다
+N: 그리고 승강장이 영원히 폐쇄된다는 것을 알게 되자, 그는 시계를 멈추고 가방을 두고 간 것이었다.
+~
+E: Vera | was silent | for so long | that Iris | stopped breathing.
+K: 베라는 | 말이 없었다 | 너무나 오래 | 그래서 이리스는 | 숨을 죽였다
+N: 베라가 너무나 오래 말이 없어서 이리스는 숨을 죽였다.
+E: Then she held out | the yellow coat. | "You will be cold," | she said. | "Put this | on your shoulders."
+K: 그러고는 그녀는 내밀었다 | 노란 외투를 | "춥겠다" | 그녀가 말했다 | "이걸 걸쳐라 | 어깨에"
+N: 이윽고 그녀가 노란 외투를 내밀었다. "춥겠다. 어깨에 걸쳐라." 그녀가 말했다.
+~
+E: The next day, | two brass keys | turned together | behind the great clock.
+K: 다음 날 | 황동 열쇠 두 개가 | 함께 돌아갔다 | 커다란 시계 뒤에서
+N: 다음 날, 커다란 시계 뒤에서 황동 열쇠 두 개가 함께 돌아갔다.
+E: The hands moved | from 9:17 | to 9:18, | and the whole hall | began to clap.
+K: 바늘이 움직였다 | 9시 17분에서 | 9시 18분으로 | 그리고 홀 전체가 | 박수를 치기 시작했다
+N: 바늘이 9시 17분에서 9시 18분으로 움직이자, 홀 전체에서 박수가 터져 나왔다.
+E: On Platform Two, | an ordinary train | to the sea | was waiting.
+K: 2번 승강장에는 | 평범한 기차가 | 바다로 가는 | 기다리고 있었다
+N: 2번 승강장에는 바다로 가는 평범한 기차가 기다리고 있었다.
+E: Iris stamped | three old tickets, | although they had expired | half a century ago.
+K: 이리스는 도장을 찍었다 | 낡은 표 세 장에 | 비록 기한이 지났지만 | 반세기 전에
+N: 이리스는 반세기 전에 기한이 지난 낡은 표 세 장에 도장을 찍어 주었다.
+E: In her record book | she wrote: | "One coat, yellow. | Collected."
+K: 장부에 | 그녀는 썼다 | "외투 한 벌, 노란색 | 찾아감"
+N: 그녀는 장부에 썼다. "외투 한 벌, 노란색. 찾아감."
+V: beard=수염; window=창구; explain=설명하다; last=지속되다; for good=영원히; hold out=내밀다; shoulder=어깨; hand=시곗바늘; clap=박수 치다; ordinary=평범한; stamp=도장을 찍다; although=비록 ~이지만; expire=만료되다; half a century=반세기
+Q: Who stopped the clock? | *Emil, Vera's brother | Tomas | The station owner | 승강장이 폐쇄된다는 소식을 듣고 에밀이 시계를 멈추고 가방을 두었습니다.
+Q: What does giving him the coat show? | *Vera forgave her brother. | Vera wanted him to leave quickly. | Vera did not believe his story. | "You will be cold. Put this on your shoulders." 용서한다는 말 대신 외투를 건넵니다.
+Q: Why does the story end with the word "Collected"? | *What was lost for fifty years has finally been returned. | Iris is leaving her job. | The coat was sold to a collector. | 5화의 "Never collected."와 짝을 이루는 결말입니다.
+R: I lost a coat / if I had spoken / the next day lasted fifty years / two keys turned together / collected
+G: 가정법 과거완료 :: 과거 사실의 반대를 상상합니다. **If I had spoken that morning, you would have had another life.** (실제로는 말하지 않았다.) 쉼표 앞을 올리고, would have는 약하게 이어 읽습니다.
+G: so … that … :: 원인과 결과입니다. **She was silent for so long that Iris stopped breathing.** so long에서 길게, that은 거의 들리지 않게 읽습니다.

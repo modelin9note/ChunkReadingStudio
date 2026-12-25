@@ -1,0 +1,415 @@
+# 피부 표면오염 발표 74편 — 청크 직독직해 재구성 (영어 원문은 그대로, 끊는 자리와 직독직해만 새로 작성)
+S01.0
+Good morning. | Today we will look at | how skin surface contamination | is measured | and how the result | is judged.
+안녕하십니까. | 오늘 우리는 살펴보겠습니다 | 피부 표면오염이 어떻게 | 측정되는지 | 그리고 그 결과가 어떻게 | 판정되는지를
+S01.1
+The title mentions | the removable / fixed distinction. | Most of you | have probably stumbled on this | at some point | in the field.
+제목은 언급합니다 | 유리성/고착성 구분을 | 여러분 대부분은 | 아마 여기에 걸려 보셨을 겁니다 | 한 번쯤 | 현장에서
+S01.2
+This course runs | from fundamentals | to expert level, | and every conclusion | is tied to | an authoritative primary source.
+이 강의는 이어집니다 | 기초부터 | 전문가 수준까지 | 그리고 모든 결론은 | 묶여 있습니다 | 공신력 있는 1차 문헌에
+S01.3
+One thing up front: | this material is | for education and training. | It must not be used directly | as the basis | for regulatory licensing | or official dose records.
+먼저 한 가지 | 이 자료는 ~입니다 | 교육·훈련용 | 그대로 사용되어서는 안 됩니다 | 근거로 | 규제 인허가의 | 또는 공식 선량 기록의
+S02.0
+The course has three tiers. | Basic is Parts 0 to 2, | intermediate is Parts 3 to 5, | and advanced to expert | is Parts 6 through 11.
+이 강의는 세 단계입니다 | 기초는 0부에서 2부 | 중급은 3부에서 5부 | 그리고 고급·전문가 과정은 | 6부에서 11부입니다
+S02.1
+Basic alone runs | about three hours, | through intermediate | about six, | and the full course | about nine. | Feel free to cut it | to your audience.
+기초만 하면 걸립니다 | 약 3시간 | 중급까지는 | 약 6시간 | 그리고 전체 과정은 | 약 9시간 | 자유롭게 잘라 쓰십시오 | 청중에 맞춰
+S02.2
+If I compress the whole course | into one sentence: | the conceptual question | is already settled, | and what remains | is whether the measurement | was done properly.
+강의 전체를 압축한다면 | 한 문장으로 | 개념의 문제는 | 이미 해소되었습니다 | 그리고 남은 것은 | 측정이 ~인가입니다 | 제대로 이루어졌는가
+S03.0
+This single page | is the map | of the whole course. | It has four pillars.
+이 한 장이 | 지도입니다 | 강의 전체의 | 네 개의 기둥이 있습니다
+S03.1
+The two pillars on the left, | the conceptual layer | and the regulatory layer, | already have answers. | One inequality | and the text of national regulations | settle them.
+왼쪽의 두 기둥 | 개념 층위와 | 규제 층위는 | 이미 답이 있습니다 | 부등식 하나와 | 각국 규정의 문언이 | 그것을 정리해 줍니다
+S03.2
+The two on the right, | the measurement layer | and the dose layer, | are what we will actually | work on today.
+오른쪽의 둘 | 측정 층위와 | 선량 층위가 | 우리가 실제로 | 오늘 다룰 것입니다
+S03.3
+The difficulty deepens | as you go | from concept to measurement | to detection capability. | Please keep that order | in mind.
+어려움은 깊어집니다 | 나아갈수록 | 개념에서 측정으로 | 검출능력으로 | 그 순서를 두십시오 | 기억에
+S04.0
+Let us start | with a scene | from the field.
+시작하겠습니다 | 한 장면으로 | 현장의
+S05.0
+Monday morning, | at the auxiliary building exit. | A worker | who has finished maintenance | steps into | the personnel contamination monitor. | The alarm sounds | — right forearm.
+월요일 아침 | 보조건물 출입구입니다 | 한 작업자가 | 정비를 마친 | 들어섭니다 | 전신오염감시기에 | 경보가 울립니다 | 오른쪽 전완부입니다
+S05.1
+A health physics technician | scans it | with a pancake GM | held about one centimetre | from the skin. | About 180 cpm | above a background of 50.
+방사선관리요원이 | 그곳을 훑습니다 | Pancake GM으로 | 약 1 cm 떨어뜨려 든 | 피부에서 | 약 180 cpm입니다 | 배경 50 위로
+S05.2
+He converts it | to 0.9 becquerels | per square centimetre, | records that it exceeds | the 0.4 release criterion, | and sends the worker | to decontamination. | So far | nothing looks wrong.
+그는 환산합니다 | 0.9 베크렐로 | 제곱센티미터당 | 넘었다고 기록합니다 | 퇴거기준 0.4를 | 그리고 작업자를 보냅니다 | 제염으로 | 여기까지는 | 아무 문제도 없어 보입니다
+S05.3
+Then a new technician asks: | the notification says | the permissible surface contamination level | applies | 'where the contamination can be removed', | yet we measured everything | without distinction | and compared it | to a removable-contamination limit.
+그때 신입 요원이 묻습니다 | 고시에는 되어 있습니다 | 허용표면오염도가 | 적용된다고 | '그 오염을 제거할 수 있는 경우'에 | 그런데 우리는 전부 쟀습니다 | 구분 없이 | 그리고 그것을 비교했습니다 | 유리성 오염 기준과
+S05.4
+The senior technician pauses. | The question | is a fair one.
+선배 요원은 멈칫합니다 | 그 질문은 | 타당한 질문입니다
+S06.0
+Three people | on the same floor | say three different things. | Remarkably, | none of them | is wrong.
+세 사람이 | 같은 현장의 | 서로 다른 세 가지를 말합니다 | 놀랍게도 | 그중 누구도 | 틀리지 않았습니다
+S06.1
+The new technician points out | that the legal text | is a removable-contamination limit | while we measure | total contamination. | Textually, | that is correct.
+신입 요원은 지적합니다 | 법문은 | 유리성 오염 기준인데 | 우리는 재고 있다고 | 총오염을 | 문언상 | 그것은 옳습니다
+S06.2
+The senior answers | that total is always greater | than removable, | so the judgement | is conservative. | Logically, | that is correct.
+선배는 답합니다 | 총오염이 항상 더 크다고 | 유리성보다 | 그러니 판정은 | 보수적이라고 | 논리상 | 그것은 옳습니다
+S06.3
+The instrumentation specialist | asks whether our equipment | can actually detect | that level. | That is | the most important point | of the three.
+계측 담당자는 | 우리 장비가 ~인지 묻습니다 | 실제로 검출할 수 있는지 | 그 수준을 | 그것이 ~입니다 | 가장 중요한 지적 | 셋 가운데
+S06.4
+This course | does not pit them | against each other. | It shows | that each is speaking | about a different layer | of the problem.
+이 강의는 | 그들을 맞붙이지 않습니다 | 서로 | 보여 줍니다 | 각자가 말하고 있음을 | 다른 층위에 대해 | 문제의
+S07.0
+The course will answer | five questions.
+이 강의는 답할 것입니다 | 다섯 가지 질문에
+S07.1
+First, | may we compare | a direct-method reading | with a removable-contamination limit. | Second, | why do we not use smears | on skin.
+첫째 | 비교해도 되는가 | 직접법 판독값을 | 유리성 오염 기준과 | 둘째 | 왜 스미어를 쓰지 않는가 | 피부에
+S07.2
+Third, | how have other countries | handled this. | Fourth, | why one centimetre | of all distances.
+셋째 | 다른 나라들은 어떻게 | 이것을 처리했는가 | 넷째 | 왜 1 cm인가 | 하고많은 거리 중에
+S07.3
+Fifth, | can we demonstrate compliance | with our criterion | using current instruments. | The part | where each answer appears | is on the right.
+다섯째 | 충족을 입증할 수 있는가 | 우리 기준의 | 현재 장비를 써서 | 부는 | 각 답이 나오는 | 오른쪽에 있습니다
+S08.0
+Part one. | There is a single goal: | to be able to compute | for yourself | where the number | 0.9 becquerels per square centimetre | came from.
+제1부입니다 | 목표는 하나입니다 | 계산할 수 있게 되는 것 | 스스로 | 숫자가 어디서 | 제곱센티미터당 0.9 베크렐이라는 | 왔는지를
+S09.0
+The instrument gives you | only a count. | To reach becquerels | per square centimetre | — a number you can compare | with a regulation — | you climb four steps.
+계측기는 줍니다 | 계수만을 | 베크렐에 이르려면 | 제곱센티미터당 | 비교할 수 있는 숫자인 | 규제와 | 네 계단을 올라갑니다
+S09.1
+At each step | you do exactly one thing: | divide. | Divide by time, | divide by efficiency, | divide by area.
+각 계단에서 | 꼭 한 가지 일을 합니다 | 나누기 | 시간으로 나누고 | 효율로 나누고 | 면적으로 나눕니다
+S09.2
+So the denominator | holds three things: | two efficiencies | and one area. | Remember that | and you never need | to memorise the formula.
+그러니까 분모는 | 세 가지를 담고 있습니다 | 효율 두 개와 | 면적 하나 | 그것을 기억하십시오 | 그러면 필요가 없습니다 | 공식을 외울
+S10.0
+Suppose you have forgotten | the formula. | Just make the units agree.
+잊었다고 해 봅시다 | 공식을 | 그냥 단위를 맞추십시오
+S10.1
+What you want | is disintegrations per second | per square centimetre; | what you have | is counts per second.
+원하는 것은 | 초당 붕괴 수입니다 | 제곱센티미터당 | 가지고 있는 것은 | 초당 계수입니다
+S10.2
+To turn counts | into disintegrations | you divide by something | with units of | counts per disintegration. | That is the efficiency.
+계수를 바꾸려면 | 붕괴 수로 | 무언가로 나눕니다 | 단위를 가진 | 붕괴당 계수라는 | 그것이 효율입니다
+S10.3
+If you feel tempted | to multiply, | write out the units. | You will see the error | immediately.
+마음이 든다면 | 곱하고 싶은 | 단위를 써 보십시오 | 오류가 보일 것입니다 | 바로
+S11.0
+If you treat efficiency | as one number | you cannot explain | the skin problem, | because efficiency | is the product | of two physically different processes.
+효율을 다룬다면 | 하나의 숫자로 | 설명할 수 없습니다 | 피부 문제를 | 효율은 ~이기 때문입니다 | 곱 | 물리적으로 다른 두 과정의
+S11.1
+Source efficiency | is the fraction | of emitted particles | that actually leave the surface. | For an ideally thin source | half go up | and half go down, | which gives 0.5.
+표면효율은 | 비율입니다 | 방출된 입자 중 | 실제로 표면을 떠나는 | 이상적으로 얇은 선원이라면 | 절반은 위로 가고 | 절반은 아래로 갑니다 | 그래서 0.5가 됩니다
+S11.2
+Instrument efficiency | is the fraction of those | that are actually counted. | This one | you can measure | by calibration.
+기기효율은 | 그것들 중의 비율입니다 | 실제로 세어지는 | 이것은 | 측정할 수 있습니다 | 교정으로
+S11.3
+This is the root | of the skin problem. | We can pin down | the instrument efficiency, | but source efficiency | is territory | ISO has stepped away from.
+이것이 뿌리입니다 | 피부 문제의 | 우리는 확정할 수 있습니다 | 기기효율을 | 하지만 표면효율은 | 영역입니다 | ISO가 손을 뗀
+S12.0
+There are two conventions | for the denominator. | A 2-pi efficiency | divides by the particles | leaving into the upper hemisphere; | a 4-pi efficiency | divides by the total number | of disintegrations.
+두 가지 규약이 있습니다 | 분모에는 | 2π 효율은 | 입자 수로 나눕니다 | 위쪽 반구로 나가는 | 4π 효율은 | 전체 수로 나눕니다 | 붕괴의
+S12.1
+Mix the two | and your answer is off | by exactly a factor of two. | It is the single most common | conversion error | in the field.
+둘을 섞으면 | 답이 어긋납니다 | 정확히 2배만큼 | 그것이 단연 가장 흔한 | 환산 오류입니다 | 현장에서
+S12.2
+Checking is simple. | If the datasheet says | counts per disintegration, | it is 4-pi. | If it is ambiguous, | verify | with a calibration source.
+확인은 간단합니다 | 사양서에 쓰여 있으면 | 붕괴당 계수라고 | 4π입니다 | 애매하면 | 확인하십시오 | 교정선원으로
+S13.0
+There are four areas, | all in square centimetres, | and every one | plays a different role.
+네 가지 면적이 있습니다 | 모두 제곱센티미터 단위로 | 그리고 하나하나가 | 다른 역할을 합니다
+S13.1
+The detector window | is 15.5, | the judgement averaging area | is 100, | transport and hands | use 300, | and dose assessment | uses one square centimetre.
+검출기 창은 | 15.5 | 판정 평균화 면적은 | 100 | 운송과 손은 | 300을 쓰고 | 선량 평가는 | 1 제곱센티미터를 씁니다
+S13.2
+One hundred | and three hundred | average a contamination concentration; | one square centimetre | averages a dose. | They serve | different purposes.
+100과 | 300은 | 오염 농도를 평균합니다 | 1 제곱센티미터는 | 선량을 평균합니다 | 그것들은 쓰입니다 | 다른 목적에
+S13.3
+A measurement | that does not record | which area | it was averaged over | cannot be interpreted later.
+측정값은 | 기록하지 않은 | 어느 면적에 대해 | 평균했는지를 | 나중에 해석될 수 없습니다
+S14.0
+Let us compute. | A pancake GM | reads 230 cpm total | on a cobalt-60 contamination, | background 50 cpm, | and the datasheet 4-pi efficiency | is 16 percent.
+계산해 봅시다 | Pancake GM이 | 총 230 cpm을 가리킵니다 | Co-60 오염에서 | 배경은 50 cpm | 그리고 사양서의 4π 효율은 | 16퍼센트입니다
+S14.1
+The net count rate | is 180 cpm. | The sensitivity S | is 60 times 0.16 | times 15.5, | which is 148.8.
+순 계수율은 | 180 cpm입니다 | 감도 S는 | 60 곱하기 0.16 | 곱하기 15.5 | 즉 148.8입니다
+S14.2
+Divide 180 | by 148.8 | and you get | 1.21 becquerels | per square centimetre. | That is all.
+180을 나누면 | 148.8로 | 얻습니다 | 1.21 베크렐을 | 제곱센티미터당 | 그게 전부입니다
+S14.3
+Memorise that one number, | 148.8, | and you can do this | in your head. | For cobalt-60, | one becquerel | per square centimetre | is about 149 cpm.
+그 숫자 하나를 외우십시오 | 148.8 | 그러면 할 수 있습니다 | 암산으로 | Co-60에서는 | 1 베크렐이 | 제곱센티미터당 | 약 149 cpm입니다
+S14.4
+And one important consequence | follows. | The release criterion of 0.4 | corresponds to | a net 59.5 cpm | — about the same size | as the 50 cpm background. | That foreshadows Part 7.
+그리고 중요한 결과가 하나 | 따라 나옵니다 | 퇴거기준 0.4는 | 해당합니다 | 순 59.5 cpm에 | 거의 같은 크기입니다 | 배경 50 cpm과 | 그것이 제7부의 복선입니다
+S15.0
+Part two. | It is time to answer | the new technician's question. | The answer | is remarkably simple | — one inequality.
+제2부입니다 | 답할 때입니다 | 신입 요원의 질문에 | 답은 | 놀랍도록 간단합니다 | 부등식 하나입니다
+S16.0
+Start with the definitions. | ISO 7503-1:2016, | clause 3.1.4, | defines | removable contamination | like this.
+정의부터 시작합시다 | ISO 7503-1:2016 | 3.1.4항은 | 정의합니다 | 유리성 오염을 | 이렇게
+S16.1
+Contamination | that can be removed | by non-destructive means, | including casual contact, | wiping, | and washing.
+오염 | 제거될 수 있는 | 비파괴적 수단으로 | 우연한 접촉을 포함한 | 닦아냄 | 그리고 세정을
+S16.2
+The decisive clue | is already here. | The definition includes washing. | Skin gets washed. | And washing removes it.
+결정적인 단서가 | 이미 여기 있습니다 | 정의는 세정을 포함합니다 | 피부는 씻깁니다 | 그리고 씻으면 제거됩니다
+S16.3
+In other words, | the ISO definition itself | is saying | that much of | what sits on skin | is removable.
+다시 말해 | ISO 정의 자체가 | 말하고 있습니다 | 상당 부분은 | 피부에 묻은 것의 | 유리성이라고
+S16.4
+And Note 1 states | that fixed contamination | may become removable | and vice versa. | IAEA SSG-26 likewise states | there is no definitive distinction | between the two.
+그리고 Note 1은 말합니다 | 고착성 오염이 | 유리성이 될 수 있다고 | 그 반대도 마찬가지라고 | IAEA SSG-26도 똑같이 말합니다 | 확정적 구분이 없다고 | 둘 사이에
+S17.0
+Drawn as sets | it looks like this. | Total contamination | is the sum | of fixed and removable.
+집합으로 그리면 | 이렇게 보입니다 | 총오염은 | 합입니다 | 고착성과 유리성의
+S17.1
+All terms | are non-negative, | so removable | is less than or equal to | total. | That one inequality | ends the entire debate.
+모든 항은 | 음이 아닙니다 | 그러므로 유리성은 | 작거나 같습니다 | 총오염보다 | 그 부등식 하나가 | 논쟁 전체를 끝냅니다
+S17.2
+And what a smear | actually lifts | is only part | of the removable fraction, | multiplied by | the removal factor | — the dashed inner circle.
+그리고 스미어가 | 실제로 떼어내는 것은 | 일부일 뿐입니다 | 유리성 분율의 | 곱한 | 전이율을 | 점선으로 된 안쪽 원입니다
+S18.0
+Here is the proposition. | If the direct-method reading | is at or below the limit, | the removable contamination | is necessarily | at or below the limit too.
+명제는 이렇습니다 | 직접법 판독값이 | 기준치 이하이면 | 유리성 오염은 | 반드시 | 역시 기준치 이하입니다
+S18.1
+The proof | is one line. | Removable is at most total; | total is at most the limit. | Done.
+증명은 | 한 줄입니다 | 유리성은 많아야 총오염이고 | 총오염은 많아야 기준치입니다 | 끝입니다
+S18.2
+That is why | no smear is needed. | A single direct measurement | demonstrates compliance | with the removable limit | as a by-product.
+그래서 | 스미어가 필요 없습니다 | 한 번의 직접측정이 | 충족을 입증합니다 | 유리성 기준의 | 덤으로
+S18.3
+The US Department of Energy | has written this logic | into the regulation itself | — the footnote | to 10 CFR 835 Appendix D.
+미국 에너지부는 | 이 논리를 써 넣었습니다 | 규정 자체에 | 각주입니다 | 10 CFR 835 부록 D의
+S19.0
+The two methods | answer different questions. | The direct method asks | how much is on the surface now; | the smear asks | how much comes off | when you rub.
+두 방법은 | 다른 질문에 답합니다 | 직접법은 묻습니다 | 지금 표면에 얼마나 있는지를 | 스미어는 묻습니다 | 얼마나 떨어지는지를 | 문지르면
+S19.1
+Note the number | of variables. | The smear | has one extra | — the removal factor.
+개수에 주목하십시오 | 변수의 | 스미어에는 | 하나가 더 있습니다 | 전이율입니다
+S19.2
+And that one | is the least certain. | ISO 7503-1 clause 5.1 | states plainly | that an indirect method | cannot assess | fixed contamination.
+그리고 그것이 | 가장 불확실합니다 | ISO 7503-1 5.1항은 | 분명히 말합니다 | 간접법은 | 평가할 수 없다고 | 고착성 오염을
+S20.0
+Picture it | on a number line. | If the direct reading | sits left of the limit, | the removable value | sits even further left.
+그려 보십시오 | 수직선 위에 | 직접법 판독값이 | 기준선 왼쪽에 있으면 | 유리성 값은 | 더 왼쪽에 있습니다
+S20.1
+But the logic | is asymmetric. | Exceeding the limit | in total | does not prove | that the removable fraction | exceeds it.
+하지만 그 논리는 | 비대칭입니다 | 기준을 넘는 것이 | 총오염에서 | 증명하지는 않습니다 | 유리성 분율이 | 그것을 넘는다고
+S20.2
+So what then? | International practice | is clear: | nobody uses a smear | to argue | that the residue is fixed | and therefore acceptable.
+그러면 어떻게 할까요 | 국제 실무는 | 분명합니다 | 아무도 스미어를 쓰지 않습니다 | 주장하기 위해 | 잔류분이 고착성이라고 | 그러니 괜찮다고
+S20.3
+Instead | you decontaminate repeatedly, | physically remove | what can be removed, | call what remains fixed, | and hand it over | to dose assessment.
+대신 | 반복해서 제염하고 | 물리적으로 제거합니다 | 제거할 수 있는 것을 | 남는 것을 고착이라 부르고 | 그것을 넘깁니다 | 선량 평가로
+S21.0
+On skin, | fixed is not | a permanent state. | It is a stage | in time.
+피부에서 | 고착성은 ~이 아닙니다 | 영구적인 상태가 | 그것은 단계입니다 | 시간 속의
+S21.1
+Stratum corneum turnover | takes about two weeks | in a young adult. | So contamination | fixed on skin | inevitably goes | one of two ways.
+각질층 교체는 | 약 2주가 걸립니다 | 젊은 성인에서 | 그러므로 오염은 | 피부에 고착된 | 반드시 갑니다 | 두 길 중 하나로
+S21.2
+Either it sheds | with the corneocytes | and becomes removable, | or it is absorbed | through the skin | and becomes | an internal dose problem.
+떨어져 나가거나 | 각질세포와 함께 | 그래서 유리성이 되거나 | 아니면 흡수되어 | 피부를 통해 | 됩니다 | 내부피폭 문제가
+S21.3
+So on skin, | 'it is fixed, | therefore it is safe' | does not hold. | That is the physical reason | the US NRC | treats skin contamination | as always removable.
+그러므로 피부에서 | '고착이다 | 그러니 안전하다'는 | 성립하지 않습니다 | 그것이 물리적 이유입니다 | 미국 NRC가 | 피부 오염을 다루는 | 항상 유리성으로
+S22.0
+Part three. | We concluded | that smears are not used. | Now let me show you why, | in numbers.
+제3부입니다 | 우리는 결론 내렸습니다 | 스미어는 쓰지 않는다고 | 이제 이유를 보여 드리겠습니다 | 숫자로
+S23.0
+Put the two equations | side by side. | The only difference | between direct and smear | is the removal factor f.
+두 식을 놓아 보십시오 | 나란히 | 유일한 차이는 | 직접법과 스미어의 | 전이율 f입니다
+S23.1
+But build | the uncertainty budget | and the result | is striking.
+하지만 짜 보면 | 불확도 예산을 | 결과는 | 놀랍습니다
+S23.2
+Counting statistics 10 percent, | instrument efficiency 15, | smear paper source efficiency 20, | and removal factor 50.
+계수 통계 10퍼센트 | 기기효율 15 | 스미어지 표면효율 20 | 그리고 전이율 50
+S23.3
+Sum the squares | and 77 percent | of the total uncertainty | comes from | that single term.
+제곱합을 내면 | 77퍼센트가 | 전체 불확도의 | 나옵니다 | 그 한 항에서
+S23.4
+In a quadrature sum | the largest term | dominates overwhelmingly. | So no amount | of extra counting time | will improve this.
+제곱합에서는 | 가장 큰 항이 | 압도적으로 지배합니다 | 그러니 아무리 많은 | 추가 계수시간도 | 이것을 개선하지 못합니다
+S24.0
+Collect the literature | and the removal factor | is no constant. | It ranges | from 0.08 to 1.0 | — more than | an order of magnitude.
+문헌을 모아 보면 | 전이율은 | 결코 상수가 아닙니다 | 범위에 걸쳐 있습니다 | 0.08에서 1.0까지 | 이상입니다 | 한 자릿수
+S24.1
+ISO and ISO 11932 | say to assume 0.1 | when no experimental value exists. | On a smooth | non-porous surface | that is | a conservative default.
+ISO와 ISO 11932는 | 0.1로 가정하라고 합니다 | 실험값이 없을 때 | 매끄러운 | 비다공성 표면에서 | 그것은 ~입니다 | 보수적인 기본값
+S24.2
+The starred points | are skin data. | Tazrart in 2017 | recovered about 90 percent | of americium-241 | from pig skin | with repeated | water and DTPA washes.
+별표로 표시한 점은 | 피부 자료입니다 | 2017년 Tazrart는 | 약 90퍼센트를 회수했습니다 | Am-241의 | 돼지피부에서 | 반복한 | 물과 DTPA 세정으로
+S24.3
+Van der Meeren in 2024 | reported about 60 percent | on the first wash | for intact skin, | and under 10 percent | for injured skin | — a sixfold difference | from damage alone.
+2024년 Van der Meeren은 | 약 60퍼센트를 보고했습니다 | 1차 세정에서 | 온전한 피부의 경우 | 그리고 10퍼센트 미만을 | 손상 피부의 경우 | 6배 차이입니다 | 손상만으로
+S24.4
+One caution: | these are washing removal efficiencies, | not smear transfer factors. | That distinction matters.
+한 가지 주의 | 이것은 세정 제거율입니다 | 스미어 전이율이 아니라 | 그 구분이 중요합니다
+S25.0
+Let us run the numbers. | You smear | 100 square centimetres of skin | and get | a net 40 cpm.
+숫자를 돌려 봅시다 | 스미어합니다 | 피부 100 제곱센티미터를 | 그리고 얻습니다 | 순 40 cpm을
+S25.1
+Converting | with a removal factor of 0.1 | gives 0.444 | — above the 0.4 release criterion. | But if the true factor | was 0.6, | the real value is 0.074.
+환산하면 | 전이율 0.1로 | 0.444가 나옵니다 | 퇴거기준 0.4를 넘습니다 | 그러나 참 전이율이 | 0.6이었다면 | 실제 값은 0.074입니다
+S25.2
+A sixfold overestimate, | and the verdict | reverses completely.
+6배 과대평가이고 | 판정은 | 완전히 뒤집힙니다
+S25.3
+Compare the uncertainties: | 30.8 percent | for the direct method, | 56.8 for the smear | — 1.8 times worse.
+불확도를 비교해 보십시오 | 30.8퍼센트 | 직접법은 | 스미어는 56.8 | 1.8배 더 나쁩니다
+S25.4
+More decisive | is the direction of bias. | The direct method | always errs conservatively; | with a smear | you cannot even say | which way it errs.
+더 결정적인 것은 | 편향의 방향입니다 | 직접법은 | 항상 보수적으로 틀립니다 | 스미어로는 | 말조차 할 수 없습니다 | 어느 쪽으로 틀리는지
+S26.0
+Skin is not the flat, | non-absorbent surface | ISO assumes. | The assumption breaks | at four points.
+피부는 평평한 ~이 아닙니다 | 비흡수성 표면이 | ISO가 가정하는 | 그 가정은 깨집니다 | 네 지점에서
+S26.1
+First, | curvature means | the probe distance | is never constant. | Second, | sebum and sweat | strongly absorb | alpha and low-energy beta.
+첫째 | 굴곡은 뜻합니다 | 프로브 거리가 | 결코 일정하지 않음을 | 둘째 | 피지와 땀은 | 강하게 흡수합니다 | 알파와 저에너지 베타를
+S26.2
+Third, | the stratum corneum | is porous | and traps particles, | so the removal factor | is not reproducible.
+셋째 | 각질층은 | 다공성이고 | 입자를 붙잡습니다 | 그래서 전이율이 | 재현되지 않습니다
+S26.3
+The fourth | matters most. | Smearing skin | is itself decontamination. | The measurement | changes the thing | being measured.
+넷째가 | 가장 중요합니다 | 피부를 스미어하는 것은 | 그 자체가 제염입니다 | 측정이 | 대상을 바꿉니다 | 측정되고 있는
+S26.4
+So the usual strategy | of repeating the measurement | to reduce uncertainty | simply | does not work.
+그래서 통상의 전략은 | 측정을 반복하는 | 불확도를 줄이려고 | 전혀 | 통하지 않습니다
+S27.0
+And then | there is the decisive point. | The ISO 7503 series | explicitly excludes skin | from its scope.
+그리고 | 결정적인 대목이 있습니다 | ISO 7503 시리즈는 | 명시적으로 피부를 제외합니다 | 적용범위에서
+S27.1
+Here is clause 1 | of the 2016 edition: | this part of ISO 7503 | does not apply | to the evaluation of contamination | of the skin, | of clothing | and of loose material | such as gravel.
+여기 1절이 있습니다 | 2016년판의 | ISO 7503의 이 부는 | 적용되지 않는다 | 오염의 평가에 | 피부의 | 의복의 | 그리고 부정형 물질의 | 자갈 같은
+S27.2
+Part 3 says the same, | and so did | the 1988 first edition. | It has been | a consistent position | for nearly forty years.
+제3부도 똑같이 말합니다 | 그리고 그러했습니다 | 1988년 초판도 | 그것은 ~이어 왔습니다 | 일관된 입장 | 거의 40년 동안
+S27.3
+Therefore | there is no authoritative basis | for applying | source efficiencies of 0.5 or 0.25, | or a removal factor of 0.1, | to skin. | ISO itself concedes | the standardisation gap.
+그러므로 | 공인된 근거가 없습니다 | 적용할 | 표면효율 0.5나 0.25를 | 또는 전이율 0.1을 | 피부에 | ISO 스스로 인정합니다 | 표준화 공백을
+S28.0
+So what is | the measurable counterpart | of 'removable' | on skin? | It is | the washing removal efficiency.
+그러면 무엇일까요 | 측정 가능한 대응물은 | '유리성'의 | 피부에서 | 그것은 ~입니다 | 세정 제거율
+S28.1
+And it is not a value | you assume in advance; | it is a result | you obtain | by actually washing | and re-measuring.
+그리고 그것은 값이 아닙니다 | 미리 가정하는 | 그것은 결과입니다 | 얻는 | 실제로 씻고 | 다시 측정해서
+S28.2
+That removes the need | to assume a removal factor | at all. | It is why | the German SSK | sets an outcome-based criterion: | a ten percent improvement | between decontamination steps.
+그것이 필요를 없앱니다 | 전이율을 가정할 | 아예 | 그것이 이유입니다 | 독일 SSK가 | 결과 기반 기준을 둔 | 10퍼센트 개선이라는 | 제염 단계 사이의
+S28.3
+Not knowing | the removal factor | is not the problem. | The answer | is to move to a system | that does not need it.
+모른다는 것이 | 전이율을 | 문제가 아닙니다 | 답은 | 체계로 옮겨 가는 것입니다 | 그것이 필요 없는
+S29.0
+Part four. | So far | we have argued logic. | Now let us see | how that logic | is actually written | into national regulations.
+제4부입니다 | 지금까지 | 우리는 논리를 따졌습니다 | 이제 봅시다 | 그 논리가 어떻게 | 실제로 쓰여 있는지 | 각국 규정에
+S30.0
+Five countries | took five different approaches | to the same problem. | But the conclusions | converge.
+다섯 나라가 | 다섯 가지 다른 접근을 했습니다 | 같은 문제에 | 하지만 결론은 | 하나로 모입니다
+S30.1
+None of them | uses a smear on skin | to measure | the removable fraction separately. | All of them | use direct total measurement.
+그중 어느 나라도 | 피부에 스미어를 쓰지 않습니다 | 측정하려고 | 유리성 분율을 따로 | 모두가 | 직접법 총오염 측정을 씁니다
+S30.2
+And one more thing | is visible at a glance: | only Korea | has no prescribed | measurement method.
+그리고 한 가지 더 | 한눈에 보입니다 | 한국만이 | 규정된 ~이 없습니다 | 측정방법이
+S31.0
+The United States | has two decisive provisions.
+미국에는 | 결정적인 조항이 두 개 있습니다
+S31.1
+First, | NRC Regulatory Guide 8.30 | section 1.6 | requires that contamination | of skin and personal clothing | be considered always removable. | It does not recognise | the category | of fixed skin contamination | at all.
+첫째 | NRC Regulatory Guide 8.30 | 1.6절은 | 오염이 ~할 것을 요구합니다 | 피부와 개인 의복의 | 항상 유리성으로 간주될 것을 | 그것은 인정하지 않습니다 | 범주를 | 피부 고착성 오염이라는 | 아예
+S31.2
+Second, | the footnote | to DOE's 10 CFR 835 Appendix D | states that | if direct scanning | of total contamination | is within the removable limit, | no smear sample | is required. | That is the Part 2 inequality | written into law.
+둘째 | 각주는 | DOE의 10 CFR 835 부록 D의 | 말합니다 | 직접 스캔이 | 총오염의 | 유리성 기준 이내이면 | 스미어 시료는 | 필요하지 않다고 | 그것이 제2부의 부등식입니다 | 법에 쓰인
+S31.3
+Let me also correct | a common misconception. | People say | removable is one tenth of total; | in US federal regulation | it is one fifth.
+또 바로잡겠습니다 | 흔한 오해 하나를 | 사람들은 말합니다 | 유리성은 총오염의 10분의 1이라고 | 미국 연방규정에서는 | 5분의 1입니다
+S31.4
+One thousand | versus five thousand dpm | per 100 square centimetres. | The one-tenth figure | is probably confused | with our domestic release factor | or with a removal factor of 0.1.
+1,000 | 대 5,000 dpm | 100 제곱센티미터당 | 10분의 1이라는 수치는 | 아마 혼동된 것입니다 | 국내 퇴거계수와 | 또는 전이율 0.1과
+S32.0
+The 2002 recommendation | of the German | Radiation Protection Commission | is the most detailed | regulatory document | in the world | on this subject.
+2002년 권고는 | 독일 | 방사선방호위원회의 | 가장 상세한 | 규제 문서입니다 | 세계에서 | 이 주제에 관해
+S32.1
+Where other countries | merely declare | that skin is treated as removable, | the SSK specifies | distances, | source specifications, | detection-limit formulas, | and alarm levels.
+다른 나라들이 | 단지 선언하는 데 비해 | 피부는 유리성으로 다룬다고 | SSK는 규정합니다 | 거리 | 선원 규격 | 검출한계 공식 | 그리고 경보준위를
+S32.2
+Test source distance: | one centimetre for beta, | five centimetres | for other body-mounted detectors, | and half a centimetre | for alpha.
+시험선원 거리 | 베타는 1 cm | 5 cm | 기타 신체 고정검출기는 | 그리고 0.5 cm | 알파는
+S32.3
+Decontamination stops | when the improvement | between steps | falls below ten percent; | residual contamination | is judged | against five millisieverts skin dose | and 0.2 millisieverts effective dose | from ingesting | shed corneocytes.
+제염은 멈춥니다 | 개선율이 ~할 때 | 단계 사이의 | 10퍼센트 아래로 떨어질 | 잔류오염은 | 판정됩니다 | 피부선량 5 밀리시버트와 | 유효선량 0.2 밀리시버트를 기준으로 | 섭취에 따른 | 탈락한 각질의
+S32.4
+And the most striking part: | the SSK admits | within the regulation | that detecting the limit | for some nuclides | is impossible or unreasonable, | and offers | key-nuclide substitution | as the alternative.
+그리고 가장 인상적인 부분은 | SSK가 인정합니다 | 규정 안에서 | 기준치를 검출하는 것이 | 일부 핵종의 | 불가능하거나 무리하다고 | 그리고 제시합니다 | 지표핵종 대체를 | 대안으로
+S33.0
+Japan started | from the same root | but ended up | with numbers | ten times different.
+일본은 출발했습니다 | 같은 뿌리에서 | 하지만 이르렀습니다 | 숫자에 | 10배 다른
+S33.1
+Japan's surface density limits | are 4 for alpha | and 40 for non-alpha | becquerels per square centimetre; | the body criterion | is one tenth of that, | so 4 for non-alpha.
+일본의 표면밀도한도는 | 알파 4 | 그리고 비알파 40입니다 | 제곱센티미터당 베크렐로 | 신체 기준은 | 그 10분의 1입니다 | 그러니 비알파는 4입니다
+S33.2
+Korea's body release criterion | is 0.4 | — one tenth of Japan's.
+한국의 인체 퇴거기준은 | 0.4입니다 | 일본의 10분의 1입니다
+S33.3
+JAEA-Review 2024-028 | explains how. | Japan's own values | in 1958 | were 0.4 for alpha | and 4 for non-alpha | — exactly Korea's current values.
+JAEA-Review 2024-028이 | 그 경위를 설명합니다 | 일본 자체의 값은 | 1958년에 | 알파 0.4였습니다 | 그리고 비알파 4 | 정확히 한국의 현행값입니다
+S33.4
+In 1960 | they raised them tenfold, | because the controlled-area requirement | was one tenth of the limit | and that value | was not workable | in practice.
+1960년에 | 그들은 10배로 올렸습니다 | 관리구역 요건이 ~ 때문에 | 한도의 10분의 1이었기 | 그리고 그 값이 | 운용할 수 없었기 때문에 | 현실에서
+S33.5
+So Japan | recognised and solved | this problem | over sixty years ago. | Korea still uses | the 1958 values | together with | the one-tenth clause.
+즉 일본은 | 인식하고 해결했습니다 | 이 문제를 | 60여 년 전에 | 한국은 아직 씁니다 | 1958년 값을 | 함께 | 10분의 1 조항과
+S34.0
+Tracing the Korean regulations | to their source | yields | a five-step chain.
+한국 규정을 추적하면 | 그 원문까지 | 나옵니다 | 다섯 단계 사슬이
+S34.1
+First, | Enforcement Decree Article 2, item 5 | defines | permissible surface contamination | as that of the surface | of an object | or a human body. | The human body | is explicitly included.
+첫째 | 시행령 제2조제5호는 | 정의합니다 | 허용표면오염도를 | 표면의 것으로 | 물체 | 또는 인체의 | 인체가 | 명시적으로 포함되어 있습니다
+S34.2
+Second, | Article 5 of the notification | restricts that value | to cases | where the contamination | can be removed, | and sets 0.4 for alpha | and 4 for non-alpha.
+둘째 | 고시 제5조는 | 그 값을 한정합니다 | 경우로 | 오염이 | 제거될 수 있는 | 그리고 알파 0.4로 정합니다 | 비알파 4로
+S34.3
+Third and fourth, | Article 3 | of the Radiation Safety Management Rule | sets | the controlled-area criterion | and the one-tenth condition | for persons leaving.
+셋째와 넷째 | 제3조는 | 방사선 안전관리 규칙의 | 정합니다 | 관리구역 기준을 | 그리고 10분의 1 조건을 | 퇴거하는 사람에 대한
+S34.4
+The fifth matters. | Article 51, item 1 | of the Reactor Facility Rule | incorporates that Article 3 | by reference. | The word 'surface contamination' | does not appear | in the Reactor Facility Rule | at all | — confirmed by a full search | of all 126 articles.
+다섯째가 중요합니다 | 제51조제1호는 | 원자로시설 규칙의 | 그 제3조를 가져옵니다 | 준용하여 | '표면오염'이라는 단어는 | 나오지 않습니다 | 원자로시설 규칙에 | 전혀 | 전수 검색으로 확인했습니다 | 126개조 전체의
+S34.5
+In other words, | the legal text | already has the structure | of applying | a removable-contamination limit | to human skin.
+다시 말해 | 법문은 | 이미 구조를 갖추고 있습니다 | 적용하는 | 유리성 오염 기준을 | 사람의 피부에
+S35.0
+But one thing | is missing: | the measurement method.
+하지만 한 가지가 | 빠져 있습니다 | 측정방법입니다
+S35.1
+Direct or smear, | what distance, | what averaging area, | how to derive | the efficiency | — all of it | is blank.
+직접법인가 스미어인가 | 거리는 얼마인가 | 평균화 면적은 얼마인가 | 어떻게 구하는가 | 효율을 | 그 모두가 | 공백입니다
+S35.2
+And since ISO 7503 | excludes skin, | there is no international standard | to fill the gap | either. | This is the legal root | of the confusion | our new technician felt | in Part 0.
+그리고 ISO 7503이 ~이므로 | 피부를 제외하므로 | 국제 표준도 없습니다 | 그 공백을 메울 | 역시 | 이것이 법적 뿌리입니다 | 혼란의 | 신입 요원이 느낀 | 제0부에서
+S36.0
+Part five. | To use a regulatory value | properly | you must know | what it was designed | to prevent.
+제5부입니다 | 규제값을 쓰려면 | 제대로 | 알아야 합니다 | 그것이 무엇을 ~하도록 만들어졌는지 | 막도록
+S37.0
+The values 4 and 0.4 | originate | in the Fairbairn model, | from the 1961 explanatory volume | to the IAEA transport regulations.
+4와 0.4라는 값은 | 비롯됩니다 | Fairbairn 모델에서 | 1961년 해설서의 | IAEA 운송규정에 대한
+S37.1
+The model was derived | to satisfy two constraints | at once: | resuspension inhalation, | and hand contamination.
+그 모델은 도출되었습니다 | 두 제약을 만족하도록 | 동시에 | 재부유 입자 흡입과 | 손 오염
+S37.2
+And the basis | for the hand constraint | was limiting dose | to the basal layer | of the skin. | Moreover, | that constraint | was more restrictive | than inhalation.
+그리고 근거는 | 손 제약의 | 선량을 제한하는 것이었습니다 | 기저층에 가는 | 피부의 | 게다가 | 그 제약이 | 더 제한적이었습니다 | 흡입보다
+S37.3
+So 4 becquerels | per square centimetre | was designed | to limit the path | from surface to hand | to skin dose. | It shares a root | with skin contamination control.
+그러므로 4 베크렐은 | 제곱센티미터당 | 만들어졌습니다 | 경로를 제한하려고 | 표면에서 손으로 | 피부선량으로 가는 | 그것은 뿌리를 함께합니다 | 피부오염 관리와
+S37.4
+The common belief | that we are forcing | an object-surface limit | onto the human body | is historically inaccurate.
+흔한 통념은 | 우리가 억지로 적용한다는 | 물체 표면 기준을 | 인체에 | 역사적으로 정확하지 않습니다
